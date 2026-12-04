@@ -1,6 +1,88 @@
 [
   {
     "source": "SICAP (anunt de participare)",
+    "id": "SCN1182908",
+    "title": "Proiectare și execuție lucrări cu tema „LUCRARI DE INTERVENTII PENTRU AMENAJAREA SI MODERNIZAREA SPATIILOR DESTINATE CENTRULUI REGIONAL DE GENETICA MEDICALA MURES”",
+    "authority": "4323209 - Spitalul Clinic Judetean de Urgenta Targu.Mures",
+    "cpv": [
+      "45453000-7"
+    ],
+    "published": "2026-12-04T15:48:00+02:00",
+    "deadline": "2027-01-11T15:00:00+02:00",
+    "value": "3745014,86 RON",
+    "url": "https://e-licitatie.ro/pub/procedure/view/100337646/",
+    "match_reason": {
+      "cpv": [],
+      "keywords": [
+        "proiectare"
+      ]
+    },
+    "requirements": [
+      {
+        "name": "Pretul ofertei",
+        "description": "Componenta financiara",
+        "weight": 40.0
+      },
+      {
+        "name": "2.\tFactori tehnici de evaluare\nPondere: 60%\nPunctaj maxim: 60 puncte\nPunctajul tehnic se calculează după cum urmează:\n2.1 Factor tehnic 1 - Garanția suplimentară acordată lucrărilor",
+        "description": "2.1 Factor tehnic 1 - Garanția suplimentară acordată lucrărilor \nPondere: 15% \nPunctaj maxim factor: 15 puncte",
+        "weight": 15.0
+      },
+      {
+        "name": "2.2 Factor tehnic 2 – Experiența personalului-cheie",
+        "description": "Experiența personalului-cheie – 30%, din care: \nExpert-cheie 1 – Manager de proiect / Responsabil de contract / Coordonator general sau echivalent – 9%; \nExpert-cheie 2 – Arhitect cu drept de semnătură sau echivalent (proiectant de specialitate – arhitectură) – 8%;\nExpert-cheie 3 – Inginer HVAC sau echivalent (proiectant de specialitate – instalații HVAC) – 7%; \nExpert-cheie 4 – Specialist luminotehnic sau echivalent (proiectant de specialitate – iluminat) – 6%;",
+        "weight": 30.0
+      },
+      {
+        "name": "2.3 Factor tehnic 3 – Protecția mediului pe durata execuției",
+        "description": "Protecția mediului pe durata execuției (gradul de încorporare a materialelor reciclate) – 15%.",
+        "weight": 15.0
+      }
+    ],
+    "documents": [],
+    "key": "SICAP (anunt de participare)::SCN1182908"
+  },
+  {
+    "source": "SICAP (anunt de participare)",
+    "id": "SCN1182894",
+    "title": "Proiectare, asistenta tehnica din partea proiectantului pe perioada execuției lucrărilor si executie lucrari pentru obiectivul de investitii: Construire cămin cultural- proiect tip V1 combustibil solid, în localitatea Prundu, satul Prundu, județul Giurgiu – Finalizare lucrări - 6344",
+    "authority": "14273221 - COMPANIA NATIONALA DE INVESTITII SA",
+    "cpv": [
+      "45200000-9"
+    ],
+    "published": "2026-12-04T13:45:07+02:00",
+    "deadline": "2026-12-21T15:00:00+02:00",
+    "value": "9380298,02 RON",
+    "url": "https://e-licitatie.ro/pub/procedure/view/100337631/",
+    "match_reason": {
+      "cpv": [],
+      "keywords": [
+        "proiectare",
+        "asistenta tehnica din partea proiectantului"
+      ]
+    },
+    "requirements": [
+      {
+        "name": "factorul tehnic 1 „Experiența personalului-cheie”",
+        "description": "\tsubfactorul tehnic 1.1.: Expert-cheie 1 – Manager de contract, pentru care se acordă un punctaj maxim de 6 puncte;\n\tsubfactorul tehnic 1.2.: Expert-cheie 2 – Arhitect cu drept de semnatura , pentru care se acordă un punctaj maxim de 6 puncte;\n\tsubfactorul tehnic 1.2.: Expert-cheie 3 – Inginer proiectant pentru specialitatea structură , pentru care se acordă un punctaj maxim de 6 puncte;\n\tsubfactorul tehnic 1.2.: Expert-cheie 4 – Inginer proiectant pentru specialitatea instalații sanitare, pentru care se acordă un punctaj maxim de 6 puncte;",
+        "weight": 24.0
+      },
+      {
+        "name": "Pretul ofertei",
+        "description": "Componenta financiara",
+        "weight": 40.0
+      },
+      {
+        "name": "\tfactorul tehnic 2 „Perioada de garanție a lucrărilor”",
+        "description": "Pentru factorul de evaluare ”Perioada de garanție a lucrărilor” punctajul se acorda astfel:\n1.       Pentru o perioada de garanție a lucrărilor de 48 de luni se vor acorda 18 puncte;\n2.       Pentru o perioada de garanție de 60 de luni se vor acorda 36 de puncte;\n\nNota:\n1.       Perioada de garanție minim acceptată 36 de luni. Ofertarea unei perioade de garanție mai mica decât perioada minima de 36 de luni duce la declararea ofertei ca neconformă;\n2.       Perioada de garanție a lucrărilor maxima = 60 de luni. Autoritatea contractantă nu va puncta suplimentar ofertarea unei perioade de garanție a lucrărilor mai mare decât cea maxima precizata de 60 de luni. De asemenea, perioadele intermediare (intre 36 luni și 48 luni, și intre 48 luni și 60 luni), nu se vor puncta.",
+        "weight": 36.0
+      }
+    ],
+    "documents": [],
+    "key": "SICAP (anunt de participare)::SCN1182894"
+  },
+  {
+    "source": "SICAP (anunt de participare)",
     "id": "SCN1182878",
     "title": "Serviciile de expertiza tehnica si documentatie de avizare a lucrarilor de reparatii – Refacere structura sarpanta din lemn la acoperie Cladire administrativa grupa tehnica Revizia de Vagoane Simeria",
     "authority": "RO 11054545 - SNTFC ,,CFR CALATORI\" SA",
@@ -62913,300 +62995,5 @@
       "keywords": []
     },
     "key": "TED::689076-2026"
-  },
-  {
-    "source": "SICAP (anunt de participare)",
-    "id": "SCN1180586",
-    "title": "Contract de achizitie publica de prestări servicii pentru întocmirea unei documentații -  studii DALI – ”Extindere Laborator de Medicina Nucleara, realizare cale de evacuare în situații de urgență și amenajare curte interioară – spațiu verde” din cadrul Spitalului Clinic Județean de Urgență \"Sfantul Ioan cel Nou” Suceava",
-    "authority": "4243983 - SPITALUL CLINIC JUDETEAN DE URGENTA\"SFANTUL IOAN CEL NOU\"SUCEAVA",
-    "cpv": [
-      "79314000-8"
-    ],
-    "published": "2026-10-05T16:45:04+03:00",
-    "deadline": "2026-10-19T15:00:00+03:00",
-    "value": "125000 RON",
-    "url": "https://e-licitatie.ro/pub/procedure/view/100333320/",
-    "match_reason": {
-      "cpv": [],
-      "keywords": [
-        "dali",
-        "studiu de fezabilitate"
-      ]
-    },
-    "requirements": [],
-    "documents": [],
-    "key": "SICAP (anunt de participare)::SCN1180586"
-  },
-  {
-    "source": "SICAP (anunt de participare)",
-    "id": "SCN1180583",
-    "title": "Servicii de proiectare și asistență tehnică din partea proiectantului și execuție lucrări pentru obiectivul „Refacerea instalației punctului termic a căminelor studențești C1, C2, C3",
-    "authority": "4541840 - UNIVERSITATEA PENTRU STIINTELE VIETII \" ION IONESCU DE LA BRAD\" DIN IASI",
-    "cpv": [
-      "45331100-7"
-    ],
-    "published": "2026-10-05T16:28:16+03:00",
-    "deadline": "2026-10-21T15:00:00+03:00",
-    "value": "909090,91 RON",
-    "url": "https://e-licitatie.ro/pub/procedure/view/100333317/",
-    "match_reason": {
-      "cpv": [],
-      "keywords": [
-        "proiectare",
-        "asistenta tehnica din partea proiectantului"
-      ]
-    },
-    "requirements": [
-      {
-        "name": "Pretul ofertei",
-        "description": "Componenta financiara",
-        "weight": 40.0
-      },
-      {
-        "name": "Eficiența energetică mărită",
-        "description": "Componenta tehnică",
-        "weight": 30.0
-      },
-      {
-        "name": "Reducerea suplimentară a emisiilor de gaze cu efect de seră",
-        "description": "Componenta tehnică",
-        "weight": 30.0
-      }
-    ],
-    "documents": [],
-    "key": "SICAP (anunt de participare)::SCN1180583"
-  },
-  {
-    "source": "SICAP (anunt de participare)",
-    "id": "CN1097099",
-    "title": "Executia lucrarilor pentru obiectivul de  investitii\t\"Amenajare pădure urbană în Municipiul Sebeș”- SMIS 359099",
-    "authority": "4331201 - Municipiul Sebes",
-    "cpv": [
-      "45112711-2"
-    ],
-    "published": "2026-10-05T16:15:00+03:00",
-    "deadline": "2026-11-09T15:00:00+02:00",
-    "value": "1066990 RON",
-    "url": "https://e-licitatie.ro/pub/procedure/view/100333315/",
-    "match_reason": {
-      "cpv": [],
-      "keywords": [
-        "arhitectura"
-      ]
-    },
-    "requirements": [
-      {
-        "name": "Pretul ofertei",
-        "description": "Componenta financiara",
-        "weight": 40.0
-      },
-      {
-        "name": "Manager de contract/Coordonator de contract",
-        "description": "Componenta tehnica",
-        "weight": 10.0
-      },
-      {
-        "name": "Perioada de garanție suplimentară a lucrărilor",
-        "description": "Componenta tehnica",
-        "weight": 5.0
-      },
-      {
-        "name": "Emisiile de CO2 utilaje",
-        "description": "Componenta tehnica",
-        "weight": 20.0
-      },
-      {
-        "name": "Lanț scurt de aprovizionare",
-        "description": "Componenta tehnica",
-        "weight": 15.0
-      },
-      {
-        "name": "Provenienta materialului dendrofloricol (mdf)",
-        "description": "Compnneta tehnica",
-        "weight": 10.0
-      }
-    ],
-    "documents": [],
-    "key": "SICAP (anunt de participare)::CN1097099"
-  },
-  {
-    "source": "SICAP (anunt de participare)",
-    "id": "SCN1180575",
-    "title": "PROIECTARE ȘI EXECUȚIE LUCRĂRI  (elaborarea documentațiilor tehnice DTAC și DTOE, elaborarea documentațiilor necesare obținerii avizelor și autorizațiilor,  verificarea tehnică de calitate a proiectării de către verificatori de proiecte atestați, asistență tehnică din partea proiectantului, execuția lucrărilor, mentenanța sistemului și instruirea personalului pentru exploatare ) PENTRU OBIECTIVUL",
-    "authority": "4375097 - ORASUL PETRILA",
-    "cpv": [
-      "45310000-3"
-    ],
-    "published": "2026-10-05T15:55:33+03:00",
-    "deadline": "2026-10-21T15:00:00+03:00",
-    "value": "1162799,17 RON",
-    "url": "https://e-licitatie.ro/pub/procedure/view/100333308/",
-    "match_reason": {
-      "cpv": [],
-      "keywords": [
-        "proiectare",
-        "asistenta tehnica din partea proiectantului"
-      ]
-    },
-    "requirements": [
-      {
-        "name": "Pretul ofertei",
-        "description": "Componenta financiara",
-        "weight": 40.0
-      },
-      {
-        "name": "2.1 Coordonator proiectare",
-        "description": "2.1 Coordonator proiectare – 10%, punctajul maxim 10 puncte: Participarea expertului propus pe o poziție similară –coordonator activități proiectare/sef de proiect - in cadrul unor contracte de proiectare (oricare din fazele de proiectare SF/DALI/PT/PT +DE) și/sau contracte \nde proiectare și execuție lucrari de reabilitare/modernizare/extindere statii de reincare electrica, similare sau superioare din punct de vedere al complexității",
-        "weight": 10.0
-      },
-      {
-        "name": "3.\t Reducerea termenului de executie a lucrarilor -  20 puncte",
-        "description": "3.\t Reducerea termenului de executie a lucrarilor -  20 puncte\nConform previzionarii termenul maxim de executare a contractului este de maxim  4 luni. In functie de organizarea executantului, a resurselor disponibile si a tehnologiilor utilizate, dar tinand cont   lucrarea poate fi realist realizata intr-un termen de minim 2 luna.  Autoritatea contractanta are scopul si urmareste avantajul sa selecteze un operator care poate sa aloce resurse si sa isi organizeze executia contractului, fara sa blocheze circulatia localitatii, in termenul cel mai scurt. In consecinta, ofertantul care oferteaza cel mai mic termen de executie a lucrarilor – primeste punctajul maxim de 20 puncte.",
-        "weight": 20.0
-      },
-      {
-        "name": "4. Garanție tehnică a lucrărilor suplimentara ofertată 20%",
-        "description": "Garanție tehnică a lucrărilor suplimentara ofertată 20%\nGarantia va fi fundamentata din punct de vedere tehnic, logistic și a resurselor prevăzute în ofertă, de natură să asigure satisfacerea cerințelor din caietul de sarcini. În aceste sens, autoritatea contractantă își rezervă dreptul de a analiza și verifica conformitatea termenului ofertat din punctul de vedere al asigurării îndeplinirii de către operatorii economici a cerințelor solicitate prin Caietul de sarcini, cu scopul protejării acesteia împotriva ofertelor care prevăd termene nesustenabile/care nu pot fi fundamentate.",
-        "weight": 20.0
-      },
-      {
-        "name": "2.2 Inginer proiectant retele – 5%,",
-        "description": "2.2 Inginer proiectant retele – 5%, punctajul maxim 5 puncte:  Participarea expertului propus pe o poziție similară – inginer proiectant instalatii electrice in cadrul unor contracte de proiectare (oricare din fazele de proiectare SF/DALI/PT/PT +DE) și/sau contracte de proiectare și execuție lucrari de reabilitare/modernizare/extindere statii de reincare electrica, similare sau superioare din punct de vedere al complexității.",
-        "weight": 5.0
-      },
-      {
-        "name": "2.3 Manager de contract/proiect – 5%,",
-        "description": "2.3 Manager de contract/proiect – 5%, punctajul maxim 5 puncte:  Participarea expertului propus pe o poziție similară •\tManager de contract/proiect in cadrul unor contracte de executie lucrari și/sau contracte de proiectare și execuție lucrari de reabilitare/modernizare/extindere statii de reincare electrica, similare sau superioare din punct de vedere al complexității.",
-        "weight": 5.0
-      }
-    ],
-    "documents": [],
-    "key": "SICAP (anunt de participare)::SCN1180575"
-  },
-  {
-    "source": "SICAP (achizitie directa)",
-    "id": "ADV1551143",
-    "title": "Servicii de proiectare si design interior (arhitectura de interior)",
-    "authority": "4267095 MINISTERUL AFACERILOR INTERNE",
-    "cpv": [
-      "79932000-6"
-    ],
-    "published": "2026-10-05T15:29:16+03:00",
-    "deadline": "2026-10-09T23:59:00+03:00",
-    "value": "120000.0",
-    "url": "https://e-licitatie.ro/pub/notices/adv-notices/view/100738495",
-    "match_reason": {
-      "cpv": [],
-      "keywords": [
-        "proiectare",
-        "arhitectura"
-      ]
-    },
-    "description": "Autoritatea contractantă achiziționează servicii de proiectare și design interior (inclusiv asistență de specialitate privind formularea specificațiilor tehnice minime pentru mobilierul/amenajările/accesoriile ce vor fi achiziționate printr-un alt contract, ulterior), conform cerințelor tehnice atașate prezentului anunț.",
-    "requirements": [
-      {
-        "name": "Conditii de participare",
-        "description": "Orice operator economic interesat poate depune ofertă până la data și ora limită stabilite prin prezentul anunț. Operatorii economici interesați trebuie să aibă un cont deschis la trezorerie în vederea efectuării plății facturii (În cazul în care operatorul economic nu deține cont deschis la trezoreria statului, acesta își va asuma printr-o declarație că, în cazul în care oferta sa va fi declarată câștigătoare, va proceda la deschiderea unui cont). Perioada de valabilitate a ofertei va fi de minim 60 zile calendaristice, având caracter ferm si obligatoriu din punct de vedere al continutului pe toata durata de valabilitate a ofertei. Ofertele vor fi elaborate astfel încât să rezulte că sunt îndeplinite în totalitate caracteristicile tehnice din specificatiile tehnice atasate prezentului anunt, precum și asumarea de către ofertant a tuturor cerințelor solicitate. Prin “asumare” nu se întelege simpla declarație cu privire la respectarea cerințelor, ci prezentarea informațiilor tehnice detaliate care să permită verificarea modului concret în care cerințele sunt îndeplinite. Oferta va fi transmisa la adresa de email: lizica.zainea@mai.gov.ro, până la termenul limită de primire oferte."
-      },
-      {
-        "name": "Conditii contractuale",
-        "description": "Ofertantul declarat câștigător va presta serviciile conform modelului de contract atașat prezentului anunț. Termen de plată: conform prevederilor O.M.F.P. nr. 1235 / 2003, în contul de trezorerie al operatorului economic declarat câștigător, prin Ordin de Plată, în conformitate cu prevederile art. 6, alin. (1) din Legea nr. 72 / 2013 privind măsurile pentru combaterea întârzierii în executarea obligațiilor de plată a unor sume de bani rezultând din contracte încheiate între profesioniști și între aceștia și autorități contractante."
-      },
-      {
-        "name": "Criteriul de atribuire",
-        "description": "Prezenta solicitare vizează o selecție de oferte, în regim concurențial, prin aplicarea criteriului de atribuire \"prețul cel mai scăzut”. Este obligatoriu ca operatorii economici interesați să respecte cerințele autorității contractante. CRITERIUL DE ATRIBUIRE SE VA APLICA DOAR OFERTELOR ADMISIBILE / CONFORME. Atunci când două sau mai multe oferte au o valoare egală a propunerii financiare și sunt clasate pe primul loc, în vederea departajării, autoritatea contractantă va solicita acestora depunerea de noi propuneri financiare pe adresa de e-mail lizica.zainea@mai.gov.ro"
-      }
-    ],
-    "documents": [
-      {
-        "name": "Caiet de sarcini + model contract.pdf",
-        "url": "https://e-licitatie.ro/pub/notices/adv-notices/view/100738495"
-      }
-    ],
-    "key": "SICAP (achizitie directa)::ADV1551143"
-  },
-  {
-    "source": "SICAP (achizitie directa)",
-    "id": "ADV1551091",
-    "title": "Servicii de elaborare studiu de Fezabilitate - “ Extindere și modernizare Secția Chimică la Termocentrale Constanța S.R.L.\"",
-    "authority": "RO 46549920 TERMOCENTRALE CONSTANTA S.R.L.",
-    "cpv": [
-      "79314000-8"
-    ],
-    "published": "2026-10-05T14:02:13+03:00",
-    "deadline": "2026-10-09T23:30:00+03:00",
-    "value": "130000.0",
-    "url": "https://e-licitatie.ro/pub/notices/adv-notices/view/100738422",
-    "match_reason": {
-      "cpv": [],
-      "keywords": [
-        "studiu de fezabilitate"
-      ]
-    },
-    "description": "Elaborare Temă de proiectare, întocmire Studiu de Fezabilitate, întocmire documentații necesare obținerii avizelor/ acordurilor/ autorizațiilor necesare, asistenta tehnica pe parcursul etapei de avizare. Detalii in caietul de sarcini atasat",
-    "requirements": [
-      {
-        "name": "Conditii de participare",
-        "description": "Conform documentatiei de ofertare atasate."
-      },
-      {
-        "name": "Conditii contractuale",
-        "description": "Conform documentatiei de ofertare atasate."
-      },
-      {
-        "name": "Criteriul de atribuire",
-        "description": "Pretul cel mai scazut"
-      }
-    ],
-    "documents": [
-      {
-        "name": "Documentatie de ofertare.pdf",
-        "url": "https://e-licitatie.ro/pub/notices/adv-notices/view/100738422"
-      }
-    ],
-    "key": "SICAP (achizitie directa)::ADV1551091"
-  },
-  {
-    "source": "SICAP (achizitie directa)",
-    "id": "ADV1551073",
-    "title": "ELABORAREA DOCUMENTAȚIEI TEHNICO-ECONOMICE, FAZA STUDIU DE FEZABILITATE pentru obiectivul de investiție imobiliară „ÎMPREJMUIRE PERIMETRALĂ ÎN CAZARMA 300 BACĂU”, Cod proiect: 2026-I-300",
-    "authority": "13683878 UNITATEA MILITARA 02384",
-    "cpv": [
-      "71241000-9"
-    ],
-    "published": "2026-10-05T13:32:18+03:00",
-    "deadline": "2026-10-12T11:00:00+03:00",
-    "value": "41246.22",
-    "url": "https://e-licitatie.ro/pub/notices/adv-notices/view/100738418",
-    "match_reason": {
-      "cpv": [
-        "71241000"
-      ],
-      "keywords": [
-        "studiu de fezabilitate"
-      ]
-    },
-    "description": "Unitatea Militară 02384 București dorește să achiziționeze servicii de ELABORAREA DOCUMENTAȚIEI TEHNICO-ECONOMICE, FAZA STUDIU DE FEZABILITATE pentru obiectivul de investiție imobiliară „ÎMPREJMUIRE PERIMETRALĂ ÎN CAZARMA 300 BACĂU”, Cod proiect: 2026-I-300, conform specificațiilor din documentația atașată. Durata efectivă de realizare a serviciilor de proiectare, faza Studiu de Fezabilitate, este de maximum 90 de zile calendaristice de prestare efectivă de la data menționată în ordinul de începere aferent acestei faze. Durata contractului este de maximum 9 luni de la data semnării de către ambele părți. Proiectul de investiție va cuprinde cel puțin următoarele obiecte:\n•\tObiect 1 –DEMOLARE ÎMPREJMUIRE PERIMETRALĂ;\n•\tObiect 2 – CONSTRUIRE ÎMPREJMUIRE PERIMETRALĂ;\n•\tObiect 3 – REȚEA DE ILUMINAT EXTERIOR;",
-    "requirements": [
-      {
-        "name": "Conditii de participare",
-        "description": "Nerespectarea instrucțiunilor, neprezentarea informațiilor solicitate completate în mod corespunzător și/sau transmiterea documentelor într-o formă improprie care face imposibilă vizualizarea conținutului acestora sunt activități realizate pe riscul ofertantului, iar eșecul de a depune o ofertă care să nu îndeplinească cerințele minime si obligatorii de calificare și instrucțiunile de prezentare/completare a documentelor indicate prin prezenta documentație poate conduce la respingerea ofertei ca fiind inacceptabilă/neconformă/neadecvată, cu aplicarea în mod corespunzător a dispozițiilor legale incidente. Ofertanții trebuie să transmită o oferta completă pentru toate activitățile ce fac obiectul acestui contract."
-      },
-      {
-        "name": "Conditii contractuale",
-        "description": "Ofertantul declarat câștigător, are obligația de a constitui garanția de bună execuție în cuantum de 10 % din valoarea contractului fără TVA. Modul de constituire: în condițiile art. 154 alin  (3), (4) din Legea 98/2016, actualizată, coroborat cu art. 39 alin (3) din HG 395/ 2016, actualizată.\nModul de restituire: conform art. 154², alin.(3), litera b) din Legea 98/2016, actualizată."
-      },
-      {
-        "name": "Criteriul de atribuire",
-        "description": "Prețul cel mai scăzut"
-      }
-    ],
-    "documents": [
-      {
-        "name": "20261005_N_##_Documentatie SF 2026-I-300 Bacau.rar.p7s",
-        "url": "https://e-licitatie.ro/pub/notices/adv-notices/view/100738418"
-      }
-    ],
-    "key": "SICAP (achizitie directa)::ADV1551073"
   }
 ]
