@@ -34,11 +34,17 @@ FIELDS = [
 
 
 def _build_query(days_back: int) -> str:
-    """Construieste query-ul in sintaxa TED expert search."""
+    """Construieste query-ul in sintaxa TED expert search.
+
+    form-type=competition: doar licitatii deschise. Fara el, cautarea pe CPV aducea
+    si atribuiri si modificari de contract (verificat: ~60% din rezultate), care
+    nu sunt oportunitati si nu au termen de depunere.
+    """
     cpv_clause = " OR ".join(f"classification-cpv={code}" for code in CPV_CODES)
     return (
         f"buyer-country={TED_BUYER_COUNTRY} "
         f"AND ({cpv_clause}) "
+        f"AND form-type=competition "
         f"AND publication-date >= today(-{days_back})"
     )
 
