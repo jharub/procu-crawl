@@ -1,5 +1,417 @@
 [
   {
+    "source": "SICAP (anunt de participare)",
+    "id": "SCN1182977",
+    "title": "EXECUȚIA LUCRĂRILOR în cadrul proiectului ,,DEZVOLTAREA INFRASTRUCTURII VERZI PENTRU CREȘTEREA REZILIENȚEI CLIMATICE ÎN ANINA”",
+    "authority": "3227912 - Orasul Anina (Primaria  Orasului  Anina Caras Severin)",
+    "cpv": [
+      "45112710-5"
+    ],
+    "published": "2026-12-08T17:57:25+02:00",
+    "deadline": "2026-12-24T15:00:00+02:00",
+    "value": "4320138,37 RON",
+    "url": "https://e-licitatie.ro/pub/procedure/view/100337877/",
+    "match_reason": {
+      "cpv": [],
+      "keywords": [
+        "arhitectura"
+      ]
+    },
+    "requirements": [
+      {
+        "name": "Pretul ofertei",
+        "description": "Componenta financiara",
+        "weight": 40.0
+      },
+      {
+        "name": "EXTINDEREA PERIOADEI DE GARANȚIE ACORDATĂ LUCRĂRILOR",
+        "description": "Componenta tehnică",
+        "weight": 30.0
+      },
+      {
+        "name": "GARANȚIA DE PRINDERE A MATERIALULUI VEGETAL",
+        "description": "Componenta tehnică",
+        "weight": 30.0
+      }
+    ],
+    "documents": [],
+    "key": "SICAP (anunt de participare)::SCN1182977"
+  },
+  {
+    "source": "SICAP (anunt de participare)",
+    "id": "SCN1182975",
+    "title": "Proiectare, execuție lucrări și asistență tehnică din partea proiectantului pe perioada execuției lucrărilor pentru obiectivul de investitii: Construire pod Mateieni, comuna Dimăcheni, județul Botoșani – 15262",
+    "authority": "14273221 - COMPANIA NATIONALA DE INVESTITII SA",
+    "cpv": [
+      "45200000-9"
+    ],
+    "published": "2026-12-08T16:48:25+02:00",
+    "deadline": "2026-12-28T15:00:00+02:00",
+    "value": "2842884,76 RON",
+    "url": "https://e-licitatie.ro/pub/procedure/view/100337875/",
+    "match_reason": {
+      "cpv": [],
+      "keywords": [
+        "proiectare",
+        "asistenta tehnica din partea proiectantului"
+      ]
+    },
+    "requirements": [
+      {
+        "name": "Pretul ofertei",
+        "description": "Componenta financiara",
+        "weight": 40.0
+      },
+      {
+        "name": "factorul tehnic 1 „Experiența personalului-cheie”",
+        "description": "\tsubfactorul tehnic 1.1.: Expert-cheie 1 – Manager de contract, pentru care se acordă un punctaj maxim de 8 puncte;\n\tsubfactorul tehnic 1.2.: Expert-cheie 2 – Inginer proiectant CFDP, pentru care se acordă un punctaj maxim de 8 puncte;\n\tsubfactorul tehnic 1.3.: Expert-cheie 3 – Șef de proiect- coordonator colectiv de proiectare – inginer CFDP, pentru care se acordă un punctaj maxim de 8 puncte;\n;",
+        "weight": 24.0
+      },
+      {
+        "name": "\tfactorul tehnic 2 „Perioada de garanție a lucrărilor”",
+        "description": "Pentru factorul de evaluare ”Perioada de garanție a lucrărilor” punctajul se acorda astfel:\n1.       Pentru o perioada de garanție a lucrărilor de 48 de luni se vor acorda 18 puncte;\n2.       Pentru o perioada de garanție de 60 de luni se vor acorda 36 de puncte;\n\nNota:\n1.       Perioada de garanție minim acceptată 36 de luni. Ofertarea unei perioade de garanție mai mica decât perioada minima de 36 de luni duce la declararea ofertei ca neconformă;\n2.       Perioada de garanție a lucrărilor maxima = 60 de luni. Autoritatea contractantă nu va puncta suplimentar ofertarea unei perioade de garanție a lucrărilor mai mare decât cea maxima precizata de 60 de luni. De asemenea, perioadele intermediare (intre 36 luni și 48 luni, și intre 48 luni și 60 luni), nu se vor puncta.",
+        "weight": 36.0
+      }
+    ],
+    "documents": [],
+    "key": "SICAP (anunt de participare)::SCN1182975"
+  },
+  {
+    "source": "SICAP (anunt de participare)",
+    "id": "SCN1182974",
+    "title": "Proiectare, executie lucrari și asistenta tehnica din partea proiectantului pe perioada executiei lucrarilor pentru obiectivul de investitie: „Construire școală gimnazială, str. Școlii nr. 7, sat Săhăteni, comuna Săhăteni, județul Buzău” - 12345",
+    "authority": "14273221 - COMPANIA NATIONALA DE INVESTITII SA",
+    "cpv": [
+      "45200000-9"
+    ],
+    "published": "2026-12-08T16:42:44+02:00",
+    "deadline": "2026-12-28T15:00:00+02:00",
+    "value": "14113088,4 RON",
+    "url": "https://e-licitatie.ro/pub/procedure/view/100337874/",
+    "match_reason": {
+      "cpv": [],
+      "keywords": [
+        "proiectare",
+        "asistenta tehnica din partea proiectantului"
+      ]
+    },
+    "requirements": [
+      {
+        "name": "factorul tehnic 1 „Experiența personalului-cheie”",
+        "description": "\tsubfactorul tehnic 1.1.: Expert-cheie 1 – Manager de contract, pentru care se acordă un punctaj maxim de 6 puncte;\n\tsubfactorul tehnic 1.2.: Expert-cheie 2 – Arhitect cu drept de semnătură, pentru care se acordă un punctaj maxim de 6 puncte;\n\tsubfactorul tehnic 1.3.: Expert-cheie 3 – Inginer proiectant pentru specialitatea structură, pentru care se acordă un punctaj maxim de 6 puncte;\n\tsubfactorul tehnic 1.4.: Expert-cheie 4 – IInginer proiectant pentru specialitatea instalații sanitare, pentru care se acordă un punctaj maxim de 6 puncte;",
+        "weight": 24.0
+      },
+      {
+        "name": "Pretul ofertei",
+        "description": "Componenta financiara",
+        "weight": 40.0
+      },
+      {
+        "name": "\tfactorul tehnic 2 „Perioada de garanție acordată lucrării”",
+        "description": "Pentru factorul de evaluare ”Perioada de garantie a lucrărilor” punctajul se acorda astfel:\n1.       Pentru o perioada de garantie a lucrarilor de 48 de luni se vor acorda 18 puncte;\n2.       Pentru o perioada de garantie de 60 de luni se vor acorda 36 de puncte;",
+        "weight": 36.0
+      }
+    ],
+    "documents": [],
+    "key": "SICAP (anunt de participare)::SCN1182974"
+  },
+  {
+    "source": "SICAP (anunt de participare)",
+    "id": "CN1098920",
+    "title": "Servicii de proiectare, asistenta tehnica din partea proiectantului pe parcursul desfasurarii lucrarilor si executie lucrari pentru obiectivul de investitii: \n „ Implementarea unui sistem de Alimentare Centralizată cu Energie Termică (SACET) realizat utilizând cogenerarea de înaltă eficiență din biomasă în comuna Săcuieu, jud. Cluj”",
+    "authority": "5698118 - COMUNA SACUIEU (PRIMARIA SACUIEU CLUJ)",
+    "cpv": [
+      "45232140-5"
+    ],
+    "published": "2026-12-08T13:00:03+02:00",
+    "deadline": "2027-01-28T15:00:00+02:00",
+    "value": "25940291,07 RON",
+    "url": "https://e-licitatie.ro/pub/procedure/view/100337791/",
+    "match_reason": {
+      "cpv": [],
+      "keywords": [
+        "proiectare",
+        "asistenta tehnica din partea proiectantului"
+      ]
+    },
+    "requirements": [
+      {
+        "name": "Pretul ofertei",
+        "description": "Componenta financiara",
+        "weight": 1.0
+      },
+      {
+        "name": "Costul de operare pe 15 ani",
+        "description": "Se evalueaza costul de operare al SACET pe o perioada de analiza de 15 ani de la punerea in functiune, exprimat ca valoare actualizata, in lei fara TVA. Costul se calculeaza in Fisa ofertant SACET CHP, pe baza bilantului energetic anual, a consumului de biomasa si a costurilor declarate de ofertant, precum si a parametrilor publicati de autoritatea contractanta. Pretul ofertei nu se include in acest factor, fiind evaluat distinct prin factorul 1.1.\nCostul anual de operare cuprinde urmatoarele elemente:\n•\tcostul biomasei – cantitatea anuala de biomasa necesara instalatiei CHP si cazanului de varf, exprimata in tone la umiditatea de referinta de 50%, inmultita cu pretul de referinta al biomasei;\n•\tcostul mentenantei planificate – mentenanta preventiva a instalatiei CHP (gazeificator, motor, generator, curatarea gazului de sinteza), a cazanului de varf, a uscatorului si a instalatiilor de alimentare cu biomasa, a stocarii termice, pompelor si retelei, a automatizarii si a sistemului DCS/S",
+        "weight": 30.0
+      },
+      {
+        "name": "Capacitatea utila de stocare termica",
+        "description": "Se evalueaza capacitatea utila de stocare a energiei termice a acumulatorului/acumulatoarelor de caldura incluse in solutia ofertata, exprimata in MWh, si nu volumul geometric al rezervoarelor. Capacitatea utila se calculeaza astfel:\nCstoc,util = V x ρ x cp x ΔTutil / 3.600.000   [MWh]\nunde:\n•\tV – volumul de apa al acumulatorului/acumulatoarelor, in mc;\n•\tρ – densitatea apei, 970 kg/mc, valoare comuna pentru toti ofertantii;\n•\tcp – caldura specifica a apei, 4,197 kJ/(kg·K), valoare comuna pentru toti ofertantii;\n•\tΔTutil – diferenta dintre temperatura de incarcare si temperatura minima la care energia stocata poate fi livrata efectiv in retea, in K, corelata cu diagrama de reglaj a retelei (temperatura maxima pe tur 90 °C, temperatura de calcul pe retur 45 °C). ΔTutil reprezinta diferenta de temperatura efectiv disponibila pentru livrarea energiei, nu diferenta teoretica maxima din rezervor.\nCerinta minima obligatorie din caietul de sarcini este o capacitate utila de stocare de minimum",
+        "weight": 10.0
+      },
+      {
+        "name": "2.2. Emisiile atmosferice ale instalatiei de cogenerare (CHP)",
+        "description": "Se evalueaza concentratiile maxime garantate de oxizi de azot (NOx, exprimati ca NO2) si de dioxid de sulf (SO2) in gazele de ardere evacuate de instalatia de cogenerare, in mg/Nmc, raportate la gaze uscate, temperatura de 273,15 K, presiunea de 101,3 kPa si continutul de oxigen de 15%, la sarcina nominala si la combustibilul declarat de ofertant. In cazul mai multor unitati CHP, se ia in calcul cea mai mare valoare garantata dintre unitati.\nValorile-limita obligatorii din caietul de sarcini, stabilite conform Legii nr. 188/2018 si studiului de fezabilitate, sunt: NOx – 190 mg/Nmc si SO2 – 15 mg/Nmc. Emisiile instalatiei CHP se evalueaza separat de cele ale cazanului de varf, astfel incat performanta sursei de baza sa nu poata fi compensata de performanta cazanului.",
+        "weight": 10.0
+      },
+      {
+        "name": "2.3. Emisiile atmosferice ale cazanului de varf",
+        "description": "Se evalueaza concentratiile maxime garantate de NOx (exprimati ca NO2) si de pulberi in gazele de ardere ale cazanului/cazanelor de varf pe biomasa, in mg/Nmc, raportate la gaze uscate, 273,15 K, 101,3 kPa si continut de oxigen de 6%, la sarcina nominala si la combustibilul declarat de ofertant. In cazul mai multor cazane, se ia in calcul cea mai mare valoare garantata.\nValorile-limita obligatorii din caietul de sarcini, stabilite conform Legii nr. 188/2018 si studiului de fezabilitate, sunt: NOx – 500 mg/Nmc si pulberi – 50 mg/Nmc. Pentru SO2 nu se stabileste subfactor, deoarece cazanul arde exclusiv biomasa lemnoasa solida, pentru care valoarea-limita nu se aplica.",
+        "weight": 8.0
+      },
+      {
+        "name": "2.4. Nivelul de zgomot garantat la 1 m",
+        "description": "Se evalueaza nivelul maxim garantat al presiunii acustice, in dB(A), la 1 m de incinta/containerul unitatii CHP sau de echipamentul care genereaza nivelul maxim de zgomot, la sarcina nominala. Se ia in calcul cea mai mare valoare garantata dintre echipamentele sursei. Valoarea-limita obligatorie, conform studiului de fezabilitate, este de 85 dB(A) la 1 m.\nCelelalte niveluri acustice – la 10 m de cladiri si la limita amplasamentului (maximum 65 dB(A)), respectiv la fatada cladirilor rezidentiale (maximum 55 dB(A) ziua si 45 dB(A) noaptea) – raman cerinte minime obligatorii si nu se puncteaza.",
+        "weight": 7.0
+      },
+      {
+        "name": "2.5. Randamentul electric net al instalatiei CHP",
+        "description": "Se evalueaza randamentul electric net garantat al instalatiei de cogenerare, la sarcina nominala, calculat astfel:\nηel,net = (Pel,brut – Paux,CHP) / Pcomb x 100   [%]\nunde:\n•\tPel,brut – puterea electrica bruta la bornele generatorului/generatoarelor, in kW;\n•\tPaux,CHP – puterea electrica absorbita de consumatorii necesari functionarii instalatiei CHP (gazeificator, motor, curatarea si racirea gazului de sinteza, pompe si ventilatoare proprii, transportoarele de alimentare cu combustibil a instalatiei CHP, uscarea biomasei destinate instalatiei CHP), exclusiv tocarea biomasei, in kW;\n•\tPcomb – puterea termica a combustibilului introdus in instalatia CHP, determinata pe baza puterii calorifice inferioare a biomasei la umiditatea de alimentare, in kW.\nIn cazul mai multor unitati CHP, randamentul se calculeaza pentru ansamblul acestora, ca raport intre sumele puterilor.\nCerinta minima obligatorie, conform studiului de fezabilitate, este un randament electric al instalatiei CHP de minimum 2",
+        "weight": 7.0
+      },
+      {
+        "name": "2.6. Randamentul termic util al instalatiei CHP",
+        "description": "Se evalueaza randamentul termic util garantat al instalatiei de cogenerare, la sarcina nominala, calculat astfel:\nηt,CHP = Qt,util,CHP / Pcomb x 100   [%]\nunde: Qt,util,CHP – puterea termica utila livrata de instalatia CHP in circuitul de apa calda al SACET (retea si/sau stocare), in kW, exclusiv caldura utilizata pentru uscarea biomasei si caldura evacuata prin racitoarele de tip dry-cooler; Pcomb – puterea termica a combustibilului, definita la factorul 2.5.\nSe puncteaza cel mai mare randament termic util garantat al instalatiei CHP, fara prag de referinta. Energia termica luata in calcul este energia disponibila pentru retea si/sau pentru stocarea termica utila, cu delimitarea separata a caldurii utilizate intern pentru uscarea biomasei, care nu se ia in calcul. Randamentul global minim al instalatiei CHP, de 80%, ramane cerinta minima obligatorie si nu se puncteaza.",
+        "weight": 7.0
+      },
+      {
+        "name": "2.7. Randamentul termic al cazanului de varf",
+        "description": "Se evalueaza randamentul termic garantat al cazanului/cazanelor de varf pe biomasa, la sarcina nominala, la combustibilul declarat de ofertant (clasa si umiditatea maxima admisa), raportat la puterea calorifica inferioara. In cazul mai multor cazane, se ia in calcul cel mai mic randament garantat. Cerinta minima obligatorie, conform studiului de fezabilitate, este un randament termic de minimum 88%.",
+        "weight": 7.0
+      },
+      {
+        "name": "2.8. Timpul de interventie service",
+        "description": "Se evalueaza timpul maxim garantat de interventie la amplasament, in ore, calculat de la notificarea transmisa de beneficiar pana la sosirea personalului calificat pentru diagnosticarea si remedierea defectiunilor echipamentelor SACET (unitati CHP, cazan de varf, uscator, instalatii de alimentare cu biomasa, statie de pompare, automatizare si DCS/SCADA). Timpul garantat se aplica pe toata perioada de garantie, 24 de ore din 24, 7 zile din 7.\nTimpul maxim obligatoriu de interventie, prevazut in caietul de sarcini, este de 24 de ore; ofertele care il depasesc sunt neconforme.",
+        "weight": 6.0
+      },
+      {
+        "name": "2.9. Disponibilitatea anuala garantata a SACET – pondere 7%",
+        "description": "Se evalueaza disponibilitatea anuala garantata a sistemului integrat de producere, stocare si livrare a energiei termice, exprimata prin numarul maxim de ore pe an de indisponibilitate neplanificata imputabila contractantului, garantat de ofertant. Disponibilitatea anuala echivalenta se calculeaza astfel:\nD = (Han – Hind) / Han x 100   [%]\nunde: Han – numarul de ore calendaristice ale anului; Hind – numarul de ore de indisponibilitate neplanificata imputabila contractantului, respectiv orele in care, din cauze ce tin de proiectare, echipamente, materiale, executie sau de neindeplinirea obligatiilor din perioada de garantie, sistemul nu asigura livrarea energiei termice la parametrii diagramei de reglaj.\nNu se considera indisponibilitate orele de mentenanta planificata aprobate de beneficiar si orele determinate de cauze neimputabile contractantului, precum lipsa sau neconformitatea biomasei furnizate de beneficiar, intreruperile retelei electrice publice, exploatarea necorespunzatoare",
+        "weight": 7.0
+      }
+    ],
+    "documents": [],
+    "key": "SICAP (anunt de participare)::CN1098920"
+  },
+  {
+    "source": "SICAP (anunt de participare)",
+    "id": "SCN1182963",
+    "title": "Acord Cadru servicii de evaluare a bunurilor mobile si imobile DGRFP Craiova",
+    "authority": "4416952 - DIRECTIA GENERALA REGIONALA A FINANTELOR PUBLICE CRAIOVA",
+    "cpv": [
+      "71319000-7"
+    ],
+    "published": "2026-12-08T12:28:12+02:00",
+    "deadline": "2026-12-22T15:00:00+02:00",
+    "value": "600000 RON",
+    "url": "https://e-licitatie.ro/pub/procedure/view/100337773/",
+    "match_reason": {
+      "cpv": [
+        "71319000"
+      ],
+      "keywords": []
+    },
+    "requirements": [
+      {
+        "name": "Pretul ofertei",
+        "description": "Componenta financiara",
+        "weight": 90.0
+      },
+      {
+        "name": "Componenta calitativa",
+        "description": "Durata de prestare propusă pentru un raport de evaluare",
+        "weight": 10.0
+      }
+    ],
+    "documents": [],
+    "key": "SICAP (anunt de participare)::SCN1182963"
+  },
+  {
+    "source": "SICAP (achizitie directa)",
+    "id": "ADV1560969",
+    "title": "Servicii de proiectare (DTAC și PTE), asistență tehnică din partea proiectantului și elaborare a documentației As-Built pentru obiectivul de investiții „Reabilitare bloc de locuințe – str. Simion Bărnuțiu nr. 52, scările A și B, municipiul Timișoara”",
+    "authority": "RO 3041480 AQUATIM S.A. Timisoara",
+    "cpv": [
+      "71220000-6"
+    ],
+    "published": "2026-12-08T12:27:40+02:00",
+    "deadline": "2026-12-15T12:19:26+02:00",
+    "value": "189000.0",
+    "url": "https://e-licitatie.ro/pub/notices/adv-notices/view/100750891",
+    "match_reason": {
+      "cpv": [
+        "71220000"
+      ],
+      "keywords": [
+        "proiectare",
+        "asistenta tehnica din partea proiectantului"
+      ]
+    },
+    "description": "AQUATIM S.A. invită operatorii economici interesați să depună oferte pentru elaborarea documentațiilor DTAC și PTE, asistență tehnică din partea proiectantului și elaborarea documentației As-Built pentru investiția „Reabilitare bloc de locuințe – str. Simion Bărnuțiu nr. 52, scările A și B”, municipiul Timișoara, conform caietului de sarcini anexat.\n\nDocumentația suplimentară și anexele se pot solicita la patricia.bosteoca@aquatim.ro. Ofertele se transmit la aceeași adresă până la 15.12.2026, ora 11:00.",
+    "requirements": [
+      {
+        "name": "Conditii de participare",
+        "description": "Conform caietului de sarcini"
+      },
+      {
+        "name": "Conditii contractuale",
+        "description": "Durata totală estimată a contractului este de 17 luni, repartizată astfel:\n- Etapa I – Proiectare: maximum 5 luni de la transmiterea ordinului de începere a serviciilor.\n- Etapa II – Asistență tehnică și documentație As-Built: maximum 12 luni, de la data ordinului de începere a lucrărilor până la recepția la terminarea acestora.\nÎntre finalizarea Etapei I și începerea lucrărilor, obligațiile aferente Etapei II se suspendă. Plata Etapei I se efectuează integral la finalizarea și recepția serviciilor de proiectare, iar plata Etapei II se efectuează în funcție de progresul lucrărilor, pe baza documentelor justificative prevăzute în caietul de sarcini."
+      },
+      {
+        "name": "Criteriul de atribuire",
+        "description": "Contractul se atribuie pe baza criteriului „prețul cel mai scăzut”, dintre ofertele care îndeplinesc cerințele caietului de sarcini. Clasamentul se stabilește în ordinea crescătoare a prețului total ofertat, exprimat în lei, fără TVA.\n\nOferta va cuprinde propunerea tehnică și propunerea financiară, cu toate pozițiile A–E din centralizatorul de prețuri completate. Valoarea cumulată a pozițiilor D – Asistență tehnică și E – Documentație As-Built trebuie să reprezinte cel puțin 25% din valoarea totală ofertată."
+      }
+    ],
+    "documents": [
+      {
+        "name": "documentatie anunt.pdf",
+        "url": "https://e-licitatie.ro/pub/notices/adv-notices/view/100750891"
+      }
+    ],
+    "key": "SICAP (achizitie directa)::ADV1560969"
+  },
+  {
+    "source": "SICAP (achizitie directa)",
+    "id": "ADV1560962",
+    "title": "Servicii de expertiza pentru expertiza pentru evaluarea pagubei a 8 terminale Matra",
+    "authority": "4267230 Serviciul de Telecomunicatii Speciale",
+    "cpv": [
+      "71319000-7"
+    ],
+    "published": "2026-12-08T12:07:35+02:00",
+    "deadline": "2026-12-17T23:30:00+02:00",
+    "value": "2000.0",
+    "url": "https://e-licitatie.ro/pub/notices/adv-notices/view/100750885",
+    "match_reason": {
+      "cpv": [
+        "71319000"
+      ],
+      "keywords": []
+    },
+    "description": "Servicii de expertiza pentru expertiza pentru evaluarea pagubei a 8 terminale Matra",
+    "requirements": [
+      {
+        "name": "Conditii de participare",
+        "description": "1.Prestarea serviciilor se va realiza in maxim 20 zile de la data finalizarii achizitiei in SEAP. 2.Vor depune oferte numai operatorii economici care pot oferta si presta serviciile respectiv evaluatori autorizati ANEVAR-EBM; 3.Ofertele care nu indeplinesc cerintele mentionate nu vor fi luate in considerare; 4.Plata se va face doar in baza facturii emisa si transmisa prin sistemul naţional RO e-Factura, potrivit prevederilor OUG nr. 120/2021, cu modificările si completările ulterioare.."
+      },
+      {
+        "name": "Conditii contractuale",
+        "description": "Achizitia directa se va realiza prin lansarea unei comenzi/contract."
+      },
+      {
+        "name": "Criteriul de atribuire",
+        "description": "pretul cel mai scazut"
+      }
+    ],
+    "documents": [],
+    "key": "SICAP (achizitie directa)::ADV1560962"
+  },
+  {
+    "source": "SICAP (anunt de participare)",
+    "id": "SCN1182956",
+    "title": "Proiectare, execuție lucrări și asistență tehnică din partea proiectantului pe perioada execuției lucrărilor pentru obiectivul de investitii: Finalizare lucrări - “ Construire Centru Cultural - proiect tip - varianta V1 - în localitatea Borod, sat Borozel nr. 133, județul Bihor” – 2959",
+    "authority": "14273221 - COMPANIA NATIONALA DE INVESTITII SA",
+    "cpv": [
+      "45200000-9"
+    ],
+    "published": "2026-12-08T11:34:40+02:00",
+    "deadline": "2026-12-28T15:00:00+02:00",
+    "value": "7303348,24 RON",
+    "url": "https://e-licitatie.ro/pub/procedure/view/100337757/",
+    "match_reason": {
+      "cpv": [],
+      "keywords": [
+        "proiectare",
+        "asistenta tehnica din partea proiectantului"
+      ]
+    },
+    "requirements": [
+      {
+        "name": "factorul tehnic 1 „Experiența personalului-cheie”",
+        "description": "\tsubfactorul tehnic 1.1.: Expert-cheie 1 – Manager de contract, pentru care se acordă un punctaj maxim de 6 puncte;\n\tsubfactorul tehnic 1.2.: Expert-cheie 2 – Arhitect cu drept de semnătură, pentru care se acordă un punctaj maxim de 6 puncte;\n\tsubfactorul tehnic 1.3.: Expert-cheie 3 – Inginer proiectant pentru specialitatea structură de rezistență, pentru care se acordă un punctaj maxim de 6 puncte;\n\tsubfactorul tehnic 1.4.: Expert-cheie 4 – IInginer proiectant pentru specialitatea instalații sanitare, pentru care se acordă un punctaj maxim de 6 puncte;",
+        "weight": 24.0
+      },
+      {
+        "name": "Pretul ofertei",
+        "description": "Componenta financiara",
+        "weight": 40.0
+      },
+      {
+        "name": "\tfactorul tehnic 2 „Perioada de garanție acordată lucrării”",
+        "description": "Pentru factorul de evaluare ”Perioada de garantie a lucrărilor” punctajul se acorda astfel:\n1.       Pentru o perioada de garantie a lucrarilor de 48 de luni se vor acorda 18 puncte;\n2.       Pentru o perioada de garantie de 60 de luni se vor acorda 36 de puncte;",
+        "weight": 36.0
+      }
+    ],
+    "documents": [],
+    "key": "SICAP (anunt de participare)::SCN1182956"
+  },
+  {
+    "source": "SICAP (achizitie directa)",
+    "id": "ADV1560870",
+    "title": "Achizitie Documentatie tehnica in vederea reabilitarii Adapost ALA Terminal T1",
+    "authority": "9671409 R.A. AEROPORTUL IASI",
+    "cpv": [
+      "71322000-1"
+    ],
+    "published": "2026-12-08T09:44:34+02:00",
+    "deadline": "2026-12-11T11:00:00+02:00",
+    "value": "78500.0",
+    "url": "https://e-licitatie.ro/pub/notices/adv-notices/view/100750774",
+    "match_reason": {
+      "cpv": [
+        "71322000"
+      ],
+      "keywords": [
+        "proiectare"
+      ]
+    },
+    "description": "Achizitie Documentatie tehnica in vederea reabilitarii Adapost ALA Terminal T1, conform Caietului de sarcini atasat. Se precizează că referirile din prezentul Caiet de sarcini la „tema de proiectare” vor fi interpretate ca referindu-se la cerințele și specificațiile tehnice cuprinse în Caietul de sarcini, acesta reprezentând documentul care definește tema și baza de elaborare a documentației tehnice. Nu există o temă de proiectare distinctă, elaborată separat.",
+    "requirements": [
+      {
+        "name": "Conditii de participare",
+        "description": "Operatorii economici interesati, vor posta in propriul catalog SEAP, un produs care sa corespunda pachetului solicitat. In denumirea produsului (nu la numarul de referinta) , se va face OBLIGATORIU referire la prezentul anunt ADV (spre exemplu : produs conform ADV…) ATENTIE! Ofertele nepostate in SEAP pana la data limita de depunere, nu vor fi supuse evaluarii!  Operatorii economici interesați vor transmite, la adresa de e-mail catalin.pavaluc@aeroport.ro, următoarele documente: Propunerea tehnică, care va include o prezentare comparativă și detaliată a serviciilor ofertate, în scopul demonstrării conformității acestora cu toate cerințele și specificațiile tehnice prevăzute în Caietul de sarcini. Oferta financiară, elaborată cu respectarea cerințelor, stabilite prin Caietul de sarcini."
+      },
+      {
+        "name": "Conditii contractuale",
+        "description": "Data finalizarii achizitiei in SEAP reprezinta comnada ferma. Nerespectarea termenului de livrare indicat, conduce la anularea achizitiei in SEAP."
+      },
+      {
+        "name": "Criteriul de atribuire",
+        "description": "Pretul cel mai scazut dintre ofertele conforme"
+      }
+    ],
+    "documents": [
+      {
+        "name": "CS DT adapost ala.pdf",
+        "url": "https://e-licitatie.ro/pub/notices/adv-notices/view/100750774"
+      }
+    ],
+    "key": "SICAP (achizitie directa)::ADV1560870"
+  },
+  {
+    "source": "SICAP (anunt de participare)",
+    "id": "SCN1182948",
+    "title": "Repararea canalului pentru revizia trenurilor de la linia 7 – proiectare la Revizia de Vagoane Iasi",
+    "authority": "RO 11054545 - SNTFC ,,CFR CALATORI\" SA",
+    "cpv": [
+      "79930000-2"
+    ],
+    "published": "2026-12-08T08:42:55+02:00",
+    "deadline": "2026-12-21T15:00:00+02:00",
+    "value": "35000 RON",
+    "url": "https://e-licitatie.ro/pub/procedure/view/100337749/",
+    "match_reason": {
+      "cpv": [],
+      "keywords": [
+        "proiectare"
+      ]
+    },
+    "requirements": [],
+    "documents": [],
+    "key": "SICAP (anunt de participare)::SCN1182948"
+  },
+  {
     "source": "TED",
     "id": "850651-2026",
     "title": "România – Lucrări de drumuri – MODERNIZARI/REPARATII 29 STRAZI DIN COMUNA CHIAJNA, JUDETUL ILFOV",
@@ -58840,576 +59252,5 @@
     ],
     "documents": [],
     "key": "SICAP (anunt de participare)::SCN1180802"
-  },
-  {
-    "source": "SICAP (anunt de participare)",
-    "id": "SCN1180799",
-    "title": "Servicii de proiectare, asistenta tehnica din partea proiectantului si execuție lucrări pentru obiectivul de investitie: “Realizare gospodărie de apă pentru asigurarea necesarului de apă în zona străzii Pepinierii și a străzilor adiacente, satul Budești, comuna Budești, județul Vâlcea”",
-    "authority": "2574085 - Comuna Budesti",
-    "cpv": [
-      "45232150-8"
-    ],
-    "published": "2026-10-09T18:38:27+03:00",
-    "deadline": "2026-10-16T15:00:00+03:00",
-    "value": "1325789,71 RON",
-    "url": "https://e-licitatie.ro/pub/procedure/view/100333717/",
-    "match_reason": {
-      "cpv": [],
-      "keywords": [
-        "proiectare",
-        "asistenta tehnica din partea proiectantului"
-      ]
-    },
-    "requirements": [
-      {
-        "name": "Pretul ofertei",
-        "description": "Componenta financiara",
-        "weight": 40.0
-      },
-      {
-        "name": "Experiența experților cheie",
-        "description": "Componenta tehnica",
-        "weight": 25.0
-      },
-      {
-        "name": "Garanție tehnică a lucrărilor suplimentar ofertată",
-        "description": "Componenta tehnica",
-        "weight": 15.0
-      },
-      {
-        "name": "Factor de mediu 1 – Performanța de mediu dovedită a utilajelor și a materialelor",
-        "description": "Componenta tehnica",
-        "weight": 8.0
-      },
-      {
-        "name": "Factor de mediu 2 – Protecția resursei de apă dovedită prin analize și acreditări",
-        "description": "Componenta tehnica",
-        "weight": 7.0
-      },
-      {
-        "name": "Factor social – Capacitate social-ocupațională dovedită documentar",
-        "description": "Componenta tehnica",
-        "weight": 5.0
-      }
-    ],
-    "documents": [],
-    "key": "SICAP (anunt de participare)::SCN1180799"
-  },
-  {
-    "source": "SICAP (anunt de participare)",
-    "id": "SCN1180796",
-    "title": "SERVICII DE PROIECTARE SI EXECUTIE LUCRARI IN CADRUL PROIECTULUI ,,MODERNIZARE DRUMURI DE INTERES LOCAL IN COMUNA BURJUC, JUDEȚUL HUNEDOARA”",
-    "authority": "4374261 - COMUNA  BURJUC",
-    "cpv": [
-      "45233120-6"
-    ],
-    "published": "2026-10-09T15:37:45+03:00",
-    "deadline": "2026-10-27T15:00:00+02:00",
-    "value": "5981873,5 RON",
-    "url": "https://e-licitatie.ro/pub/procedure/view/100333711/",
-    "match_reason": {
-      "cpv": [],
-      "keywords": [
-        "proiectare"
-      ]
-    },
-    "requirements": [
-      {
-        "name": "Pretul ofertei",
-        "description": "Componenta financiara",
-        "weight": 40.0
-      },
-      {
-        "name": "Gradul de adecvare al graficului gan.de real.a inv.pub.de tip GANTT, in care trebuie incluse atat activ.de proiectare si cele de executie a lucrarilor (durata, succesiunea si interrelationarea acestora), precum si evid.drumului critic, identif.pct.cheie de control (jaloanelor) si a resurselor alocate pentru real.activitatilor in cadrul Ctr., prin raportare la metodologia de proiect. si exec.",
-        "description": "Componenta tehnică",
-        "weight": 20.0
-      },
-      {
-        "name": "Demonstrarea unei metodologii corespunzătoare pentru asigurarea serviciilor de proiectare care trebuie sa fie realizate la parametrii calitativi solicitați, inclusiv prezentarea si detalierea Planului de management al calității pentru activitatea de proiectare.",
-        "description": "Componenta tehnică",
-        "weight": 30.0
-      },
-      {
-        "name": "Gradul de utilizare a materialelor reciclate concretizat in cantitatea de material reciclat care este utilizat pentru executarea lucrarilor",
-        "description": "Componenta tehnică",
-        "weight": 10.0
-      }
-    ],
-    "documents": [],
-    "key": "SICAP (anunt de participare)::SCN1180796"
-  },
-  {
-    "source": "SICAP (anunt de participare)",
-    "id": "SCN1180787",
-    "title": "Contract de servicii de proiectare și execuție de lucrări - post de transformare și branșament electric",
-    "authority": "4297908 - Inspectoratul pentru Situații de Urgență “Anghel Saligny” al Județului Vrancea",
-    "cpv": [
-      "45317200-4"
-    ],
-    "published": "2026-10-09T14:18:55+03:00",
-    "deadline": "2026-10-28T15:00:00+02:00",
-    "value": "330222,27 RON",
-    "url": "https://e-licitatie.ro/pub/procedure/view/100333701/",
-    "match_reason": {
-      "cpv": [],
-      "keywords": [
-        "proiectare"
-      ]
-    },
-    "requirements": [
-      {
-        "name": "Pretul ofertei",
-        "description": "Componenta financiara",
-        "weight": 40.0
-      },
-      {
-        "name": "Experiența proiectantului",
-        "description": "Se va puncta experiența profesională specifică a proiectantului, demonstrată prin activitatea  desfășurată în domeniul proiectării, materializată prin elaborarea și coordonarea unor proiecte similare ca natură celor care fac obiectul achiziției. Prin activități similare se înțeleg servicii prestate pentru obiectivele de investiții comparabile ca întindere și complexitate cu cele care fac obiectul acestei achiziții.",
-        "weight": 30.0
-      },
-      {
-        "name": "Experiența concretizată în execuția de obiective de investiții similare",
-        "description": "Se va puncta experiența profesională specifică a ofertantului, demonstrată prin execuția de activități similare celor care fac obiectul achiziției. Prin activități similare se înțeleg lucrări efectuate pentru obiectivele de investiții comparabile ca întindere și complexitate cu cele care fac obiectul acestei achiziții.",
-        "weight": 30.0
-      }
-    ],
-    "documents": [],
-    "key": "SICAP (anunt de participare)::SCN1180787"
-  },
-  {
-    "source": "SICAP (achizitie directa)",
-    "id": "ADV1552018",
-    "title": "Servicii de elaborare a Studiului de fezabilitate, documentației pentru obținerea avizelor și acordurilor, pentru realizarea obiectivului de investiții “Instalarea de noi capacități de producere a energiei din surse solare pentru autoconsum, cu capacități de stocare, la sediul IPJ Dambovita",
-    "authority": "4279790 INSPECTORATUL DE POLITIE AL JUDETULUI DAMBOVITA",
-    "cpv": [
-      "71241000-9"
-    ],
-    "published": "2026-10-09T14:18:50+03:00",
-    "deadline": "2026-10-13T10:00:00+03:00",
-    "value": "49586.78",
-    "url": "https://e-licitatie.ro/pub/notices/adv-notices/view/100739607",
-    "match_reason": {
-      "cpv": [
-        "71241000"
-      ],
-      "keywords": []
-    },
-    "description": "Elaborarea Studiului de fezabilitate, documentației pentru obținerea avizelor și acordurilor, pentru realizarea obiectivului de investiții “ Instalarea de noi capacități de producere a energiei din surse solare pentru autoconsum, cu capacități de stocare, la sediul Inspectoratului de Poliție Județean Dâmbovița” prin apelul de proiecte “Sprijinirea investițiilor în noi capacități de producere a energiei electrice produsă din surse regenerabile de energie solară cu capacități de stocare integrate, pentru autoconsum pentru entități publice” CONFORM PREVEDERILOR CAIETULUI DE SARCINI.",
-    "requirements": [
-      {
-        "name": "Conditii de participare",
-        "description": "Se vor respecta toate condițiile din caietul de sarcini. Oferta se va transmite pe email la achizitii@db.politiaromana.ro"
-      },
-      {
-        "name": "Conditii contractuale",
-        "description": "Toate aspectele și cerințele menționate în prezentul Caiet de Sarcini sunt obligatorii. Nu sunt acceptate oferte alternative. \nTermenul de livrare completă a Studiului de fezabilitate, documentației pentru obținerea avizelor și acordurilor este 19.10.2026."
-      },
-      {
-        "name": "Criteriul de atribuire",
-        "description": "Atribuirea contractului se va face pe baza criteriului de atribuire „preţul cel mai scăzut\", cu respectarea tuturor cerinţelor din Caietul de sarcini. Preţurile din propunerea financiară vor fi ferme şi nu se vor modifica pe toată perioada de derulare a contractului. Modul de departajare a ofertelor clasate pe primul loc cu preturi egale: In cazul în care doua sau mai multe oferte, conţin în cadrul propunerii financiare acelaşi preţ, atunci în vederea atribuirii contractului de achiziţie publică, se va solicita respectivilor ofertanţi pentru departajare, o noua propunere financiară în plic închis, caz în care contractul va fi atribuit ofertantului a cărui noua propunere financiara are preţul cel mai scăzut."
-      }
-    ],
-    "documents": [
-      {
-        "name": "Caiet de Sarcini.pdf",
-        "url": "https://e-licitatie.ro/pub/notices/adv-notices/view/100739607"
-      }
-    ],
-    "key": "SICAP (achizitie directa)::ADV1552018"
-  },
-  {
-    "source": "SICAP (anunt de participare)",
-    "id": "SCN1180785",
-    "title": "Servicii de proiectare, asistenta tehnica din partea proiectantului si executia lucrarii:  Construire Centrala Fotovoltaica(PROSUMATOR) UZINA DE APA BUDEASA",
-    "authority": "RO 13009001 - APA CANAL 2000 S.A.",
-    "cpv": [
-      "45251100-2"
-    ],
-    "published": "2026-10-09T14:13:09+03:00",
-    "deadline": "2026-10-30T15:00:00+02:00",
-    "value": "861264,4 RON",
-    "url": "https://e-licitatie.ro/pub/procedure/view/100333699/",
-    "match_reason": {
-      "cpv": [],
-      "keywords": [
-        "proiectare",
-        "asistenta tehnica din partea proiectantului"
-      ]
-    },
-    "requirements": [
-      {
-        "name": "Pretul ofertei",
-        "description": "Componenta financiara",
-        "weight": 40.0
-      },
-      {
-        "name": "Experienta specifica detinuta de Managerul de contract",
-        "description": "Componenta tehnica",
-        "weight": 10.0
-      },
-      {
-        "name": "Garantie lucrari",
-        "description": "Componenta tehnica",
-        "weight": 20.0
-      },
-      {
-        "name": "Eficienta energetica per modul (Ef. Energ.)",
-        "description": "Componenta tehnica",
-        "weight": 30.0
-      }
-    ],
-    "documents": [],
-    "key": "SICAP (anunt de participare)::SCN1180785"
-  },
-  {
-    "source": "SICAP (anunt de participare)",
-    "id": "SCN1180781",
-    "title": "Servicii de proiectare și lucrari de executie  pentru asigurarea necesarului de putere electrică – instalare spor de putere la CRCPSA Timișoara",
-    "authority": "22084517 - INSPECTORATUL GENERAL PENTRU IMIGRARI",
-    "cpv": [
-      "45310000-3"
-    ],
-    "published": "2026-10-09T13:36:23+03:00",
-    "deadline": "2026-10-26T15:00:00+02:00",
-    "value": "1192144,98 RON",
-    "url": "https://e-licitatie.ro/pub/procedure/view/100333694/",
-    "match_reason": {
-      "cpv": [],
-      "keywords": [
-        "proiectare"
-      ]
-    },
-    "requirements": [
-      {
-        "name": "Pretul ofertei",
-        "description": "Componenta financiara",
-        "weight": 40.0
-      },
-      {
-        "name": "Experiența expertului cheie:– Componenta tehnică 1: Pondere: 30%",
-        "description": "Componenta tehnică 1: Pondere: 30%",
-        "weight": 30.0
-      },
-      {
-        "name": "Termenul de execuție a lucrărilor",
-        "description": "Componenta tehnică 2\nPondere: 30%",
-        "weight": 30.0
-      }
-    ],
-    "documents": [],
-    "key": "SICAP (anunt de participare)::SCN1180781"
-  },
-  {
-    "source": "SICAP (achizitie directa)",
-    "id": "ADV1551957",
-    "title": "Contract de servicii expertiza tehnica elaborare si verificare DALI",
-    "authority": "4244679 U.M. 0854 Falticeni",
-    "cpv": [
-      "71322000-1"
-    ],
-    "published": "2026-10-09T12:21:24+03:00",
-    "deadline": "2026-10-13T11:00:00+03:00",
-    "value": "24793.38",
-    "url": "https://e-licitatie.ro/pub/notices/adv-notices/view/100739540",
-    "match_reason": {
-      "cpv": [
-        "71322000"
-      ],
-      "keywords": [
-        "dali",
-        "expertiza tehnica",
-        "proiectare"
-      ]
-    },
-    "description": "Unitatea Militara 0854 Fălticeni intenționează sa încheie un contract de servicii de ,,expertiza tehnica, elaborare si verificare DALI”, pentru realizarea obiectivului de investiții ,Reabilitare centrala termica pentru incalzire si preparare apa calda menajera necesara efectivelor de elevi la Scoala Militara de Subofiteri de Jandarmi Petru Rares Falticeni, jud. Suceava”.",
-    "requirements": [
-      {
-        "name": "Conditii de participare",
-        "description": "Oferta va fi redactata în limba româna. Propunerea tehnica va fi intocmita astfel încât sa confirme indeplinirea tuturor cerintelor caietului de sarcini cu nr. 4666052 din 07.10.2026. Propunerea financiara va contine suma totala a ,,serviciului” incluzând toate costurile aferente acestuia."
-      },
-      {
-        "name": "Conditii contractuale",
-        "description": "Durata contractului: de la data semnării de către ultima parte si până la data stabilita prin contract pentru finalizarea recepției. Termenul maxim de finalizare a documentatiei este de maxim 45 zile calendaristice de la data semnării contractului, dar nu mai târziu de 25.11.2026, operatorii economici interesați vor intra in posesia specificației tehnice in timp util pentru a duce la indeplinire obligatiile contractuale. Termen de plata: plata ,,serviciului” se va efectua în contul de Trezorerie al furnizorului, în termen de 30 de zile de la data efectuarii recepției cu posibilitate de prelungire până la 60 de zile conform legislației în vigoare."
-      },
-      {
-        "name": "Criteriul de atribuire",
-        "description": "Pretul cel mai scazut, cu respectarea strictă a caietului de sarcini nr. 4666052 din 07.10.2026."
-      }
-    ],
-    "documents": [
-      {
-        "name": "DOCUMENTATIE DALI CENTRALA TERMICA_semnat.pdf",
-        "url": "https://e-licitatie.ro/pub/notices/adv-notices/view/100739540"
-      }
-    ],
-    "key": "SICAP (achizitie directa)::ADV1551957"
-  },
-  {
-    "source": "SICAP (achizitie directa)",
-    "id": "ADV1551951",
-    "title": "Servicii integrate de analiză de specialitate (AS-IS / TO-BE), elaborare arhitectură de sistem, întocmire Studiu de fezabilitate/proiect tehnic și Caiet de Sarcini în vederea implementării unui Sistem Informatic Integrat al Administrației Spitalelor și Serviciilor Medicale București",
-    "authority": "25502860 ADMINISTRATIA SPITALELOR SI SERVICIILOR MEDICALE BUCURESTI",
-    "cpv": [
-      "72600000-6"
-    ],
-    "published": "2026-10-09T12:17:26+03:00",
-    "deadline": "2026-10-16T11:49:32+03:00",
-    "value": "270000.0",
-    "url": "https://e-licitatie.ro/pub/notices/adv-notices/view/100739525",
-    "match_reason": {
-      "cpv": [],
-      "keywords": [
-        "arhitectura",
-        "studiu de fezabilitate"
-      ]
-    },
-    "description": "conform caiet de sarcini",
-    "requirements": [
-      {
-        "name": "Conditii de participare",
-        "description": "Durata contractului:  de la data semnarii de catre ambele parti pana la 31.12.2026.\nOferta trebuie să cuprindă: documentele de calificare. propunerea tehnică (cu toate documentele solicitate in cadrul acesteia) si  propunerea financiară, conform caietului de sarcini atașat. Perioada de valabilitate a ofertei: 60 zile. Ofertele vor fi transmise prin e-mail: achizitii@assmb.ro in format pdf sau zip, din motive de  siguranta cibernetica. Pentru informatii suplimentare ne puteti contacta la tel: 0751.297.305."
-      },
-      {
-        "name": "Conditii contractuale",
-        "description": "Stabilirea penalităților pentru neîndeplinirea sau îndeplinirea defectuoasă a obligațiilor contractuale:\nÎn cazul în care, prestatorul nu reuşeşte să-şi execute obligaţiile asumate prin contract, atunci achizitorul are dreptul de a deduce din preţul contractului, ca penalităţi, o sumă echivalentă cu 0,04 % din prețul contractului, în cazul unei neexecutări totale, iar în cazul unei neexecutări parțiale, o sumă echivalentă cu 0,04 %  raportată la valoarea obligației neexecutate, pentru fiecare zi de întârziere până la îndeplinirea efectivă a obligaţiilor.\nÎn cazul în care achizitorul nu onorează facturile în termen de 30 de zile de la expirarea perioadei convenite, atunci acesta are obligaţia de a plăti, ca penalităţi, o sumă echivalentă cu 0,04% din plata neefectuată pentru fiecare zi de întârziere, până la îndeplinirea efectivă a obligaţiilor.\nMecanismele de plată în cadrul contractului: \nModalitate de plată: Facturile vor fi trimise în cadrul sistemului național privind factura electronică - RO e-Factura. Plățile în favoarea Furnizorului se vor efectua prin OP în contul de Trezorerie al acestuia, în termen de 60 zile, de la data comunicării facturii în sistemul e-Factura, cu respectarea condiției privind momentul emiterii facturii."
-      },
-      {
-        "name": "Criteriul de atribuire",
-        "description": "pretul cel mai scazut"
-      }
-    ],
-    "documents": [
-      {
-        "name": "CS_servicii de consultanta pentru digitalizare_26.pdf",
-        "url": "https://e-licitatie.ro/pub/notices/adv-notices/view/100739525"
-      }
-    ],
-    "key": "SICAP (achizitie directa)::ADV1551951"
-  },
-  {
-    "source": "SICAP (achizitie directa)",
-    "id": "ADV1551941",
-    "title": "Contract de achizitie publica de servicii de intocmire a documentatiei faza P.U.D. pentru obiectivul de investitii \"Asigurarea de facilitati adiacente Santului si Valului Cetatii in zona strazii Radu Popescu Targoviste\"",
-    "authority": "4279944 MUNICIPIUL TARGOVISTE",
-    "cpv": [
-      "71410000-5"
-    ],
-    "published": "2026-10-09T12:02:08+03:00",
-    "deadline": "2026-10-20T23:59:00+03:00",
-    "value": "56500.0",
-    "url": "https://e-licitatie.ro/pub/notices/adv-notices/view/100739526",
-    "match_reason": {
-      "cpv": [
-        "71410000"
-      ],
-      "keywords": [
-        "urbanism"
-      ]
-    },
-    "description": "Obiectul contractului consta in \n- Elaborarea Planului Urbanistic de Detaliu P.U.D. in baza unei documentatii de urbanism P.U.D. (art 83, alin. 1,2, a)-g) din Legea nr.169/2026. In conformitate cu prevederile Legii nr.169/2026 privind Codul amenajarii teritoriului, urbanismului si constructiilor, Planul Urbanistic de Detaliu stabileste reglementari cu privire la: regimul de construire, fuctiunea zonei, inaltimea maxima admisa, retragerile fata de limitele laterale si posterioare ale parcelei, conformarea arhitectural-volumetrica, modul de ocupare a terenului (POT si CUT). Continutul documentatiilor necesare obtinerii avizelor/acordurilor solicitate prin C.U. trebuie sa respecte prevederile Ghidului privind metodologia de elaborare si continutul cadru al Planului Urbanistic de Detaliu. \n- Documentatii in vederea obtinerii tuturor avizelor şi a acordurilor, revizuirea, după caz, a documentaţiilor tehnice, confortm mentiunilor din certificatul de urbanism nr. 35394 din 31.03.2026; \n- Studiu geotehnic – verificat Af, topografic (ridicare topo) vizat O.C.P.I., studiu de circulatie intocmit de un specialist RUR-G7, Plan de incadrare in zona ortofotoplan vizat O.C.P.I., \n- Participarea prestatorului la sedinta Consiliului Local de aprobare a documentatiei precum si in cadrul comisiilor/sedintelor de avizare din partea detinatorilor de utilitati si a altor avizatori in functie de modul de desfasurare a fiecareia, prezenta fizica sau online; \n- Reviziurea, dupa caz, a documentatiilor tehnice, in functie de conditiile impuse de entitatea finantatoare si de modificarile legislative esentiale privind continutul – cadru al documentatiei tehnico-economice.",
-    "requirements": [
-      {
-        "name": "Conditii de participare",
-        "description": "Conform documentelor atasate"
-      },
-      {
-        "name": "Conditii contractuale",
-        "description": "Conform documentelor atasate"
-      },
-      {
-        "name": "Criteriul de atribuire",
-        "description": "Pretul cel mai scazut"
-      }
-    ],
-    "documents": [
-      {
-        "name": "Solicitare de oferta+CS+Formulare+anexe.pdf",
-        "url": "https://e-licitatie.ro/pub/notices/adv-notices/view/100739526"
-      }
-    ],
-    "key": "SICAP (achizitie directa)::ADV1551941"
-  },
-  {
-    "source": "SICAP (achizitie directa)",
-    "id": "ADV1551923",
-    "title": "Evaluarea starii de siguranta in exploatare a digurilor de aparare impotriva inundatiilor aflate in administrarea S.H.I Pascani",
-    "authority": "RO 18264854 Administratia Nationala \"Apele Romane\" - Administratia Bazinala de Apa Siret",
-    "cpv": [
-      "71313410-2"
-    ],
-    "published": "2026-10-09T11:25:08+03:00",
-    "deadline": "2026-10-14T11:00:00+03:00",
-    "value": "30000.0",
-    "url": "https://e-licitatie.ro/pub/notices/adv-notices/view/100739487",
-    "match_reason": {
-      "cpv": [
-        "71313410"
-      ],
-      "keywords": []
-    },
-    "description": "Evaluarea starii de siguranta in exploatare a digurilor de aparare impotriva inundatiilor aflate in administrarea S.H.I Pascani",
-    "requirements": [
-      {
-        "name": "Conditii de participare",
-        "description": "I.Documente de calificare ce vor fi prezentate: - Scrisoare de înaintare – formular anexat; - Fișa de informații generale – formular anexat;- Certificatul de înregistrare la Oficiul Registrului Comerţului  cu anexele aferente din care să rezulte că obiectul de activitate al ofertantului corespunde obiectului contractului;- Declaraţie privind neîncadrarea în situaţiile prevăzute la art.164 din Legea 98/2016 – formular anexat;- Declaraţie privind neîncadrarea în situaţiile prevăzute la art.165 și art.167 din Legea 98/2016 – formular anexat; Declaraţie privind neîncadrarea în prevederile art.59 și art.60 din Legea 98/2016 – formular anexat;-Declarație privind respectarea reglementărilor obligatorii din domeniul mediului, social, al relațiilor de muncă și privind respectarea legislației de securitate și sănătate în muncă – formular anexat; - Certificat/aviz M.M.G.A/ M.A.P.M/ M.M.D.D./M.M.P/ M.M.A.P/ M.M/ M.A.P expert evaluator a starii de siguranta pentru baraje din categoria A și B sau C și D. II. Prezentarea propunerii tehnice III. Prezentarea propunerii financiare IV."
-      },
-      {
-        "name": "Conditii contractuale",
-        "description": "Se va incheia contract cu durata pana la 31.12.2026. Valabilitate oferta 60 zile de la data limita de depunere a ofertelor. Plata se va efectua prin ordin de plată în contul prestatorului deschis la Trezorerie, în maxim 30 de zile de la predarea documentaţiilor și facturare."
-      },
-      {
-        "name": "Criteriul de atribuire",
-        "description": "pretul cel mai scazut"
-      }
-    ],
-    "documents": [
-      {
-        "name": "Caiet sarcini, sectiunea formulare si draft contract.pdf",
-        "url": "https://e-licitatie.ro/pub/notices/adv-notices/view/100739487"
-      }
-    ],
-    "key": "SICAP (achizitie directa)::ADV1551923"
-  },
-  {
-    "source": "SICAP (anunt de participare)",
-    "id": "CN1097210",
-    "title": "Servicii de elaborare Proiect tehnic cu detalii de execuție, asistenta tehnica din partea proiectantului pe parcursul derulării lucrărilor și executie lucrari pt proiect REABILITARE, MODERNIZARE, EXTINDERE INFRASTRUCTURĂ ELECTRICĂ, DE VENTILARE ȘI TRATARE A AERULUI IN CORPURILE DE CLADIRE B SI C, PRECUM ȘI A INFRASTRUCTURII DE FLUIDE MEDICALE IN CORPURILE DE CLADIRE B, C, D SPITAL CLINIC CF IASI",
-    "authority": "4981239 - SPITALUL CLINIC CAI FERATE IASI",
-    "cpv": [
-      "45215140-0"
-    ],
-    "published": "2026-10-09T11:04:11+03:00",
-    "deadline": "2026-11-19T15:00:00+02:00",
-    "value": "10031345,3 RON",
-    "url": "https://e-licitatie.ro/pub/procedure/view/100333657/",
-    "match_reason": {
-      "cpv": [],
-      "keywords": [
-        "asistenta tehnica din partea proiectantului"
-      ]
-    },
-    "requirements": [
-      {
-        "name": "Pretul ofertei",
-        "description": "Componenta financiara",
-        "weight": 40.0
-      },
-      {
-        "name": "Demonstrarea unei metodologii adecvate de implementare a contractului, precum și o planificare adecvată a  resurselor umane și a activităților",
-        "description": "Componenta tehnica",
-        "weight": 20.0
-      },
-      {
-        "name": "Experiența experților – implicați – Manager de proiect (contract)",
-        "description": "Componenta tehnica",
-        "weight": 10.0
-      },
-      {
-        "name": "Experiența experților – implicați – Șef/coordonator/director proiect",
-        "description": "Componenta tehnica",
-        "weight": 10.0
-      },
-      {
-        "name": "Experiența experților – implicați – Proiectant/specialist proiectare instalații de gaze medicale",
-        "description": "Componenta tehnica",
-        "weight": 5.0
-      },
-      {
-        "name": "Experiența experților – implicați – Proiectant/specialist proiectare instalații de electrice",
-        "description": "Componenta tehnica",
-        "weight": 5.0
-      },
-      {
-        "name": "Factor de evaluare privind protecția mediului - Procentul de deșeuri nepericuloase din construcții și demolări pregătite pentru reutilizare, reciclare sau alte operațiuni de valorificare materială",
-        "description": "Componenta tehnica",
-        "weight": 10.0
-      }
-    ],
-    "documents": [],
-    "key": "SICAP (anunt de participare)::CN1097210"
-  },
-  {
-    "source": "SICAP (achizitie directa)",
-    "id": "ADV1551889",
-    "title": "Servicii de elaborare Expertiză Tehnică Scenariu de Securitate la Incendiu pentru imobilul situat în str. Sfânta Vineri nr. 5, sector 3, București",
-    "authority": "37047959 Administratia Municipala pentru Consolidarea Cladirilor cu Risc Seismic",
-    "cpv": [
-      "71319000-7"
-    ],
-    "published": "2026-10-09T10:28:57+03:00",
-    "deadline": "2026-10-16T14:00:00+03:00",
-    "value": "24000.0",
-    "url": "https://e-licitatie.ro/pub/notices/adv-notices/view/100739461",
-    "match_reason": {
-      "cpv": [
-        "71319000"
-      ],
-      "keywords": [
-        "expertiza tehnica"
-      ]
-    },
-    "description": "Servicii de elaborare Expertiză Tehnică Scenariu de Securitate la Incendiu pentru imobilul situat în str. Sfânta Vineri nr. 5, sector 3, București",
-    "requirements": [
-      {
-        "name": "Conditii de participare",
-        "description": "Conform informatiilor din Invitatia de participare atasata"
-      },
-      {
-        "name": "Conditii contractuale",
-        "description": "Conform informatiilor din Invitatia de participare atasata."
-      },
-      {
-        "name": "Criteriul de atribuire",
-        "description": "Pretul cel mai scazut"
-      }
-    ],
-    "documents": [
-      {
-        "name": "Invitatie de participare -expertiza teh II- Sf. Vineri.docx",
-        "url": "https://e-licitatie.ro/pub/notices/adv-notices/view/100739461"
-      }
-    ],
-    "key": "SICAP (achizitie directa)::ADV1551889"
-  },
-  {
-    "source": "SICAP (achizitie directa)",
-    "id": "ADV1551847",
-    "title": "SF Grup Electrogen Sectia Obstetrica-Ginecologie” Str. George Enescu nr. 6",
-    "authority": "4557951 Spitalul Judetan de Urgenta \"Mavromati\" Botosani",
-    "cpv": [
-      "71241000-9"
-    ],
-    "published": "2026-10-09T09:09:53+03:00",
-    "deadline": "2026-10-16T10:00:00+03:00",
-    "value": "70000.0",
-    "url": "https://e-licitatie.ro/pub/notices/adv-notices/view/100739413",
-    "match_reason": {
-      "cpv": [
-        "71241000"
-      ],
-      "keywords": []
-    },
-    "description": "Contract de servicii - SF Grup Electrogen Sectia Obstetrica-Ginecologie” Str. George Enescu nr. 6, conform documentatiei de atribuire atasate",
-    "requirements": [
-      {
-        "name": "Conditii de participare",
-        "description": "Contract de servicii - SF Grup Electrogen Sectia Obstetrica-Ginecologie” Str. George Enescu nr. 6, conform documentatiei de atribuire atasate"
-      },
-      {
-        "name": "Conditii contractuale",
-        "description": "Conform documentatiei de atribuire atasate"
-      },
-      {
-        "name": "Criteriul de atribuire",
-        "description": "Pretul cel mai scazut"
-      }
-    ],
-    "documents": [
-      {
-        "name": "D.A. SF Grup electrogen OG  v2. Final.pdf",
-        "url": "https://e-licitatie.ro/pub/notices/adv-notices/view/100739413"
-      }
-    ],
-    "key": "SICAP (achizitie directa)::ADV1551847"
   }
 ]
