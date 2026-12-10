@@ -1,5 +1,188 @@
 [
   {
+    "source": "TED",
+    "id": "857262-2026",
+    "title": "România – Lucrări de construcţii de drumuri naţionale – PROIECTARE ȘI EXECUȚIE „Reabilitare/Modernizare DN 73C, km 55+000 – km 68+000, Tigveni – Municipiul Râmnicu Vâlcea (Lot 2)”",
+    "authority": "COMPANIA NATIONALA DE ADMINISTRARE A INFRASTRUCTURII RUTIERE S.A.",
+    "cpv": [
+      "45233130",
+      "45233130",
+      "45221111",
+      "71322500",
+      "71356200"
+    ],
+    "published": "2026-12-10+01:00",
+    "deadline": "2027-01-26+02:00",
+    "value": "731688995.82",
+    "url": "https://ted.europa.eu/en/notice/-/detail/857262-2026",
+    "match_reason": {
+      "cpv": [
+        "71322500"
+      ],
+      "keywords": []
+    },
+    "key": "TED::857262-2026"
+  },
+  {
+    "source": "TED",
+    "id": "857341-2026",
+    "title": "România – Lucrări de construcţii de poduri rutiere – Proiectare si Execuție Lucrări pentru obiectivul de investiție “RECONSTRUIRE POD PESTE PÂRÂUL TIMIȘUL SEC ȘI GRUPUL DE LINII CF TRIAJ PE STR. TIMIȘUL SEC, MUNICIPIUL BRAȘOV”",
+    "authority": "MUNICIPIUL BRASOV",
+    "cpv": [
+      "45221111",
+      "45221111",
+      "71322000"
+    ],
+    "published": "2026-12-10+01:00",
+    "deadline": "2026-12-21+02:00",
+    "value": "55879382.47",
+    "url": "https://ted.europa.eu/en/notice/-/detail/857341-2026",
+    "match_reason": {
+      "cpv": [
+        "71322000"
+      ],
+      "keywords": []
+    },
+    "key": "TED::857341-2026"
+  },
+  {
+    "source": "TED",
+    "id": "858046-2026",
+    "title": "România – Servicii de reparare şi de întreţinere a vehiculelor şi a echipamentelor aferente şi servicii conexe – „Acord-cadru de achiziție piese de schimb, consumabile și servicii de reparație și întreținere, pe o perioadă de 2 ani, pentru: Buldoexcavatoare MST, Buldoexcavator Case; Încărcătoare frontale Hitachi cu echipamente din dotarea D.R.D.P. Timișoara”",
+    "authority": "COMPANIA NATIONALA DE ADMINISTRARE A INFRASTRUCTURII RUTIERE S.A.",
+    "cpv": [
+      "50100000",
+      "50100000",
+      "71631200"
+    ],
+    "published": "2026-12-10+01:00",
+    "deadline": "2027-02-01+02:00",
+    "value": "700000",
+    "url": "https://ted.europa.eu/en/notice/-/detail/858046-2026",
+    "match_reason": {
+      "cpv": [],
+      "keywords": []
+    },
+    "key": "TED::858046-2026"
+  },
+  {
+    "source": "TED",
+    "id": "858400-2026",
+    "title": "România – Studii de fezabilitate, servicii de consultanţă, analize – ”Elaborare Studiu de Fezabilitate pentru obiectivul de investiții: Electrificarea a 6 secții de circulație ale sistemului feroviar din România – SRCF Cluj: Lot 1: Lot 3 - Arad - Oradea pe linia 328, pe intervalul Boiu Bihor (limita SRCF Cluj km 68+000) – Oradea; Lot 2: Lot 4 - Oradea – Carei – Satu Mare, pe linia 400; Lot 3: Lot 5 - Satu Mare – Baia Mare – Jibou - Dej, pe liniile 401 si 412”",
+    "authority": "C.N.C.F. ,,C.F.R.\" S.A. - SUCURSALA REGIONALĂ C.F. CLUJ - UNITATE OPERAȚIONALĂ",
+    "cpv": [
+      "71241000",
+      "71241000",
+      "71241000",
+      "71241000"
+    ],
+    "published": "2026-12-10+01:00",
+    "deadline": "2027-02-01+02:00",
+    "value": "109068300",
+    "url": "https://ted.europa.eu/en/notice/-/detail/858400-2026",
+    "match_reason": {
+      "cpv": [
+        "71241000",
+        "71241000",
+        "71241000",
+        "71241000"
+      ],
+      "keywords": []
+    },
+    "key": "TED::858400-2026"
+  },
+  {
+    "source": "TED",
+    "id": "858895-2026",
+    "title": "România – Servicii de consultanţă în domeniul ingineriei şi al construcţiilor – Contract - Servicii de supervizare și dirigenție de șantier pentru obiectivele de investiții: LOT 1 - Modernizare Depoul de Tramvaie Colentina; LOT 2 - Modernizare Depoul de Tramvaie Titan",
+    "authority": "MUNICIPIUL BUCURESTI",
+    "cpv": [
+      "71310000",
+      "71310000",
+      "71310000",
+      "71520000",
+      "71520000"
+    ],
+    "published": "2026-12-10+01:00",
+    "deadline": "2027-01-12+02:00",
+    "value": "8327663.81",
+    "url": "https://ted.europa.eu/en/notice/-/detail/858895-2026",
+    "match_reason": {
+      "cpv": [],
+      "keywords": []
+    },
+    "key": "TED::858895-2026"
+  },
+  {
+    "source": "TED",
+    "id": "859128-2026",
+    "title": "România – Sisteme de control al traficului aerian – Implementarea unui Remote Tower (rTWR) la Aeroportul Internațional Arad (furnizare sistem, proiectare, asistenţă tehnică şi lucrări de instalare şi punere în funcţiune)",
+    "authority": "R.A. ROMATSA - ADMINISTRATIA ROMANA A SERVICIILOR DE TRAFIC AERIAN",
+    "cpv": [
+      "34962220",
+      "34962220",
+      "45000000",
+      "71321000",
+      "71356200"
+    ],
+    "published": "2026-12-10+01:00",
+    "deadline": "2027-01-29+02:00",
+    "value": "3887500.97",
+    "url": "https://ted.europa.eu/en/notice/-/detail/859128-2026",
+    "match_reason": {
+      "cpv": [
+        "71321000"
+      ],
+      "keywords": []
+    },
+    "key": "TED::859128-2026"
+  },
+  {
+    "source": "TED",
+    "id": "860038-2026",
+    "title": "România – Lucrări de construcţii de intersecţii cu sens giratoriu – Elaborare Proiect Tehnic si Executie Lucrari pentru Autostrada de centura Bucuresti, km 0+000 – km 100+900, sector Centura Nord km 0+000 - 52+770 (Asigurarea tuturor relatiilor de trafic in nodul rutier pe DN7 (km 9+400) cu Autostrada A0)",
+    "authority": "COMPANIA NATIONALA DE ADMINISTRARE A INFRASTRUCTURII RUTIERE S.A.",
+    "cpv": [
+      "45233128",
+      "45233128",
+      "71322500"
+    ],
+    "published": "2026-12-10+01:00",
+    "deadline": "2026-12-30+02:00",
+    "value": "41037682",
+    "url": "https://ted.europa.eu/en/notice/-/detail/860038-2026",
+    "match_reason": {
+      "cpv": [
+        "71322500"
+      ],
+      "keywords": []
+    },
+    "key": "TED::860038-2026"
+  },
+  {
+    "source": "TED",
+    "id": "860120-2026",
+    "title": "România – Servicii de proiectare tehnică pentru infrastructura de transport – Servicii de proiectare actualizare documentatie tehnico-economica aferenta restului de executat – Pth+DE, DTAC, DTOE si servicii de asistenta din partea proiectantului pe parcursul ex. lucrarilor pentru ob. de investitii: Reducerea emisiilor de carbon in Municipiul Alexandria, prin adoptarea unui transport public ecologic -Ob.2: Construire autobaza si parcare Park&Ride",
+    "authority": "MUNICIPIUL ALEXANDRIA",
+    "cpv": [
+      "71322500",
+      "71322500",
+      "71356200"
+    ],
+    "published": "2026-12-10+01:00",
+    "deadline": "2027-01-15+02:00",
+    "value": "250000",
+    "url": "https://ted.europa.eu/en/notice/-/detail/860120-2026",
+    "match_reason": {
+      "cpv": [
+        "71322500",
+        "71322500"
+      ],
+      "keywords": []
+    },
+    "key": "TED::860120-2026"
+  },
+  {
     "source": "SICAP (anunt de participare)",
     "id": "SCN1183008",
     "title": "Servicii de proiectare si asistenţă tehnică din partea proiectantului şi execuţia lucrărilor pentru proiectul „Realizare piste pentru biciclete în comuna Boteni, județul Argeș”",
