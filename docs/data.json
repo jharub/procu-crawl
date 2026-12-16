@@ -1,5 +1,581 @@
 [
   {
+    "source": "TED",
+    "id": "874943-2026",
+    "title": "România – Servicii de inspecţie şi testare tehnică – Servicii de testare si diagnosticare pentru actionarile AOV si MOV de la Unitatea 2 CNE Cernavoda - CR # 45426",
+    "authority": "Societatea Nationala NUCLEARELECTRICA S.A.",
+    "cpv": [
+      "71630000",
+      "71630000"
+    ],
+    "published": "2026-12-17+01:00",
+    "deadline": "2027-01-18+02:00",
+    "value": "660000",
+    "url": "https://ted.europa.eu/en/notice/-/detail/874943-2026",
+    "match_reason": {
+      "cpv": [],
+      "keywords": []
+    },
+    "key": "TED::874943-2026"
+  },
+  {
+    "source": "TED",
+    "id": "875161-2026",
+    "title": "România – Servicii de elaborare de studii – Elaborarea Planurilor de management pentru ariile naturale protejate ROSCI0075 (incluzand rezervatiile naturale 2.721. Padurea Crujana si 2.726. Fagetul Dragomirna), ROSCI0184 (incluzand rezervatia naturala 2.727. Padurea Zamostea-Lunca), ROSCI0328 (incluzand rez. naturale B8. Padurea Rososa si B9. Codrul Secular Loben), ROSCI0371, ROSCI0379, ROSCI0380, ROSCI0392, ROSPA0157” - Cod SMIS 2021+321179",
+    "authority": "AGENȚIA NAȚIONALĂ PENTRU MEDIU ȘI ARII PROTEJATE",
+    "cpv": [
+      "79311100",
+      "79311100",
+      "22114300",
+      "30221000",
+      "39294100",
+      "55520000",
+      "71222200",
+      "71354100",
+      "71354300",
+      "72320000",
+      "72413000",
+      "72500000",
+      "79800000",
+      "79810000",
+      "79823000",
+      "79951000",
+      "79960000",
+      "90711400",
+      "90712400",
+      "92111250"
+    ],
+    "published": "2026-12-17+01:00",
+    "deadline": "2027-01-08+02:00",
+    "value": "18071520",
+    "url": "https://ted.europa.eu/en/notice/-/detail/875161-2026",
+    "match_reason": {
+      "cpv": [],
+      "keywords": []
+    },
+    "key": "TED::875161-2026"
+  },
+  {
+    "source": "TED",
+    "id": "875365-2026",
+    "title": "România – Servicii de proiectare tehnică pentru infrastructura de transport – Servicii de elaborare: DALI+DTAC+PT+DE pentru: Reabilitare și modernizare drumuri județene din județul Bistrița-Năsăud: DJ 172F, km 23+340-33+570, limită județ Cluj – Beclean (DN17) și DJ 172K, km 6+110-10+600, Braniștea-Cireșoaia",
+    "authority": "Judetul Bistrita-Nasaud",
+    "cpv": [
+      "71322500",
+      "71322500",
+      "71319000"
+    ],
+    "published": "2026-12-17+01:00",
+    "deadline": "2027-01-04+02:00",
+    "value": "1178400",
+    "url": "https://ted.europa.eu/en/notice/-/detail/875365-2026",
+    "match_reason": {
+      "cpv": [
+        "71322500",
+        "71322500",
+        "71319000"
+      ],
+      "keywords": []
+    },
+    "key": "TED::875365-2026"
+  },
+  {
+    "source": "TED",
+    "id": "875434-2026",
+    "title": "România – Lucrări de construcţii de staţii de epurare a apelor reziduale – TL-CL-07 Extindere si reabilitare statii de epurare in Babadag, Isaccea, Macin",
+    "authority": "S.C. AQUASERV S.A.",
+    "cpv": [
+      "45232420",
+      "45232420",
+      "45000000",
+      "71322000",
+      "71356200"
+    ],
+    "published": "2026-12-17+01:00",
+    "deadline": "2027-02-22+02:00",
+    "value": "21936648.85",
+    "url": "https://ted.europa.eu/en/notice/-/detail/875434-2026",
+    "match_reason": {
+      "cpv": [
+        "71322000"
+      ],
+      "keywords": []
+    },
+    "key": "TED::875434-2026"
+  },
+  {
+    "source": "TED",
+    "id": "875850-2026",
+    "title": "România – Lucrări de construcţii de poduri rutiere – Proiectare si Execuție Lucrări pentru obiectivul de investiție “RECONSTRUIRE POD PESTE PÂRÂUL TIMIȘUL SEC ȘI GRUPUL DE LINII CF TRIAJ PE STR. TIMIȘUL SEC, MUNICIPIUL BRAȘOV”",
+    "authority": "MUNICIPIUL BRASOV",
+    "cpv": [
+      "45221111",
+      "45221111",
+      "71322000"
+    ],
+    "published": "2026-12-17+01:00",
+    "deadline": "2026-12-29+02:00",
+    "value": "55879382.47",
+    "url": "https://ted.europa.eu/en/notice/-/detail/875850-2026",
+    "match_reason": {
+      "cpv": [
+        "71322000"
+      ],
+      "keywords": []
+    },
+    "key": "TED::875850-2026"
+  },
+  {
+    "source": "TED",
+    "id": "876096-2026",
+    "title": "România – Lucrări de construcţii de autostrăzi şi de drumuri – PROIECTARE SI EXECUTIE “Autostrada Craiova – Filiasi si Drum Expres Filiasi – Targu Jiu – Lotul 4”",
+    "authority": "COMPANIA NATIONALA DE ADMINISTRARE A INFRASTRUCTURII RUTIERE S.A.",
+    "cpv": [
+      "45233100",
+      "45233100",
+      "45221111",
+      "71322500"
+    ],
+    "published": "2026-12-17+01:00",
+    "deadline": "2027-01-20+02:00",
+    "value": "2485975080.26",
+    "url": "https://ted.europa.eu/en/notice/-/detail/876096-2026",
+    "match_reason": {
+      "cpv": [
+        "71322500"
+      ],
+      "keywords": []
+    },
+    "key": "TED::876096-2026"
+  },
+  {
+    "source": "TED",
+    "id": "876339-2026",
+    "title": "România – Lucrări de reparaţii generale şi de renovare – Servicii de proiectare și execuție de lucrări pentru Consolidare Cămin studenţesc B, Cod SMIS 357231",
+    "authority": "UNIVERSITATEA DUNAREA DE JOS",
+    "cpv": [
+      "45453000",
+      "45453000",
+      "71322000",
+      "71356200"
+    ],
+    "published": "2026-12-17+01:00",
+    "deadline": "2026-12-30+02:00",
+    "value": "24497052.28",
+    "url": "https://ted.europa.eu/en/notice/-/detail/876339-2026",
+    "match_reason": {
+      "cpv": [
+        "71322000"
+      ],
+      "keywords": []
+    },
+    "key": "TED::876339-2026"
+  },
+  {
+    "source": "TED",
+    "id": "876433-2026",
+    "title": "România – Lucrări de construcţii complete sau parţiale şi lucrări publice – Pachet 20: Proiectare, asistenta tehnica proiectant si executie lucrari pentru obiectivul de investitie: Lot 1 – „Construire școală gimnazială, sat Ideciu de Jos, comuna Ideciu de Jos, județul Mureș” – 12193 Lot 2 – „Modernizare, reabilitare, extindere și dotare dispensar uman in comuna Frăsinet, județul Călărași” - 11569",
+    "authority": "COMPANIA NATIONALA DE INVESTITII SA",
+    "cpv": [
+      "45200000",
+      "45200000",
+      "45200000",
+      "71000000",
+      "71000000"
+    ],
+    "published": "2026-12-17+01:00",
+    "deadline": "2027-01-26+02:00",
+    "value": "29847348.31",
+    "url": "https://ted.europa.eu/en/notice/-/detail/876433-2026",
+    "match_reason": {
+      "cpv": [
+        "71000000",
+        "71000000"
+      ],
+      "keywords": []
+    },
+    "key": "TED::876433-2026"
+  },
+  {
+    "source": "TED",
+    "id": "876502-2026",
+    "title": "România – Aparate de reîncărcare – Contract de achiziţie publică de Furnizare, Construcție și Montaj – Stații de reîncărcare pentru vehicule electrice în județul Iași",
+    "authority": "JUDETUL IASI",
+    "cpv": [
+      "31681500",
+      "31681500",
+      "45200000",
+      "45311200",
+      "71321000"
+    ],
+    "published": "2026-12-17+01:00",
+    "deadline": "2027-01-11+02:00",
+    "value": "5223989.89",
+    "url": "https://ted.europa.eu/en/notice/-/detail/876502-2026",
+    "match_reason": {
+      "cpv": [
+        "71321000"
+      ],
+      "keywords": []
+    },
+    "key": "TED::876502-2026"
+  },
+  {
+    "source": "TED",
+    "id": "876708-2026",
+    "title": "România – Servicii de întreţinere a iluminatului public – Acord-cadru având ca obiect „Servicii specializate de întreținere și menținere în funcțiune a iluminatului public, iluminatului arhitectural din parcuri, scuaruri, sere, parcări, locuri de joaca, locuri de odihna și recreere, precum și revizie, reparare si mentenanță preventivă”",
+    "authority": "Sectorul 2 al Municipiului Bucuresti",
+    "cpv": [
+      "50232100",
+      "50232100",
+      "71314100",
+      "71334000"
+    ],
+    "published": "2026-12-17+01:00",
+    "deadline": "2026-12-28+02:00",
+    "value": "13133886.8",
+    "url": "https://ted.europa.eu/en/notice/-/detail/876708-2026",
+    "match_reason": {
+      "cpv": [],
+      "keywords": []
+    },
+    "key": "TED::876708-2026"
+  },
+  {
+    "source": "TED",
+    "id": "876754-2026",
+    "title": "România – Servicii de supraveghere a lucrărilor – SUPERVIZARE DE ȘANTIER pentru obiectivul de investiții: „Înființare sistem inteligent de distribuție gaze naturale pentru A.D.I. Ialomița Vest” Orașul Fierbinți-Târg și comunele Movilița, Dridu, Maia, Rădulești, Moldoveni, Adâncata, Armășești, Jilavele și Ciocârlia, județul Ialomița",
+    "authority": "ASOCIAȚIA DE DEZVOLTARE INTERCOMUNITARĂ IALOMIȚA VEST",
+    "cpv": [
+      "71520000",
+      "71520000"
+    ],
+    "published": "2026-12-17+01:00",
+    "deadline": "2027-01-25+02:00",
+    "value": "1242107.06",
+    "url": "https://ted.europa.eu/en/notice/-/detail/876754-2026",
+    "match_reason": {
+      "cpv": [],
+      "keywords": []
+    },
+    "key": "TED::876754-2026"
+  },
+  {
+    "source": "TED",
+    "id": "876991-2026",
+    "title": "România – Autobuze electrice – Furnizare de autobuze electrice pentru transport public local, microbuze electrice pentru transportul elevilor și stații de încărcare lentă și rapidă, în cadrul proiectului „Dezvoltarea transportului public cu vehicule ecologice în orașul Videle, județul Teleorman”, cod SMIS 351888",
+    "authority": "PRIMARIA ORASULUI VIDELE",
+    "cpv": [
+      "34144910",
+      "34144910",
+      "34144910",
+      "31681500",
+      "79822500",
+      "51110000",
+      "71323100"
+    ],
+    "published": "2026-12-17+01:00",
+    "deadline": "2027-01-26+02:00",
+    "value": "21474885.55",
+    "url": "https://ted.europa.eu/en/notice/-/detail/876991-2026",
+    "match_reason": {
+      "cpv": [],
+      "keywords": []
+    },
+    "key": "TED::876991-2026"
+  },
+  {
+    "source": "TED",
+    "id": "877141-2026",
+    "title": "România – Lucrări de construcţii de autostrăzi şi de drumuri – Proiectare si executie „Nod Rutier Pantelimon (A0 - km 48) sectorul A0 Nord”",
+    "authority": "COMPANIA NATIONALA DE ADMINISTRARE A INFRASTRUCTURII RUTIERE S.A.",
+    "cpv": [
+      "45233100",
+      "45233100",
+      "45221111",
+      "45233126",
+      "45233128",
+      "71322500"
+    ],
+    "published": "2026-12-17+01:00",
+    "deadline": "2027-01-14+02:00",
+    "value": "162816652.76",
+    "url": "https://ted.europa.eu/en/notice/-/detail/877141-2026",
+    "match_reason": {
+      "cpv": [
+        "71322500"
+      ],
+      "keywords": []
+    },
+    "key": "TED::877141-2026"
+  },
+  {
+    "source": "TED",
+    "id": "877737-2026",
+    "title": "România – Lucrări de construcţii de conducte de încălzire urbană – PROIECTAREA și EXECUȚIA LUCRĂRILOR pentru obiectivul de investitii: BRETEA DE LEGATURA PE STRAZILE EROULUI NECUNOSCUT, PACII SI ROZMARINULUI",
+    "authority": "MUNICIPIUL ORADEA",
+    "cpv": [
+      "45232140",
+      "45232140",
+      "39715200",
+      "45331100",
+      "71321200"
+    ],
+    "published": "2026-12-17+01:00",
+    "deadline": "2026-12-28+02:00",
+    "value": "3854091.49",
+    "url": "https://ted.europa.eu/en/notice/-/detail/877737-2026",
+    "match_reason": {
+      "cpv": [],
+      "keywords": []
+    },
+    "key": "TED::877737-2026"
+  },
+  {
+    "source": "TED",
+    "id": "877827-2026",
+    "title": "România – Servicii de supraveghere a lucrărilor – Servicii de Supervizare „Largire la 4 benzi a centurii rutiere a Municipiului Bucuresti Sud intre A1 (km 55+520) si DN 5 (km 40+000) – LOT II Largire la 4 benzi a centurii rutiere a Municipiului Bucuresti Sud intre km 54+700 si DN 5 (km 40+000)”",
+    "authority": "COMPANIA NATIONALA DE ADMINISTRARE A INFRASTRUCTURII RUTIERE S.A.",
+    "cpv": [
+      "71520000",
+      "71520000"
+    ],
+    "published": "2026-12-17+01:00",
+    "deadline": "2027-01-20+02:00",
+    "value": "17673600",
+    "url": "https://ted.europa.eu/en/notice/-/detail/877827-2026",
+    "match_reason": {
+      "cpv": [],
+      "keywords": []
+    },
+    "key": "TED::877827-2026"
+  },
+  {
+    "source": "TED",
+    "id": "878381-2026",
+    "title": "România – Lucrări de construcţii – Clădire asigurare spații pentru personalul de exploatare în situații de urgență, depozitarea echipamentelor de rezervă, arhivare documente în stația Bacău Sud (proiectare şi execuţie)",
+    "authority": "COMPANIA NATIONALA DE TRANSPORT AL ENERGIEI ELECTRICE \"TRANSELECTRICA\" S.A.prin Sucursala Teritorială de Transport Bacău",
+    "cpv": [
+      "45000000",
+      "45000000",
+      "71323100",
+      "71356200"
+    ],
+    "published": "2026-12-17+01:00",
+    "deadline": "2026-12-21+02:00",
+    "value": "2151538",
+    "url": "https://ted.europa.eu/en/notice/-/detail/878381-2026",
+    "match_reason": {
+      "cpv": [],
+      "keywords": []
+    },
+    "key": "TED::878381-2026"
+  },
+  {
+    "source": "TED",
+    "id": "878512-2026",
+    "title": "România – Servicii de supraveghere a lucrărilor – Servicii de Supervizare “Modernizare DN71 Baldana – Targoviste – Sinaia, km 0+000 – km 44+130 largire la 4 benzi de circulatie si km 51+041 – km 109+905 drum la doua benzi, Sector 1: Baldana – Targoviste km 0+000 – km 44+130 largire la 4 benzi de circulatie”",
+    "authority": "COMPANIA NATIONALA DE ADMINISTRARE A INFRASTRUCTURII RUTIERE S.A.",
+    "cpv": [
+      "71520000",
+      "71520000"
+    ],
+    "published": "2026-12-17+01:00",
+    "deadline": "2026-12-28+02:00",
+    "value": "15472723",
+    "url": "https://ted.europa.eu/en/notice/-/detail/878512-2026",
+    "match_reason": {
+      "cpv": [],
+      "keywords": []
+    },
+    "key": "TED::878512-2026"
+  },
+  {
+    "source": "TED",
+    "id": "878717-2026",
+    "title": "România – Lucrări de construcţii de clădiri destinate activităţilor artistice şi culturale – Achiziție integrată de documentații de detaliere și asistență tehnică de specialitate, lucrări, dotări și active necorporale pentru realizarea obiectivului de investiții „Modernizarea și reabilitarea imobilului «Teatrul Excelsior», reconfigurarea spațiilor interioare pentru activități culturale și Muzeu de Artă și Știință și amenajări exterioare”",
+    "authority": "Sector 1 (Sectorul 1 al municipiului Bucuresti)",
+    "cpv": [
+      "45212300",
+      "45212300",
+      "32321200",
+      "32322000",
+      "39154000",
+      "45212313",
+      "45212320",
+      "45300000",
+      "45453000",
+      "48000000",
+      "71320000",
+      "71356200",
+      "72230000"
+    ],
+    "published": "2026-12-17+01:00",
+    "deadline": "2026-12-22+02:00",
+    "value": "77110066.68",
+    "url": "https://ted.europa.eu/en/notice/-/detail/878717-2026",
+    "match_reason": {
+      "cpv": [
+        "71320000"
+      ],
+      "keywords": []
+    },
+    "key": "TED::878717-2026"
+  },
+  {
+    "source": "TED",
+    "id": "878746-2026",
+    "title": "România – Servicii de supraveghere a lucrărilor – Servicii de Supervizare ,,Executie Lucrari Drum Expres Arad – Oradea Lot 1”",
+    "authority": "COMPANIA NATIONALA DE ADMINISTRARE A INFRASTRUCTURII RUTIERE S.A.",
+    "cpv": [
+      "71520000",
+      "71520000"
+    ],
+    "published": "2026-12-17+01:00",
+    "deadline": "2027-01-14+02:00",
+    "value": "18874800",
+    "url": "https://ted.europa.eu/en/notice/-/detail/878746-2026",
+    "match_reason": {
+      "cpv": [],
+      "keywords": []
+    },
+    "key": "TED::878746-2026"
+  },
+  {
+    "source": "TED",
+    "id": "878765-2026",
+    "title": "România – Servicii de proiectare tehnică pentru construcţia de lucrări publice – „Servicii de Actualizare a Documentației de Avizare a Lucrărilor de Intervenție – D.A.L.I. și de Elaborare Proiect Tehnic + Detalii de Execuție – PThDE, inclusiv asistență tehnică din partea proiectantului în vederea realizării investiției „Lucrări de conformare la Spitalul Clinic Județean de Urgență Arad”",
+    "authority": "Consiliul Judetean Arad",
+    "cpv": [
+      "71322000",
+      "71322000",
+      "71356200"
+    ],
+    "published": "2026-12-17+01:00",
+    "deadline": "2027-01-21+02:00",
+    "value": "1300000",
+    "url": "https://ted.europa.eu/en/notice/-/detail/878765-2026",
+    "match_reason": {
+      "cpv": [
+        "71322000",
+        "71322000"
+      ],
+      "keywords": []
+    },
+    "key": "TED::878765-2026"
+  },
+  {
+    "source": "TED",
+    "id": "878807-2026",
+    "title": "România – Lucrări de construcţii de diguri – Actualizare proiect tehnic și execuția lucrărilor de reparații capitale pentru Digul de SE Port Tomis și platforma aferentă acestui dig și Organizarea de șantier",
+    "authority": "COMPANIA NATIONALA \"ADMINISTRATIA PORTURILOR MARITIME\" SA CONSTANTA",
+    "cpv": [
+      "45241300",
+      "45241300",
+      "45243200",
+      "71322500"
+    ],
+    "published": "2026-12-17+01:00",
+    "deadline": "2027-01-29+02:00",
+    "value": "81149100",
+    "url": "https://ted.europa.eu/en/notice/-/detail/878807-2026",
+    "match_reason": {
+      "cpv": [
+        "71322500"
+      ],
+      "keywords": []
+    },
+    "key": "TED::878807-2026"
+  },
+  {
+    "source": "TED",
+    "id": "878828-2026",
+    "title": "România – Servicii de cadastru – Achiziție de Servicii de înregistrare sistematică în Sistemul Integrat de Cadastru și Carte Funciară a imobilelor din cadrul UAT Crevedia.",
+    "authority": "COMUNA CREVEDIA",
+    "cpv": [
+      "71354300",
+      "71354300",
+      "38221000",
+      "48000000"
+    ],
+    "published": "2026-12-17+01:00",
+    "deadline": "2026-12-30+02:00",
+    "value": "9150000",
+    "url": "https://ted.europa.eu/en/notice/-/detail/878828-2026",
+    "match_reason": {
+      "cpv": [],
+      "keywords": []
+    },
+    "key": "TED::878828-2026"
+  },
+  {
+    "source": "TED",
+    "id": "878834-2026",
+    "title": "România – Servicii de proiectare tehnică pentru infrastructura de transport – Servicii de elaborare: DALI+DTAC+PT+DE pentru: Reabilitare și modernizare drumuri județene din județul Bistrița-Năsăud: DJ 173, km 3+527-15+245, Bistrița-Budacu de Sus; DJ 172G, km 24+838-35+399, DJ 154 – Monariu – Jelna(DJ173), km 38+888-43+298, Orheiu Bistriței (DJ173) – Satu Nou; DJ 173C, km 6+185-9+125, Budacu de Jos-Buduș",
+    "authority": "Judetul Bistrita-Nasaud",
+    "cpv": [
+      "71322500",
+      "71322500",
+      "71319000"
+    ],
+    "published": "2026-12-17+01:00",
+    "deadline": "2026-12-29+02:00",
+    "value": "2370400",
+    "url": "https://ted.europa.eu/en/notice/-/detail/878834-2026",
+    "match_reason": {
+      "cpv": [
+        "71322500",
+        "71322500",
+        "71319000"
+      ],
+      "keywords": []
+    },
+    "key": "TED::878834-2026"
+  },
+  {
+    "source": "TED",
+    "id": "879178-2026",
+    "title": "România – Servicii de supraveghere a lucrărilor – Servicii de supervizare aferente proiectului „CORIDOR DE MOBILITATE „MAGISTRALA VERDE” ÎN TIMIȘOARA – BD. 16 DECEMBRIE 1989 – CALEA ȘAGULUI ” - Cod SMIS 356962, finanțat prin Programul Regional Vest 2021-2027",
+    "authority": "Municipiul Timisoara",
+    "cpv": [
+      "71520000",
+      "71520000"
+    ],
+    "published": "2026-12-17+01:00",
+    "deadline": "2026-12-22+02:00",
+    "value": "3506126.64",
+    "url": "https://ted.europa.eu/en/notice/-/detail/879178-2026",
+    "match_reason": {
+      "cpv": [],
+      "keywords": []
+    },
+    "key": "TED::879178-2026"
+  },
+  {
+    "source": "TED",
+    "id": "879226-2026",
+    "title": "România – Lucrări de construcţii de staţii de epurare a apelor reziduale – TL-CL-06 Extindere si reabilitare statii de epurare in Tulcea si Mahmudia",
+    "authority": "S.C. AQUASERV S.A.",
+    "cpv": [
+      "45232420",
+      "45232420",
+      "45000000",
+      "71322000",
+      "71356200"
+    ],
+    "published": "2026-12-17+01:00",
+    "deadline": "2027-02-19+02:00",
+    "value": "21604945.85",
+    "url": "https://ted.europa.eu/en/notice/-/detail/879226-2026",
+    "match_reason": {
+      "cpv": [
+        "71322000"
+      ],
+      "keywords": []
+    },
+    "key": "TED::879226-2026"
+  },
+  {
     "source": "SICAP (anunt de participare)",
     "id": "SCN1183092",
     "title": "Servicii de proiectare (PT, DDE si asistenta tehnica din partea proiectantului) si executie lucrari pentru realizarea obiectivului: \"RETELE DE CANALIZARE IN SATELE TEISANI, OLTENI, STUBEIU SI VALEA STALPULUI, COMUNA TEISANI, JUDETUL PRAHOVA\"",
