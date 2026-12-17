@@ -1,6 +1,442 @@
 [
   {
     "source": "SICAP (anunt de participare)",
+    "id": "SCN1183150",
+    "title": "Servicii de elaborare a documentațiilor tehnico-economice (faza Proiect Tehnic de execuție – P.T. + C.S. + D.E.), de verificare tehnică de calitate a proiectului tehnic și a detaliilor de execuție, precum și de asistență tehnică din partea proiectantului aferente obiectivului de investiții „REABILITAREA ȘI EXTINDEREA AMBULATORIULUI ÎN VEDEREA IMPLEMENTĂRII PROGRAMULUI DE SCREENING\" – ORAȘUL LUDUȘ,",
+    "authority": "4323543 - SPITALUL ORASENESC \"DR. VALER RUSSU\" LUDUS",
+    "cpv": [
+      "71220000-6"
+    ],
+    "published": "2026-12-17T17:21:20+02:00",
+    "deadline": "2027-01-15T15:00:00+02:00",
+    "value": "300000 RON",
+    "url": "https://e-licitatie.ro/pub/procedure/view/100338216/",
+    "match_reason": {
+      "cpv": [
+        "71220000"
+      ],
+      "keywords": [
+        "asistenta tehnica din partea proiectantului",
+        "proiectare"
+      ]
+    },
+    "requirements": [
+      {
+        "name": "Pretul ofertei",
+        "description": "Componenta financiara",
+        "weight": 40.0
+      },
+      {
+        "name": "Factorul F2 – Analiza tehnică a obiectivului, a Studiului de Fezabilitate și a condiționărilor de autorizare  - Subfactorul F2.1 – Identificarea aspectelor care necesită dezvoltare sau corelare la faza P.T. (7 puncte)",
+        "description": "Componenta tehnica - Factorul evaluează măsura în care Ofertantul a analizat efectiv documentația pusă la dispoziție și a înțeles constrângerile concrete ale acestui obiectiv. Se evaluează pe baza documentelor D1 și D8.",
+        "weight": 7.0
+      },
+      {
+        "name": "Factorul F2 – Analiza tehnică a obiectivului, a Studiului de Fezabilitate și a condiționărilor de autorizare - Subfactorul F2.2 – Analiza condiționărilor de autorizare și a execuției în incintă spitalicească în funcțiune (5 puncte)",
+        "description": "Componenta tehnica - Factorul evaluează măsura în care Ofertantul a analizat efectiv documentația pusă la dispoziție și a înțeles constrângerile concrete ale acestui obiectiv. Se evaluează pe baza documentelor D1 și D8.",
+        "weight": 5.0
+      },
+      {
+        "name": "Factorul F2 – Analiza tehnică a obiectivului, a Studiului de Fezabilitate și a condiționărilor de autorizare -\tSubfactorul F2.3 – Registrul de riscuri tehnice specifice obiectivului (4 puncte)",
+        "description": "Componenta tehnica - Factorul evaluează măsura în care Ofertantul a analizat efectiv documentația pusă la dispoziție și a înțeles constrângerile concrete ale acestui obiectiv. Se evaluează pe baza documentelor D1 și D8.",
+        "weight": 4.0
+      },
+      {
+        "name": "Factorul F3 – Program medical, fluxuri funcționale și spații tehnic-critice - \tSubfactorul F3.1 – Fluxuri funcționale și zonare (5 puncte)",
+        "description": "Componenta tehnica - Factorul evaluează stăpânirea programului de arhitectură specific unei unități medicale cu funcțiuni de screening, imagistică și radiologie. Se evaluează pe baza documentelor D2 și D3.",
+        "weight": 5.0
+      },
+      {
+        "name": "Factorul F3 – Program medical, fluxuri funcționale și spații tehnic-critice -\tSubfactorul F3.2 – Spații cu echipamente generatoare de radiații ionizante (5 puncte)",
+        "description": "Componenta tehnica - Factorul evaluează stăpânirea programului de arhitectură specific unei unități medicale cu funcțiuni de screening, imagistică și radiologie. Se evaluează pe baza documentelor D2 și D3.",
+        "weight": 5.0
+      },
+      {
+        "name": "Factorul F3 – Program medical, fluxuri funcționale și spații tehnic-critice - •\tSubfactorul F3.3 – Instalații și dotări specifice funcțiunilor medicale (3 puncte)",
+        "description": "Componenta tehnica - Factorul evaluează stăpânirea programului de arhitectură specific unei unități medicale cu funcțiuni de screening, imagistică și radiologie. Se evaluează pe baza documentelor D2 și D3.",
+        "weight": 3.0
+      },
+      {
+        "name": "Factorul F4 – Managementul procesului de proiectare, coordonarea interdisciplinară și controlul calității - Subfactorul F4.1 – Coordonarea interdisciplinară (4 puncte)",
+        "description": "Componenta tehnica - Factorul evaluează capacitatea Ofertantului de a organiza și controla efectiv procesul de proiectare, astfel încât să prevină erorile de proiectare și necorelările interdisciplinare. Se evaluează pe baza documentelor D6, D7 și D9.",
+        "weight": 4.0
+      },
+      {
+        "name": "Factorul F4 – Managementul procesului de proiectare, coordonarea interdisciplinară și controlul calității - Subfactorul F4.2 – Controlul calității documentației (4 puncte)",
+        "description": "Componenta tehnica - Factorul evaluează capacitatea Ofertantului de a organiza și controla efectiv procesul de proiectare, astfel încât să prevină erorile de proiectare și necorelările interdisciplinare. Se evaluează pe baza documentelor D6, D7 și D9.",
+        "weight": 4.0
+      },
+      {
+        "name": "Factorul F4 – Managementul procesului de proiectare, coordonarea interdisciplinară și controlul calității - Subfactorul F4.3 – Planul de lucru al activităților (3 puncte)",
+        "description": "Componenta tehnica - Factorul evaluează capacitatea Ofertantului de a organiza și controla efectiv procesul de proiectare, astfel încât să prevină erorile de proiectare și necorelările interdisciplinare. Se evaluează pe baza documentelor D6, D7 și D9.",
+        "weight": 3.0
+      },
+      {
+        "name": "Factorul F5 – Conformarea la cadrul normativ și la cerințele finanțării - Subfactorul F5.1 – Matricea de conformare normativă (5 puncte)",
+        "description": "Componenta tehnica - Factorul evaluează stăpânirea cadrului normativ aplicabil unei clădiri cu funcțiuni medicale și a cerințelor de conformare la finanțare. Se evaluează pe baza documentelor D4 și D5.",
+        "weight": 5.0
+      },
+      {
+        "name": "Factorul F5 – Conformarea la cadrul normativ și la cerințele finanțării - •\tSubfactorul F5.2 – Conformarea la cerințele Programului Sănătate și la indicatorii tehnico-economici aprobați (3 puncte)",
+        "description": "Componenta tehnica - Factorul evaluează stăpânirea cadrului normativ aplicabil unei clădiri cu funcțiuni medicale și a cerințelor de conformare la finanțare. Se evaluează pe baza documentelor D4 și D5.",
+        "weight": 3.0
+      },
+      {
+        "name": "Factorul F6 – Experiența experților-cheie (12 puncte)",
+        "description": "Componenta tehnică - Factorul punctează experiența profesională a persoanelor nominalizate în rolurile care influențează direct calitatea documentațiilor tehnico-economice, în temeiul art. 187 alin. (5) lit. b) din Legea nr. 98/2016 și al art. 32 alin. (3) din H.G. nr. 395/2016. Se evaluează pe baza documentului D10.",
+        "weight": 12.0
+      }
+    ],
+    "documents": [],
+    "key": "SICAP (anunt de participare)::SCN1183150"
+  },
+  {
+    "source": "SICAP (anunt de participare)",
+    "id": "SCN1183148",
+    "title": "Proiectare si executie lucrari aferent investitiei „Dezvoltarea Industrial Park Ișalnița, județul Dolj”",
+    "authority": "4553283 - COMUNA ISALNITA",
+    "cpv": [
+      "45233120-6"
+    ],
+    "published": "2026-12-17T16:38:54+02:00",
+    "deadline": "2027-01-04T15:00:00+02:00",
+    "value": "23054896,37 RON",
+    "url": "https://e-licitatie.ro/pub/procedure/view/100338214/",
+    "match_reason": {
+      "cpv": [],
+      "keywords": [
+        "proiectare"
+      ]
+    },
+    "requirements": [
+      {
+        "name": "Pretul ofertei",
+        "description": "Componenta financiara",
+        "weight": 40.0
+      },
+      {
+        "name": "Nivelul de experienta al expertilor cheie",
+        "description": "Componenta  tehnica 1 -Descrierea numarului de proiecte /contracte similare in care au fost implicate",
+        "weight": 30.0
+      },
+      {
+        "name": "Garantia extinsa a lucrarii executate",
+        "description": "Componenta tehnica 2",
+        "weight": 15.0
+      },
+      {
+        "name": "Gestionarea deseurilor dupa santier",
+        "description": "Componenta tehnica 3 Factor de evaluare asociat prevederilor art.187, alin. (4^1) din Legea nr. 98/2016 privind achizitiile publice, referitor la protectia mediului .Indepărtarea materialelor reziduale din şantier trebuie să respecte reglementările locale si naţionale cu privire la transport si dispunere, contractantul răspunzând de colectarea selectivă a acestora.",
+        "weight": 15.0
+      }
+    ],
+    "documents": [],
+    "key": "SICAP (anunt de participare)::SCN1183148"
+  },
+  {
+    "source": "SICAP (achizitie directa)",
+    "id": "ADV1561836",
+    "title": "Elaborare Studiu de Fezabilitate pentru implementarea unui sistem de monitorizare video la nivelul Municipiului Ploieşti",
+    "authority": "2844855 MUNICIPIUL PLOIESTI",
+    "cpv": [
+      "71322000-1"
+    ],
+    "published": "2026-12-17T16:22:35+02:00",
+    "deadline": "2026-12-23T23:59:00+02:00",
+    "value": "265289.0",
+    "url": "https://e-licitatie.ro/pub/notices/adv-notices/view/100751990",
+    "match_reason": {
+      "cpv": [
+        "71322000"
+      ],
+      "keywords": [
+        "studiu de fezabilitate",
+        "proiectare"
+      ]
+    },
+    "description": "Autoritatea contractantă intenționează să achiziționeze servicii de elaborare a Studiului de Fezabilitate pentru implementarea unui sistem de monitorizare video la nivelul Municipiului Ploieşti în conformitate și cu respectarea cerintelor inscrise in Caietul de sarcini.",
+    "requirements": [
+      {
+        "name": "Conditii de participare",
+        "description": "Conform Documentației de Atribuire, respectiv Instrucțiuni pentru Ofertanți"
+      },
+      {
+        "name": "Conditii contractuale",
+        "description": "Conform Documentației de Atribuire, respectiv Instrucțiuni pentru Ofertanți"
+      },
+      {
+        "name": "Criteriul de atribuire",
+        "description": "Pretul cel mai scăzut"
+      }
+    ],
+    "documents": [
+      {
+        "name": "DASFMONVIDEO.pdf",
+        "url": "https://e-licitatie.ro/pub/notices/adv-notices/view/100751990"
+      }
+    ],
+    "key": "SICAP (achizitie directa)::ADV1561836"
+  },
+  {
+    "source": "SICAP (anunt de participare)",
+    "id": "SCN1183140",
+    "title": "Studiu de Fezabilitate pentru obiectivul  „Creșterea capacității de operare și a gradului de siguranță pe Aeroportul Iași, upgrade la CAT III a sistemului ILS/DME RWY 14”",
+    "authority": "9671409 - R.A. AEROPORTUL IASI",
+    "cpv": [
+      "71241000-9"
+    ],
+    "published": "2026-12-17T15:59:41+02:00",
+    "deadline": "2027-01-20T15:00:00+02:00",
+    "value": "1000000 RON",
+    "url": "https://e-licitatie.ro/pub/procedure/view/100338205/",
+    "match_reason": {
+      "cpv": [
+        "71241000"
+      ],
+      "keywords": [
+        "studiu de fezabilitate"
+      ]
+    },
+    "requirements": [
+      {
+        "name": "Pretul ofertei",
+        "description": "Componenta financiara",
+        "weight": 40.0
+      },
+      {
+        "name": "Experiența profesională specifică a șefului echipei de proiectare",
+        "description": "În cadrul acestui factor de evaluare se punctează experiența profesională specifică suplimentară față de cerința minimă stabilită prin Caietul de sarcini, a expertului nominalizat pentru poziția de șef al echipei de proiectare, prin raportare la numărul de contracte în cadrul cărora acesta a participat în calitate de șef de proiect/coordonator de proiect sau într-o poziție cu atribuții similare și care au avut ca obiect elaborarea de documentații tehnico-economice, la faza SF/DALI și/sau PT, aferente unor obiective de investiții în infrastructura de transport.",
+        "weight": 30.0
+      },
+      {
+        "name": "Durata efectivă totală de prestare a serviciilor (D)",
+        "description": "Conform prevederilor Caietului de sarcini, durata efectivă de prestare a serviciilor \"D\" este de maximum 190 de zile (D=D1+D2) și este compusă din:\n•\tD1 – maximum 100 de zile, reprezentând durata efectivă de prestare a serviciilor aferente etapei I, calculată de la data începerii prestării serviciilor aferente acestei etape, stabilită prin ordinul de începere, până la data semnării procesului-verbal de recepție cantitativă și calitativă fără obiecțiuni. Cele maximum 100 de zile reprezintă suma perioadelor efective de prestare a serviciilor și nu includ perioadele aferente emiterii avizelor, acordurilor și autorizațiilor.\n•\tD2 – maximum 90 de zile, reprezentând durata efectivă de prestare a serviciilor aferente etapei a II-a, calculată de la data începerii prestării serviciilor aferente acestei etape, stabilită prin ordinul de începere, până la data semnării procesului-verbal de recepție cantitativă și calitativă fără obiecțiuni.",
+        "weight": 30.0
+      }
+    ],
+    "documents": [],
+    "key": "SICAP (anunt de participare)::SCN1183140"
+  },
+  {
+    "source": "SICAP (anunt de participare)",
+    "id": "SCN1183138",
+    "title": "Contract de achiziția publică de servicii de asistență tehnică din partea proiectantului şi elaborare certificat performanță energetică în cadrul proiectului „Cresterea eficientei energetice a cladirilor din cadrul Centrului de Asistenta Medico-Sociala Bivolari” Cod SMIS: 347816",
+    "authority": "4540712 - JUDETUL IASI",
+    "cpv": [
+      "71356200-0"
+    ],
+    "published": "2026-12-17T15:58:11+02:00",
+    "deadline": "2026-12-29T15:00:00+02:00",
+    "value": "300000 RON",
+    "url": "https://e-licitatie.ro/pub/procedure/view/100338203/",
+    "match_reason": {
+      "cpv": [],
+      "keywords": [
+        "asistenta tehnica din partea proiectantului"
+      ]
+    },
+    "requirements": [
+      {
+        "name": "Pretul ofertei",
+        "description": "Componenta financiara",
+        "weight": 40.0
+      },
+      {
+        "name": "Expert cheie nr. 1 - Arhitect cu drept de semnătură",
+        "description": "Arhitect cu drept de semnătură cu experiență în elaborare și/sau actualizare și/sau revizuire SF și/sau DALI și/sau Proiecte tehnice și/sau detalii de execuție și/sau acordare servicii de asistență tehnică din partea proiectantului aferente unor lucrări de construire, reabilitare, modernizare sau consolidare a clădirilor civile încadrate în categoria de importanță cel puțin B;",
+        "weight": 10.0
+      },
+      {
+        "name": "Expert cheie nr. 2 - Inginer proiectant rezistență",
+        "description": "Inginer proiectant rezistență, cu experiență în elaborare și/sau actualizare și/sau revizuire SF și/sau DALI și/sau Proiecte tehnice și/sau detalii de execuție și/sau acordare servicii de asistență tehnică din partea proiectantului aferente unor lucrări de construire, reabilitare, modernizare sau consolidare a clădirilor civile încadrate în categoria de importanță cel puțin B;",
+        "weight": 10.0
+      },
+      {
+        "name": "Expert cheie nr. 3 - Inginer proiectant instalații",
+        "description": "Inginer proiectant instalații, cu experiență în elaborare și/sau actualizare și/sau revizuire SF și/sau DALI și/sau Proiecte tehnice și/sau detalii de execuție și/sau acordare servicii de asistență tehnică din partea proiectantului aferente unor lucrări de construire, reabilitare, modernizare sau consolidare a clădirilor civile încadrate în categoria de importanță cel puțin B.",
+        "weight": 10.0
+      },
+      {
+        "name": "Abordarea tehnică a asistenței pe categorii de lucrări",
+        "description": "Se evaluează gradul în care propunerea tehnică descrie, distinct și adaptat, modul de derulare a asistenței pentru fiecare dintre cele 4 categorii de lucrări (anvelopă termică/hidroizolații, structură de rezistență, instalații și eficiență energetică, finisaje/tâmplărie interioară), inclusiv tipurile de verificări pe șantier specifice fiecărei categorii și modul de tratare a neconcordanțelor.",
+        "weight": 10.0
+      },
+      {
+        "name": "Planificarea și coordonarea activității pe durata execuției",
+        "description": "Se evaluează gradul de adecvare a planificării propuse pentru acoperirea simultană a mai multor fronturi de lucru, corelarea cu succesiunea logică a lucrărilor (ex. structură → instalații → finisaje), identificarea momentelor-cheie de prezență a fiecărui expert și modul de asigurare a accesului la personalul non-cheie.",
+        "weight": 8.0
+      },
+      {
+        "name": "Managementul neconformităților și al verificărilor tehnice",
+        "description": "Se evaluează claritatea și adecvarea fluxului propus pentru analiza materialelor/mostrelor, soluționarea neconformităților, emiterea dispozițiilor de șantier și a notelor de constatare, precum și întocmirea Notelor de Comandă Suplimentară/Notelor de Renunțare, cu respectarea termenelor de răspuns.",
+        "weight": 7.0
+      },
+      {
+        "name": "Managementul calității, al raportării și al riscurilor",
+        "description": "Se evaluează modul de corelare a rapoartelor lunare cu stadiul fizic pe categorii de lucrări și corpuri de clădire, ținerea la zi a registrului de evidență a lucrărilor elaborate și modul de gestionare a riscurilor.",
+        "weight": 5.0
+      }
+    ],
+    "documents": [],
+    "key": "SICAP (anunt de participare)::SCN1183138"
+  },
+  {
+    "source": "SICAP (anunt de participare)",
+    "id": "SCN1183130",
+    "title": "Proiectare, asistenţă tehnică din partea proiectantului și execuție lucrări pentru obiectivul de investiţii ,,Modernizare drumuri de interes local in comuna Vitomiresti, judetul Olt\"",
+    "authority": "4394951 - Comuna Vitomiresti",
+    "cpv": [
+      "45233120-6"
+    ],
+    "published": "2026-12-17T15:33:28+02:00",
+    "deadline": "2027-01-04T15:00:00+02:00",
+    "value": "8089134,88 RON",
+    "url": "https://e-licitatie.ro/pub/procedure/view/100338194/",
+    "match_reason": {
+      "cpv": [],
+      "keywords": [
+        "proiectare",
+        "asistenta tehnica din partea proiectantului"
+      ]
+    },
+    "requirements": [
+      {
+        "name": "Pretul ofertei",
+        "description": "Componenta financiara",
+        "weight": 50.0
+      },
+      {
+        "name": "(P2) Componenta tehnica",
+        "description": "Metodologia de realizare a contractului de proiectare și execuție lucrări și Planul de\nmanagement al calității",
+        "weight": 15.0
+      },
+      {
+        "name": "(P3) Componenta tehnica",
+        "description": "Garantia extinsa a lucrarii executate",
+        "weight": 15.0
+      },
+      {
+        "name": "(P4) Componenta tehnica",
+        "description": "(P4) Componenta tehnica",
+        "weight": 20.0
+      }
+    ],
+    "documents": [],
+    "key": "SICAP (anunt de participare)::SCN1183130"
+  },
+  {
+    "source": "SICAP (anunt de participare)",
+    "id": "SCN1183128",
+    "title": "Executie lucrari in vederea realizarii obiectivului de investitii „Amenajare Parc-Gradinita nr. 1, Scoala nr. 1, str. Salciei din Orasul Cernavoda, judetul Constanta”",
+    "authority": "4304568 - ORASUL CERNAVODA",
+    "cpv": [
+      "45112723-9"
+    ],
+    "published": "2026-12-17T15:10:54+02:00",
+    "deadline": "2027-01-06T15:00:00+02:00",
+    "value": "919977,17 RON",
+    "url": "https://e-licitatie.ro/pub/procedure/view/100338192/",
+    "match_reason": {
+      "cpv": [],
+      "keywords": [
+        "arhitectura"
+      ]
+    },
+    "requirements": [],
+    "documents": [],
+    "key": "SICAP (anunt de participare)::SCN1183128"
+  },
+  {
+    "source": "SICAP (achizitie directa)",
+    "id": "ADV1561803",
+    "title": "Servicii de proiectare-faza Studiu de Fezabilitate pentru realizarea obiectivului de investitii-Constructie hala de spalatorie si anexe in vederea functionarii punctului de lucru Giurgiului",
+    "authority": "1589886 Societatea de Transport Bucuresti STB SA – Societate în Insolvență/ In Insolvency/ en Procedure Collective",
+    "cpv": [
+      "71241000-9"
+    ],
+    "published": "2026-12-17T14:20:46+02:00",
+    "deadline": "2026-12-21T23:59:00+02:00",
+    "value": "160000.0",
+    "url": "https://e-licitatie.ro/pub/notices/adv-notices/view/100751942",
+    "match_reason": {
+      "cpv": [
+        "71241000"
+      ],
+      "keywords": [
+        "proiectare",
+        "studiu de fezabilitate"
+      ]
+    },
+    "description": "Societatea de Transport Bucuresti STB S.A. intentioneaza achizitionarea cf. Art. 12 din Legea 99/2016 de de ” Servicii de proiectare-faza Studiu de Fezabilitate pentru realizarea obiectivului de investitii-Constructie hala de spalatorie si anexe in vederea functionarii punctului de lucru Giurgiului\", conform documentatiei atasate",
+    "requirements": [
+      {
+        "name": "Conditii de participare",
+        "description": "Conform prevederilor din documentatia atasata"
+      },
+      {
+        "name": "Conditii contractuale",
+        "description": "Achizitia se va finaliza prin contract, avand la baza oferta desemnata castigatoare si conditiile din documentatia atasata"
+      },
+      {
+        "name": "Criteriul de atribuire",
+        "description": "Pretul cel mai scazut"
+      }
+    ],
+    "documents": [
+      {
+        "name": "SVA439~1.PDF",
+        "url": "https://e-licitatie.ro/pub/notices/adv-notices/view/100751942"
+      }
+    ],
+    "key": "SICAP (achizitie directa)::ADV1561803"
+  },
+  {
+    "source": "SICAP (achizitie directa)",
+    "id": "ADV1561794",
+    "title": "Servicii de elaborare documentații tehnice Expertiză tehnică, Audit energetic, D.A.L.I., pentru obiectivul „Reabilitare și modernizare imobil situat în Zalău, str. Simion Bărnuțiu nr. 51 aflat în proprietatea Județului Sălaj și administrarea Consiliului Județean”",
+    "authority": "4494764 JUDETUL SALAJ",
+    "cpv": [
+      "71322000-1"
+    ],
+    "published": "2026-12-17T14:06:26+02:00",
+    "deadline": "2027-01-18T10:00:00+02:00",
+    "value": "135000.0",
+    "url": "https://e-licitatie.ro/pub/notices/adv-notices/view/100751891",
+    "match_reason": {
+      "cpv": [
+        "71322000"
+      ],
+      "keywords": [
+        "d.a.l.i",
+        "expertiza tehnica",
+        "proiectare"
+      ]
+    },
+    "description": "Servicii de elaborare documentații tehnice Expertiză tehnică, Audit energetic, D.A.L.I., pentru obiectivul „Reabilitare și modernizare imobil situat în Zalău, str. Simion Bărnuțiu nr. 51 aflat în proprietatea Județului Sălaj și administrarea Consiliului Județean”.Invitația de participare ,Caietul de sarcini, Clauzele Contractuale si Formularele, se regăsesc atașate prezentului anunț publicitar. Anuntul publicitar si formularele se regasesc si postate pe site-ul Consiliului Judetean Salaj www.cjsj.ro la secțiunea: Informații publice- Achiziții publice-Achiziții directe.Valoarea estimată a contractului de achiziţie publică este de 135.000 lei fără TVA.",
+    "requirements": [
+      {
+        "name": "Conditii de participare",
+        "description": "Ofertele de preţ vor fi transmise în plic închis la Registratura Consiliului Județean Sălaj- ofertă pentru Servicii de elaborare documentații tehnice Expertiză tehnică, Audit energetic, D.A.L.I., pentru obiectivul „Reabilitare și modernizare imobil situat în Zalău, str. Simion Bărnuțiu nr. 51 aflat în proprietatea Județului Sălaj și administrarea Consiliului Județean” , până la data de  18.01.2027 ora 10:00.\nOperatorii economici au obligația de a prezenta oferta la Registratura Consiliului Județean Sălaj  în plic închis și aceasta va conține:\n1.\tFormular 12A;2. Formular 12B;3.Formular 12C;4.Formular 12D;5.certificatul ONRC;\n•Pentru proiectarea lucrărilor de instalații electrice: Operatorul economic are obligația de a deține și prezenta atestat ANRE de tip Bp  – proiectare de instalații electrice exterioare/interioare pentru incinte/construcții civile și industriale, branșamente aeriene și subterane, la tensiunea nominală de 0,4 kV.\n•\tPentru proiectarea lucrărilor aferente instalațiilor de gaze naturale: Operatorul economic are obligația de a deține și prezenta autorizație ANRE de tip PDIB – proiectare a instalațiilor de utilizare a gazelor naturale având regimul de medie, redusă și joasă presiune\n6.\tPropunerea tehnică va fi elaborată în conformitate cu cerințele din Caietul de sarcini.\na)\tOrganizare și metodologie (Formular 14)\nb.)(Formular 12 J)\nc)\tSe va prezenta modalitatea de asigurare a accesului la specialiștii necesari și obligatorii în vederea verificării nivelului de calitate corespunzător cerinţelor fundamentale aplicabile serviciilor cuprinse în obiectul contractului, cu respectarea cerințelor impuse prin caietul de sarcini. \nd)\tGrafic de prestare a serviciilor ( ANEXA2).\ne)\tDeclaratia ofertantului (Formular 15 )\n7.\t Propunerea financiara.  Propunerea financiara se va face în lei, evidentiindu-se distinct taxa pe valoarea adaugata (TVA).\nOfertantul are obligatia de a prezenta formularul de ofertă (Formular 10B"
+      },
+      {
+        "name": "Conditii contractuale",
+        "description": "Se va încheia contract de servicii conform draftului de contract anexat prezentei invitații.\n\tValoarea estimată a contractului de achiziţie publică este de 135.000 lei fără TVA.\nDurata contractului este de 6 luni de la semnarea acestuia. \n     Etapa 1 - Durata de realizare a documentațiilor tehnice aferente etapei 1 este de 2  luni de la data emiterii Ordinului de începere.\n     Etapa 2 - 2 luni de la data emiterii Ordinului de începere pentru etapa 2. \nPlata serviciilor prestate în baza contractului de servicii va fi efectuată în termen de 30 de zile de la data primirii facturilor astfel:\n•\tEtapa 1 – Elaborare Expertiză tehnică și Audit energetic\nPlata se va efectua după predarea, verificarea și recepția documentațiilor aferente Etapei 1, în baza procesului-verbal de recepție. \n•\tEtapa 2 – Elaborare D.A.L.I. și documentații pentru obținerea avizelor/acordurilor\nPlata se va efectua după finalizarea, verificarea și recepția documentației D.A.L.I., inclusiv a documentațiilor pentru avize și acorduri, în baza procesului-verbal de recepție."
+      },
+      {
+        "name": "Criteriul de atribuire",
+        "description": "Autoritatea Contractantă va evalua oferta depusă de operatorii economici și va transmite, operatorului economic clasat pe primul loc în urma aplicării criteriului de atribuire ”prețul cel mai scăzut” o adresă prin care o să solicite încărcarea în catalogul electronic din SEAP a ofertei prezentate în vederea inițierii achiziției cu  acesta."
+      }
+    ],
+    "documents": [
+      {
+        "name": "Documentatie .pdf",
+        "url": "https://e-licitatie.ro/pub/notices/adv-notices/view/100751891"
+      }
+    ],
+    "key": "SICAP (achizitie directa)::ADV1561794"
+  },
+  {
+    "source": "SICAP (anunt de participare)",
     "id": "CN1099054",
     "title": "„Servicii de Actualizare a Documentației de Avizare a Lucrărilor de Intervenție – D.A.L.I. și de Elaborare Proiect Tehnic + Detalii de Execuție – PThDE, inclusiv asistență tehnică din partea proiectantului în vederea realizării investiției „Lucrări de conformare la Spitalul Clinic Județean de Urgență Arad”",
     "authority": "3519941 - Consiliul Judetean Arad",
