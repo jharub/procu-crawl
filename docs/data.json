@@ -1,5 +1,188 @@
 [
   {
+    "source": "SICAP (anunt de participare)",
+    "id": "CN1099054",
+    "title": "„Servicii de Actualizare a Documentației de Avizare a Lucrărilor de Intervenție – D.A.L.I. și de Elaborare Proiect Tehnic + Detalii de Execuție – PThDE, inclusiv asistență tehnică din partea proiectantului în vederea realizării investiției „Lucrări de conformare la Spitalul Clinic Județean de Urgență Arad”",
+    "authority": "3519941 - Consiliul Judetean Arad",
+    "cpv": [
+      "71322000-1"
+    ],
+    "published": "2026-12-17T09:48:04+02:00",
+    "deadline": "2027-01-21T15:00:00+02:00",
+    "value": "1300000 RON",
+    "url": "https://e-licitatie.ro/pub/procedure/view/100338145/",
+    "match_reason": {
+      "cpv": [
+        "71322000"
+      ],
+      "keywords": [
+        "d.a.l.i",
+        "asistenta tehnica din partea proiectantului",
+        "proiectare"
+      ]
+    },
+    "requirements": [
+      {
+        "name": "Pretul ofertei",
+        "description": "Componenta financiara",
+        "weight": 40.0
+      },
+      {
+        "name": "1.\tExpert cheie nr. 1 – ARHITECT cu drept de semnătură  - ȘEF PROIECT\nExperiența profesională specifică",
+        "description": "Componenta tehnică",
+        "weight": 10.0
+      },
+      {
+        "name": "2.\tExpert cheie nr. 2 – INGINER PROIECTANT – INGINERIE CIVILĂ - Experiența profesională specifică",
+        "description": "Componenta tehnică",
+        "weight": 7.0
+      },
+      {
+        "name": "Expert cheie nr. 3 – INGINER PROIECTANT INSTALAȚII SANITARE, TERMICE, VENTILAȚIE ȘI CLIMATIZARE",
+        "description": "Componenta tehnică",
+        "weight": 5.0
+      },
+      {
+        "name": "Expert cheie nr. 4 – INGINER PROIECTANT INSTALAȚII STINGERE CU  HIDRANȚI",
+        "description": "Componenta tehnică",
+        "weight": 2.0
+      },
+      {
+        "name": "Expert cheie nr. 5 – INGINER PROIECTANT INSTALAȚII ELECTRICE CURENȚI TARI",
+        "description": "Componenta tehnică",
+        "weight": 4.0
+      },
+      {
+        "name": "Expert cheie nr. 6 – INGINER PROIECTANT INSTALAȚII ELECTRICE CURENȚI SLABI",
+        "description": "Componenta tehnică",
+        "weight": 2.0
+      },
+      {
+        "name": "Demonstrarea unei metodologii adecvate de implementare a contractului, precum și o planificare adecvată a resurselor umane și a activităților",
+        "description": "Componenta tehnică",
+        "weight": 30.0
+      }
+    ],
+    "documents": [],
+    "key": "SICAP (anunt de participare)::CN1099054"
+  },
+  {
+    "source": "SICAP (anunt de participare)",
+    "id": "CN1099050",
+    "title": "Achiziție publică de servicii de consultanță și expertiză tehnică pentru evaluarea și optimizarea GNS-PMUD (Grupul național suport pentru optimizarea planurilor de mobilitate urbană durabilă) în cadrul proiectului „Accelerating EU mission on net-zero transition through community-led innovation-(SMARTFORM)”, ID 03C0854”",
+    "authority": "26369185 - Ministerul Dezvoltării, Lucrărilor Publice și Administrației",
+    "cpv": [
+      "79411000-8"
+    ],
+    "published": "2026-12-17T09:47:50+02:00",
+    "deadline": "2027-01-20T15:00:00+02:00",
+    "value": "137799,42 RON",
+    "url": "https://e-licitatie.ro/pub/procedure/view/100338132/",
+    "match_reason": {
+      "cpv": [],
+      "keywords": [
+        "expertiza tehnica"
+      ]
+    },
+    "requirements": [
+      {
+        "name": "Pretul ofertei",
+        "description": "Componenta financiara",
+        "weight": 30.0
+      },
+      {
+        "name": "Demonstrarea unei metodologii adecvate de implementare a contractului",
+        "description": "1.Abordarea propusă pentru implementarea contractului - 15 p\n2.Gradul de adecvare al planului de lucru propus - durata, succesiunea logică și cronologică a activităților, identificarea punctelor de reper și a drumului critic - pentru realizarea activităților în cadrul contractului prin raportare la metodologia prezentată- 15 p\n3.Implicarea resursei umane- 10 p",
+        "weight": 40.0
+      },
+      {
+        "name": "Experiența similară a experților propuși",
+        "description": "Manager de proiect - 10 p\nExpert în mobilitate urbană durabilă -10 p\nExpert in politici publice, planificare strategică,guvernanta,cadru normativ - 5 p\nExpert în transfer de bune practici și proiecte europene - 5 p",
+        "weight": 30.0
+      }
+    ],
+    "documents": [],
+    "key": "SICAP (anunt de participare)::CN1099050"
+  },
+  {
+    "source": "SICAP (anunt de participare)",
+    "id": "CN1099111",
+    "title": "Servicii de proiectare pentru lucrări de modernizare a instalației de stingere cu apă și a instalației de alimentare cu apă potabilă de la SC Sânmărtin, servicii de proiectare pentru lucrări de modernizare a instalației de stingere cu apă de la SC Fântânele",
+    "authority": "RO 14056826 - Societatea Nationala de Gaze Naturale Romgaz S.A.",
+    "cpv": [
+      "71320000-7"
+    ],
+    "published": "2026-12-17T09:06:25+02:00",
+    "deadline": "2027-01-19T15:00:00+02:00",
+    "value": "35000 RON",
+    "url": "https://e-licitatie.ro/pub/procedure/view/100338119/",
+    "match_reason": {
+      "cpv": [
+        "71320000"
+      ],
+      "keywords": [
+        "proiectare"
+      ]
+    },
+    "requirements": [
+      {
+        "name": "Pretul ofertei",
+        "description": "Componenta financiara",
+        "weight": 40.0
+      },
+      {
+        "name": "Experiența specifică a proiectantului de instalații",
+        "description": "Se punctează experiența specifică a inginerului proiectant de instalații. Punctarea se va face în funcție de numărul de proiecte tehnice elaborate pentru instalații de stingere cu apă (cu stație de pompare), proiecte care au obținut ulterior Avizul/Autorizația de securitate la incendiu de la ISU.",
+        "weight": 60.0
+      }
+    ],
+    "documents": [],
+    "key": "SICAP (anunt de participare)::CN1099111"
+  },
+  {
+    "source": "SICAP (achizitie directa)",
+    "id": "ADV1561720",
+    "title": "Servicii de proiectare \"REABILITARE DRUM FORESTIER CÂMP CANAL\" - DS Bacau",
+    "authority": "RO1590120 REGIA NATIONALA A PADURILOR - ROMSILVA RA",
+    "cpv": [
+      "71322500-6"
+    ],
+    "published": "2026-12-17T08:10:23+02:00",
+    "deadline": "2026-12-22T10:00:00+02:00",
+    "value": "187000.0",
+    "url": "https://e-licitatie.ro/pub/notices/adv-notices/view/100751838",
+    "match_reason": {
+      "cpv": [
+        "71322500"
+      ],
+      "keywords": [
+        "proiectare"
+      ]
+    },
+    "description": "Servicii de proiectare \"REABILITARE DRUM FORESTIER CÂMP CANAL\" conform solicitarilor din caietul de sarcini atasat. Formularul de oferta trebuie sa contina pretul unitar si cantitatea conform anexei la caietului de sarcini. - Declaratie privind neincadrarea in prevederile art. 60 din Legea 98/2016 (respectarea regulilor referitoare la conflictul de interese). Operatorul economic va depune in cadrul ofertei certificat constatator emis de ONRC, din care sa reiasa ca operatorul economic este legal constituit, ca nu se afla în niciuna dintre situatiile de anulare a constituirii precum si faptul ca are capacitatea profesionala de a realiza activitatile care fac obiectul contractului. Propunere tehnica (descrierea modului de prestare a serviciilor in conformitate cu cerintele din caietul de sarcini). Operatorii economici participanti la procedura de atribuire vor da o declaratie prin care sa dovedeasca faptul ca, la elaborarea ofertei, au tinut cont de obligatiile relevante din domeniile mediului, social si al relatiilor de munca, care sunt la nivel national si european, precum si ca le vor respecta pe parcursul îndeplinirii contractului de furnizare. Oferta va respecta intrutotul caietul de sarcini atasat la prezentul anunt. Oferta se va intocmi conform cerintelor mentionate in caietul de sarcini. Operatorul economic va fi atestat conform Ordinul ministrului agriculturii, padurilor si dezvoltarii rurale nr. 576/2009, cu modificarile ulterioare (Ordinul nr.1733/2015).",
+    "requirements": [
+      {
+        "name": "Conditii de participare",
+        "description": "Operatorii economici vor transmite oferta (documentele prevazute la ”Conditii de participare” prin e-mail (investitii@bacau.rosilva.ro), pana la data de 22.12.2026 ora 10:00. Achizitorul are deplina decizie in selectarea ofertantului castigator, fara a fi obligat sa prezinte justificari celorlalti participanti ofertanti la actiunea de achizitie a serviciilor definite mai sus. Finalizarea achizitiei se va face in SICAP prin intermediul catalogului electronic. Ofertantii vor publica in catalogul SICAP valoarea propunerii financiare, pana la data de 22.12.2026 ora 10:00 sub denumirea si codul CPV din cadrul prezentului anunt (in functie de acestea se va realiza filtrarea informatiilor din catalogul SICAP de catre autoritatea contractanta). Nepublicarea in SICAP a valorii ofertate in termenul comunicat mai sus de autoritatea contractanta, atrage respingerea ofertei depusa la sediu. Se vor lua in considerare doar ofertele transmise pe adresa de e-mail mentionata in anunt - (investitii@bacau.rosilva.ro)."
+      },
+      {
+        "name": "Conditii contractuale",
+        "description": "Conform atasament"
+      },
+      {
+        "name": "Criteriul de atribuire",
+        "description": "Pretul cel mai scazut"
+      }
+    ],
+    "documents": [
+      {
+        "name": "DOCUMENTATIE PROIECTARE DF CAMP CANAL OS TG OCNA.pdf",
+        "url": "https://e-licitatie.ro/pub/notices/adv-notices/view/100751838"
+      }
+    ],
+    "key": "SICAP (achizitie directa)::ADV1561720"
+  },
+  {
     "source": "TED",
     "id": "874943-2026",
     "title": "România – Servicii de inspecţie şi testare tehnică – Servicii de testare si diagnosticare pentru actionarile AOV si MOV de la Unitatea 2 CNE Cernavoda - CR # 45426",
