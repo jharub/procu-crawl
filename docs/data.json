@@ -1,6 +1,442 @@
 [
   {
     "source": "SICAP (anunt de participare)",
+    "id": "SCN1183209",
+    "title": "Servicii de proiectare, asistenta tehnica din partea proiectantului si executie lucrari in cadrul proiectului „MODERNIZARE DRUM COMUNAL CARAULA-IZVOARE, JUDETUL DOLJ”",
+    "authority": "54691711 - Asociatia de dezvoltare intercomunitara Caraula-Izvoare",
+    "cpv": [
+      "45233120-6"
+    ],
+    "published": "2026-12-18T16:34:09+02:00",
+    "deadline": "2027-01-05T15:00:00+02:00",
+    "value": "7249562,81 RON",
+    "url": "https://e-licitatie.ro/pub/procedure/view/100338335/",
+    "match_reason": {
+      "cpv": [],
+      "keywords": [
+        "proiectare",
+        "asistenta tehnica din partea proiectantului"
+      ]
+    },
+    "requirements": [
+      {
+        "name": "Pretul ofertei",
+        "description": "Componenta financiara",
+        "weight": 60.0
+      },
+      {
+        "name": "Garantia extinsa a lucrarilor",
+        "description": "Componenta tehnica",
+        "weight": 5.0
+      },
+      {
+        "name": "Experienta profesionala a Coordonatorului colectivului de proiectare (Sef de proiect)",
+        "description": "Componenta tehnica",
+        "weight": 10.0
+      },
+      {
+        "name": "Protectia mediului - Gestionarea deseurilor rezultate din executarea lucrarilor",
+        "description": "Componenta tehnica",
+        "weight": 10.0
+      },
+      {
+        "name": "Gradul de adecvare al graficului general de realizare a lucrarilor",
+        "description": "Componenta tehnica",
+        "weight": 15.0
+      }
+    ],
+    "documents": [],
+    "key": "SICAP (anunt de participare)::SCN1183209"
+  },
+  {
+    "source": "SICAP (anunt de participare)",
+    "id": "SCN1183208",
+    "title": "Proiectare și execuție lucrări pentru obiectivul de investiție: “EFICIENTIZAREA ȘI MODERNIZAREA SISTEMULUI DE ILUMINAT PUBLIC ÎN U.A.T. COMUNA CERTEZE JUDEȚUL SATU MARE, ETAPA II”",
+    "authority": "3963978 - Comuna Certeze",
+    "cpv": [
+      "45316110-9"
+    ],
+    "published": "2026-12-18T16:19:59+02:00",
+    "deadline": "2027-01-05T15:00:00+02:00",
+    "value": "1556815,5 RON",
+    "url": "https://e-licitatie.ro/pub/procedure/view/100338334/",
+    "match_reason": {
+      "cpv": [],
+      "keywords": [
+        "proiectare"
+      ]
+    },
+    "requirements": [
+      {
+        "name": "Pretul ofertei",
+        "description": "Componenta financiara",
+        "weight": 40.0
+      },
+      {
+        "name": "Experiența personalului cheie - Expert-cheie 1 – Șef proiect",
+        "description": "Subfactor tehnic: Expert-cheie 1 – Șef proiect, pentru care se acordă un punctaj maxim de 12 puncte.\nExperiență concretizată ca Șef proiect în cel puțin 1 contract având ca obiect proiectare sau proiectare și execuție retele de iluminat.",
+        "weight": 12.0
+      },
+      {
+        "name": "Experiența personalului cheie - Expert-cheie 2 – Inginer proiectant",
+        "description": "Subfactor tehnic: Expert-cheie 2 – Inginer proiectant pentru care se acordă un punctaj maxim de 12 puncte.\nExperiență concretizată ca Inginer proiectant în cel puțin 1 contract având ca obiect proiectare sau proiectare și execuție retele de iluminat.",
+        "weight": 12.0
+      },
+      {
+        "name": "Experiența personalului cheie - Expert-cheie 3 – Manager de proiect",
+        "description": "Subfactor tehnic: Expert-cheie 3 – Manager de proiect pentru care se acordă un punctaj maxim de 12 puncte.\nExperiență concretizată ca Manager proiect în cel puțin 1 contract având ca obiect execuție retele de iluminat.",
+        "weight": 12.0
+      },
+      {
+        "name": "Perioada de garanție acordată",
+        "description": "Perioada de garanție acordată lucrării si echipamentelor.",
+        "weight": 14.0
+      },
+      {
+        "name": "Termenul de execuție a lucrărilor",
+        "description": "Termenul de execuție a lucrărilor însușit de către ofertant în vederea execuției contractului.",
+        "weight": 10.0
+      }
+    ],
+    "documents": [],
+    "key": "SICAP (anunt de participare)::SCN1183208"
+  },
+  {
+    "source": "SICAP (anunt de participare)",
+    "id": "SCN1183206",
+    "title": "Instalație electrică de racordare și Post de transformare pe medie tensiune zona Fluvio-Maritimă - proiectare și execuție",
+    "authority": "11062831 - COMPANIA NATIONALA \"ADMINISTRATIA PORTURILOR MARITIME\" SA CONSTANTA",
+    "cpv": [
+      "45310000-3"
+    ],
+    "published": "2026-12-18T16:10:35+02:00",
+    "deadline": "2027-01-25T15:00:00+02:00",
+    "value": "1571172,1 RON",
+    "url": "https://e-licitatie.ro/pub/procedure/view/100338332/",
+    "match_reason": {
+      "cpv": [],
+      "keywords": [
+        "proiectare"
+      ]
+    },
+    "requirements": [
+      {
+        "name": "Pretul ofertei",
+        "description": "Componenta financiara",
+        "weight": 40.0
+      },
+      {
+        "name": "2. Perioada de proiectare și execuție a lucrărilor",
+        "description": "Componenta tehnică",
+        "weight": 20.0
+      },
+      {
+        "name": "3.1 Manager contract/ Coordonator",
+        "description": "Componenta tehnică",
+        "weight": 20.0
+      },
+      {
+        "name": "3.2 Șef echipă de proiectare",
+        "description": "Componenta tehnică",
+        "weight": 20.0
+      }
+    ],
+    "documents": [],
+    "key": "SICAP (anunt de participare)::SCN1183206"
+  },
+  {
+    "source": "SICAP (anunt de participare)",
+    "id": "SCN1183204",
+    "title": "Proiectare și execuție lucrări pentru obiectivul de investiție: “EFICIENTIZAREA ȘI MODERNIZAREA SISTEMULUI DE ILUMINAT PUBLIC ÎN U.A.T. COMUNA TURȚ JUDEȚUL SATU MARE, ETAPA II”",
+    "authority": "3896887 - Comuna Turt",
+    "cpv": [
+      "45316110-9"
+    ],
+    "published": "2026-12-18T16:06:18+02:00",
+    "deadline": "2027-01-05T15:00:00+02:00",
+    "value": "1545942,98 RON",
+    "url": "https://e-licitatie.ro/pub/procedure/view/100338329/",
+    "match_reason": {
+      "cpv": [],
+      "keywords": [
+        "proiectare"
+      ]
+    },
+    "requirements": [
+      {
+        "name": "Pretul ofertei",
+        "description": "Componenta financiara",
+        "weight": 40.0
+      },
+      {
+        "name": "Experiența personalului cheie - Expert-cheie 1 – Șef proiect",
+        "description": "Subfactor tehnic: Expert-cheie 1 – Șef proiect, pentru care se acordă un punctaj maxim de 12 puncte.\nExperiență concretizată ca Șef proiect în cel puțin 1 contract având ca obiect proiectare sau proiectare și execuție retele de iluminat.",
+        "weight": 12.0
+      },
+      {
+        "name": "Experiența personalului cheie - Expert-cheie 2 – Inginer proiectant",
+        "description": "Subfactor tehnic: Expert-cheie 2 – Inginer proiectant pentru care se acordă un punctaj maxim de 12\npuncte.\nExperiență concretizată ca Inginer proiectant în cel puțin 1 contract având ca obiect proiectare sau proiectare și execuție retele de iluminat.",
+        "weight": 12.0
+      },
+      {
+        "name": "Experiența personalului cheie - Expert-cheie 3 – Manager de proiect",
+        "description": "Subfactor tehnic: Expert-cheie 3 – Manager de proiect pentru care se acordă un punctaj maxim de 12\npuncte.\nExperiență concretizată ca Manager proiect în cel puțin 1 contract având ca obiect execuție retele de iluminat.",
+        "weight": 12.0
+      },
+      {
+        "name": "Perioada de garanție acordată",
+        "description": "Perioada de garanție acordată lucrării si echipamentelor.",
+        "weight": 14.0
+      },
+      {
+        "name": "Termenul de execuție a lucrărilor",
+        "description": "Termenul de execuție a lucrărilor însușit de către ofertant în vederea execuției contractului.",
+        "weight": 10.0
+      }
+    ],
+    "documents": [],
+    "key": "SICAP (anunt de participare)::SCN1183204"
+  },
+  {
+    "source": "SICAP (anunt de participare)",
+    "id": "SCN1183199",
+    "title": "Proiectare si Executie lucrari pentru investitia: „Rețea de canalizare menajeră în oraș Sântana, sat Caporal Alexa, județul Arad”",
+    "authority": "3520121 - Oras Santana",
+    "cpv": [
+      "45232400-6"
+    ],
+    "published": "2026-12-18T15:29:57+02:00",
+    "deadline": "2027-01-05T15:00:00+02:00",
+    "value": "9654444 RON",
+    "url": "https://e-licitatie.ro/pub/procedure/view/100338323/",
+    "match_reason": {
+      "cpv": [],
+      "keywords": [
+        "proiectare"
+      ]
+    },
+    "requirements": [
+      {
+        "name": "Pretul ofertei",
+        "description": "Componenta financiara",
+        "weight": 40.0
+      },
+      {
+        "name": "Demonstrarea unei abordări și a unei metodologii corespunzătoare pentru realizarea activităților și obținerea rezultatelor în cadrul contractului",
+        "description": "Componenta tehnica",
+        "weight": 24.0
+      },
+      {
+        "name": "Gradul de adecvare al graficului general de realizare a investiției și al resurselor alocate",
+        "description": "Componenta tehnica",
+        "weight": 10.0
+      },
+      {
+        "name": "Performanța de mediu",
+        "description": "Componenta tehnica",
+        "weight": 16.0
+      },
+      {
+        "name": "Garanția extinsă a lucrărilor",
+        "description": "Componenta tehnica",
+        "weight": 10.0
+      }
+    ],
+    "documents": [],
+    "key": "SICAP (anunt de participare)::SCN1183199"
+  },
+  {
+    "source": "SICAP (anunt de participare)",
+    "id": "SCN1183198",
+    "title": "Servicii de proiectare, asistenta tehnica din partea proiectantului si executie lucrari in cadrul proiectului „Înființare sistem public alimentare cu apă potabilă, Dobridor și înființare sistem canalizare în sat Dobridor’’",
+    "authority": "4553305 - COMUNA MOTATEI",
+    "cpv": [
+      "45231300-8"
+    ],
+    "published": "2026-12-18T14:43:14+02:00",
+    "deadline": "2027-01-05T15:00:00+02:00",
+    "value": "14421200,65 RON",
+    "url": "https://e-licitatie.ro/pub/procedure/view/100338320/",
+    "match_reason": {
+      "cpv": [],
+      "keywords": [
+        "proiectare",
+        "asistenta tehnica din partea proiectantului"
+      ]
+    },
+    "requirements": [
+      {
+        "name": "Pretul ofertei",
+        "description": "Componenta financiara",
+        "weight": 55.0
+      },
+      {
+        "name": "Factor de evaluare P1-Garantia\nextinsa a lucrarilor =  maxim 5 puncte",
+        "description": "Componenta Tehnica",
+        "weight": 5.0
+      },
+      {
+        "name": "Factor de evaluare P2 - Experienta profesionala Coordonator colectiv de proiectare (sef de proiect)- maxim  10 puncte",
+        "description": "Componenta Tehnica",
+        "weight": 10.0
+      },
+      {
+        "name": "Factor de evaluare P3 – Protecția mediului – Gestionarea deșeurilor rezultate din executarea lucrărilor=maxim 15 puncte",
+        "description": "Componenta Tehnica",
+        "weight": 15.0
+      },
+      {
+        "name": "Factor de evaluare P4 – Gradul de adecvare al graficului general de realizare lucrarilor (durata, succesiunea activităților și inter-relaționarea acestora, inclusiv drumul critic, identificarea punctelor cheie de control (jaloanelor), resursele alocate pentru realizarea activităților în cadrul Contractului prin raportare la metodologia de executare a lucrărilor =  maxim 15 puncte",
+        "description": "Componenta Tehnica",
+        "weight": 15.0
+      }
+    ],
+    "documents": [],
+    "key": "SICAP (anunt de participare)::SCN1183198"
+  },
+  {
+    "source": "SICAP (anunt de participare)",
+    "id": "SCN1183197",
+    "title": "Servicii de proiectare, asistenta tehnica din partea proiectantului si executie lucrari in cadrul proiectului „Extindere sistem canalizare menajera in comuna Vladila, judetul Olt”",
+    "authority": "4491342 - Comuna Vladila",
+    "cpv": [
+      "45231300-8"
+    ],
+    "published": "2026-12-18T14:40:52+02:00",
+    "deadline": "2027-01-05T15:00:00+02:00",
+    "value": "7787584 RON",
+    "url": "https://e-licitatie.ro/pub/procedure/view/100338319/",
+    "match_reason": {
+      "cpv": [],
+      "keywords": [
+        "proiectare",
+        "asistenta tehnica din partea proiectantului"
+      ]
+    },
+    "requirements": [
+      {
+        "name": "Pretul ofertei",
+        "description": "Componenta financiara",
+        "weight": 55.0
+      },
+      {
+        "name": "Factor de evaluare P1-Garantia\nextinsa a lucrarilor =  maxim 5 puncte",
+        "description": "Componenta Tehnica",
+        "weight": 5.0
+      },
+      {
+        "name": "Factor de evaluare P2 - Experienta profesionala Coordonator colectiv de proiectare (sef de proiect)- maxim  10 puncte",
+        "description": "Componenta Tehnica",
+        "weight": 10.0
+      },
+      {
+        "name": "Factor de evaluare P3 – Protecția mediului – Gestionarea deșeurilor rezultate din executarea lucrărilor=maxim 15 puncte",
+        "description": "Componenta Tehnica",
+        "weight": 15.0
+      },
+      {
+        "name": "Factor de evaluare P4 – Gradul de adecvare al graficului general de realizare lucrarilor (durata, succesiunea activităților și inter-relaționarea acestora, inclusiv drumul critic, identificarea punctelor cheie de control (jaloanelor), resursele alocate pentru realizarea activităților în cadrul Contractului prin raportare la metodologia de executare a lucrărilor =  maxim 15 puncte",
+        "description": "Componenta Tehnica",
+        "weight": 15.0
+      }
+    ],
+    "documents": [],
+    "key": "SICAP (anunt de participare)::SCN1183197"
+  },
+  {
+    "source": "SICAP (anunt de participare)",
+    "id": "SCN1183195",
+    "title": "Proiectare si execuție lucrări pentru obiectivul de investiție “ÎNFIINȚARE SISTEM DE CANALIZARE ȘI STAȚIE DE TRATARE A APELOR UZATE MENAJERE ÎN COMUNA PETROVA ȘI SAT CRASNA VIȘEULUI DIN COMUNA BISTRA, JUDEȚUL MARAMUREȘ”",
+    "authority": "3627684 - COMUNA PETROVA",
+    "cpv": [
+      "45232400-6"
+    ],
+    "published": "2026-12-18T14:22:39+02:00",
+    "deadline": "2027-01-04T15:00:00+02:00",
+    "value": "20492156,49 RON",
+    "url": "https://e-licitatie.ro/pub/procedure/view/100338315/",
+    "match_reason": {
+      "cpv": [],
+      "keywords": [
+        "proiectare"
+      ]
+    },
+    "requirements": [
+      {
+        "name": "Pretul ofertei",
+        "description": "Componenta financiara",
+        "weight": 40.0
+      },
+      {
+        "name": "Experiența personalului cheie",
+        "description": "2.1.1. Subfactor tehnic: Expert-cheie 1 – Șef proiect – Inginer proiectant instalatii pentru constructii sau inginer proiectant constructii hidrotehnice, pentru care se acordă un punctaj maxim de 12 puncte",
+        "weight": 12.0
+      },
+      {
+        "name": "Experiența personalului cheie",
+        "description": "2.1.2. Subfactor tehnic: Expert-cheie 2 – Inginer proiectant instalatii pentru constructii sau inginer proiectant constructii hidrotehnice pentru care se acordă un punctaj maxim de 12 puncte.",
+        "weight": 12.0
+      },
+      {
+        "name": "Experiența personalului cheie",
+        "description": "2.1.3. Subfactor tehnic: Expert-cheie 3 – Manager de proiect pentru care se acordă un punctaj maxim de 12 puncte.",
+        "weight": 12.0
+      },
+      {
+        "name": "Perioada de garanție acordată",
+        "description": "Perioada de garanție acordată lucrării.",
+        "weight": 14.0
+      },
+      {
+        "name": "Termenul de execuție a lucrărilor",
+        "description": "Termenul de execuție a lucrărilor însușit de către ofertant în vederea execuției contractului.",
+        "weight": 10.0
+      }
+    ],
+    "documents": [],
+    "key": "SICAP (anunt de participare)::SCN1183195"
+  },
+  {
+    "source": "SICAP (anunt de participare)",
+    "id": "SCN1183194",
+    "title": "Proiectare tehnică, asistență tehnică din partea proiectantului și execuție lucrări pentru obiectivul: „ÎNFIINȚARE REȚEA DE CANALIZARE CU STAȚII DE EPURARE ÎN LOCALITATEA SÂNGERU, JUDEȚUL PRAHOVA”",
+    "authority": "2843124 - COMUNA SÂNGERU",
+    "cpv": [
+      "45232400-6"
+    ],
+    "published": "2026-12-18T14:01:34+02:00",
+    "deadline": "2027-01-05T15:00:00+02:00",
+    "value": "17339000 RON",
+    "url": "https://e-licitatie.ro/pub/procedure/view/100338311/",
+    "match_reason": {
+      "cpv": [],
+      "keywords": [
+        "proiectare",
+        "asistenta tehnica din partea proiectantului"
+      ]
+    },
+    "requirements": [
+      {
+        "name": "Pretul ofertei",
+        "description": "Componenta financiara",
+        "weight": 40.0
+      },
+      {
+        "name": "Garanția acordată",
+        "description": "Garanția acordată",
+        "weight": 20.0
+      },
+      {
+        "name": "Experiența experților cheie",
+        "description": "Experiența experților cheie",
+        "weight": 40.0
+      }
+    ],
+    "documents": [],
+    "key": "SICAP (anunt de participare)::SCN1183194"
+  },
+  {
+    "source": "SICAP (anunt de participare)",
     "id": "SCN1183190",
     "title": "Proiectare și execuție lucrări pentru obiectivul de investiție: “EXTINDERE REȚEA DE CANALIZARE UAT POIENILE DE SUB MUNTE”",
     "authority": "3694675 - COMUNA POIENILE DE SUB MUNTE (PRIMARIA)",
@@ -52473,127 +52909,5 @@
       "keywords": []
     },
     "key": "TED::726404-2026"
-  },
-  {
-    "source": "SICAP (achizitie directa)",
-    "id": "ADV1553379",
-    "title": "Achizitia de servicii de elaborare a documentatiei tehnico-economice,faza studiu de  fezabilitate (SF)",
-    "authority": "27259202 SERVICII PUBLICE ALEXANDRIA",
-    "cpv": [
-      "79314000-8"
-    ],
-    "published": "2026-10-19T16:00:06+03:00",
-    "deadline": "2026-10-23T12:00:00+03:00",
-    "value": "235000.0",
-    "url": "https://e-licitatie.ro/pub/notices/adv-notices/view/100741358",
-    "match_reason": {
-      "cpv": [],
-      "keywords": [
-        "studiu de fezabilitate"
-      ]
-    },
-    "description": "Servicii de elaborare Studiu de fezabilitate (SF), conform caietului de sarcini atașat.",
-    "requirements": [
-      {
-        "name": "Conditii de participare",
-        "description": "Conform caietului de sarcini atasat."
-      },
-      {
-        "name": "Conditii contractuale",
-        "description": "Conform caietului de sarcini atasat."
-      },
-      {
-        "name": "Criteriul de atribuire",
-        "description": "Conform caietului de sarcini atasat."
-      }
-    ],
-    "documents": [
-      {
-        "name": "Caiet de sarcini(studiu de fezabilitate + tema).pdf",
-        "url": "https://e-licitatie.ro/pub/notices/adv-notices/view/100741358"
-      }
-    ],
-    "key": "SICAP (achizitie directa)::ADV1553379"
-  },
-  {
-    "source": "SICAP (anunt de participare)",
-    "id": "SCN1181135",
-    "title": "Servicii de actualizare/elaborare DTAC, DTOE, Proiect tehnic de execuție, Detalii de execuție, caiete de sarcini, documentații pentru avize și asistență tehnică din partea proiectantului pentru proiectul «Mobilitate urbană în stațiunea Cap Aurora, Municipiul Mangalia», cod SMIS 340966.",
-    "authority": "4515255 - MUNICIPIUL MANGALIA",
-    "cpv": [
-      "71322000-1"
-    ],
-    "published": "2026-10-19T15:18:20+03:00",
-    "deadline": "2026-11-09T15:00:00+02:00",
-    "value": "402000 RON",
-    "url": "https://e-licitatie.ro/pub/procedure/view/100334362/",
-    "match_reason": {
-      "cpv": [
-        "71322000"
-      ],
-      "keywords": [
-        "asistenta tehnica din partea proiectantului",
-        "proiectare"
-      ]
-    },
-    "requirements": [
-      {
-        "name": "Pretul ofertei",
-        "description": "Componenta financiara",
-        "weight": 35.0
-      },
-      {
-        "name": "F2.1 – Trasabilitatea integrată a neconcordanțelor și a reviziilor",
-        "description": "componenta tehica",
-        "weight": 5.0
-      },
-      {
-        "name": "F2.2 – Clasificarea, prioritizarea și escaladarea problemelor",
-        "description": "componenta tehica",
-        "weight": 5.0
-      },
-      {
-        "name": "F3.1 – Puncte interne de control al proiectării",
-        "description": "componenta tehica",
-        "weight": 5.0
-      },
-      {
-        "name": "F3.2 – Verificarea construibilității și a mentenabilității",
-        "description": "componenta tehnica",
-        "weight": 5.0
-      },
-      {
-        "name": "F4.1 – Analiza comparativă simplificată pe ciclul de viață",
-        "description": "Componenta tehnica",
-        "weight": 5.0
-      },
-      {
-        "name": "F4.2 – Analiza suplimentară de reziliență climatică (peste livrabilul L13)",
-        "description": "Componenta tehnica",
-        "weight": 5.0
-      },
-      {
-        "name": "F6.1 – Control integrat al problemelor de șantier și planificarea anticipată a deciziilor",
-        "description": "Componenta tehnica",
-        "weight": 5.0
-      },
-      {
-        "name": "F5.1 – Experiența expertului-cheie: Coordonator/șef de proiect",
-        "description": "Componenta tehnica",
-        "weight": 12.0
-      },
-      {
-        "name": "F5.2 – Experiența expertului-cheie: Proiectant infrastructură rutieră și mobilitate (drumuri/infrastructură de transport)",
-        "description": "Componenta tehnica",
-        "weight": 9.0
-      },
-      {
-        "name": "F5.3 – Experiența expertului-cheie: Proiectant drenaj, ape pluviale și rețele apă-canal",
-        "description": "Componenta tehnica",
-        "weight": 9.0
-      }
-    ],
-    "documents": [],
-    "key": "SICAP (anunt de participare)::SCN1181135"
   }
 ]
