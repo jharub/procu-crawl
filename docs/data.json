@@ -1,6 +1,93 @@
 [
   {
     "source": "SICAP (achizitie directa)",
+    "id": "ADV1562073",
+    "title": "Servicii de dirigenție de șantier și servicii de coordonator în materie de securitate și sănătate în muncă (SSM) în cadrul proiectului „Creșterea eficienței energetice a clădirilor din cadrul Centrului de Asistență Medico-Socială Bivolari” Cod SMIS: 347816",
+    "authority": "4540712 JUDETUL IASI",
+    "cpv": [
+      "71247000-1"
+    ],
+    "published": "2026-12-21T16:06:46+02:00",
+    "deadline": "2027-01-12T10:00:00+02:00",
+    "value": "230000.0",
+    "url": "https://e-licitatie.ro/pub/notices/adv-notices/view/100752281",
+    "match_reason": {
+      "cpv": [
+        "71247000"
+      ],
+      "keywords": []
+    },
+    "description": "Servicii de dirigenție de șantier și servicii de coordonator în materie de securitate și sănătate în muncă (SSM) în cadrul proiectului „Creșterea eficienței energetice a clădirilor din cadrul Centrului de Asistență Medico-Socială Bivolari” Cod SMIS: 347816, conform caietului de sarcini si documentatiei atasate.\nCod CPV:  71247000-1 Supraveghere a lucrărilor de construcții (Rev. 2);79417000-0 Servicii de consultanță în domeniul securității (coordonator SSM).\nDurata contractului de servicii de dirigenție de șantier și servicii de coordonator în materie de securitate și sănătate în muncă (SSM) în cadrul proiectului „Creșterea eficienței energetice a clădirilor din cadrul Centrului de Asistență Medico-Socială Bivolari” Cod SMIS: 347816 este începând de la data semnării și până la îndeplinirea tuturor obligațiilor contractantului stabilite prin contract și documentele acestuia. Durata de prestare a serviciilor este de la data emiterii de către achizitor a ordinului de începere a prestării serviciilor în corelare cu durata de execuție a lucrărilor și finalizarea tuturor obligațiilor asumate. Durata execuției lucrărilor este de maxim 24 de luni de la data înscrisă în ordinul de începere a execuției lucrărilor.\nEmiterea ordinului de începere a prestării serviciilor depinde de emiterea ordinului de începere a execuției lucrărilor.\nPerioada de valabilitate a ofertelor este de 90 de zile de la data depunerii ofertelor.",
+    "requirements": [
+      {
+        "name": "Conditii de participare",
+        "description": "Oferta va conține: Formularele nr. 1 și nr. 2, propunere tehnică și propunere financiară.\n Propunerea tehnică: ofertantul va elabora propunerea tehnică astfel încât aceasta să respecte toate cerințele solicitate prin caietul de sarcini nr. 47478/19.11.2026. În cadrul propunerii tehnice se vor mai prezenta și următoarele documente:\n- Declarație pe proprie răspundere privind însușirea clauzelor contractuale – formular 3;\n- Declarație pe propria răspundere prin care ofertantul declară că la elaborarea ofertei sale a ținut cont de obligațiile referitoare la condițiile de muncă și protecția muncii - formular 4.\nPropunerea financiară va cuprinde următoarele documente:\n-  Formularul de ofertă – formularul 5. \n- bugetul defalcat al contractului- Anexa nr.1 conform modelului din caietul de sarcini.\nPropunerea financiară va fi exprimată în lei fără TVA, cu TVA explicitat separat."
+      },
+      {
+        "name": "Conditii contractuale",
+        "description": "Garanția de bună execuție a contractului se va constitui în cuantum de 10% din prețul contractului ce urmează a fi atribuit, exclusiv TVA,  conform clauzelor din proiectul de contract. (Formular 6 – model orientativ de instrument de garantare pentru garanția de bună execuție)."
+      },
+      {
+        "name": "Criteriul de atribuire",
+        "description": "Cel mai bun raport calitate-pret. Detaliile privind factorii de evaluare si algoritmul de calcul sunt prezentate in documentele atasate prezentului anunt."
+      }
+    ],
+    "documents": [
+      {
+        "name": "Dirigentie de santier Bivolari.PDF",
+        "url": "https://e-licitatie.ro/pub/notices/adv-notices/view/100752281"
+      }
+    ],
+    "key": "SICAP (achizitie directa)::ADV1562073"
+  },
+  {
+    "source": "SICAP (anunt de participare)",
+    "id": "SCN1183254",
+    "title": "Achiziție servicii de elaborare a  documentației tehnico-economice etapele D.A.L.I. (Documentație de avizare a lucrărilor de intervenții), D.T.A.C. (Documentația tehnica pentru autorizarea executării lucrărilor de construire) și PT (Proiectul tehnic de execuție)  pentru obiectivul de investiție publica „Reamenajare curte de onoare și terase înierbate – Bastionul Maria Theresia, Timișoara”",
+    "authority": "4358029 - JUDETUL TIMIS",
+    "cpv": [
+      "71322000-1"
+    ],
+    "published": "2026-12-21T16:00:08+02:00",
+    "deadline": "2027-01-25T15:00:00+02:00",
+    "value": "1000000 RON",
+    "url": "https://e-licitatie.ro/pub/procedure/view/100338484/",
+    "match_reason": {
+      "cpv": [
+        "71322000"
+      ],
+      "keywords": [
+        "d.a.l.i",
+        "proiectare"
+      ]
+    },
+    "requirements": [
+      {
+        "name": "Pretul ofertei",
+        "description": "Componenta financiara",
+        "weight": 40.0
+      },
+      {
+        "name": "F2.1 Arhitect specialist/expert atestat de Ministerul Culturii - Șef de proiect",
+        "description": "Experiența deținută de expertul cheie „Arhitect specialist/expert atestat de Ministerul Culturii pentru monumente istorice în domeniile 1 – Restaurare arhitectură și 2 – Urbanism istoric, respectiv specializarea D – Șef de proiect sau C – Șef de proiect Complex” în calitate  de Șef de proiect/echivalent (pentru cetățenii din alte țări)  în cadrul unor proiecte de intervenție asupra unor monumente istorice.",
+        "weight": 30.0
+      },
+      {
+        "name": "F2.2 Inginer peisagist/Arhitect peisagist",
+        "description": "Experiența deținută de expertul cheie „Inginer peisagist/Arhitect peisagist” în cadrul unor contracte de prestări servicii de proiectare similare, în care sa fi fost implicat ca specialist/proiectant în poziția pentru care a fost nominalizat.",
+        "weight": 15.0
+      },
+      {
+        "name": "F2.3. Inginer proiectant drumuri",
+        "description": "Experiența deținută de expertul cheie „Inginer proiectant drumuri” în cadrul unor contracte de prestări servicii de proiectare similare, în care să fi fost implicat ca specialist/proiectant în poziția pentru care a fost nominalizat",
+        "weight": 15.0
+      }
+    ],
+    "documents": [],
+    "key": "SICAP (anunt de participare)::SCN1183254"
+  },
+  {
+    "source": "SICAP (achizitie directa)",
     "id": "ADV1562064",
     "title": "Elaborarea Studiului de fezabilitate la obiectivul de investitii – Amenajare parcare supraetajata cart. Craiovita Noua",
     "authority": "4417214 Municipiul Craiova",
@@ -49658,48 +49745,5 @@
       "keywords": []
     },
     "key": "TED::737038-2026"
-  },
-  {
-    "source": "SICAP (anunt de participare)",
-    "id": "SCN1181327",
-    "title": "Achizitie servicii de proiectare si executie lucrari pentru lucrarea ,,INFIINTARE DISTRIBUTIE DE GAZE NATURALE IN COMUNA CIOCARLIA, JUDETUL CONSTATA,,",
-    "authority": "4514608 - COMUNA CIOCARLIA",
-    "cpv": [
-      "45231221-0"
-    ],
-    "published": "2026-10-22T21:29:13+03:00",
-    "deadline": "2026-11-23T15:00:00+02:00",
-    "value": "8157193,06 RON",
-    "url": "https://e-licitatie.ro/pub/procedure/view/100334694/",
-    "match_reason": {
-      "cpv": [],
-      "keywords": [
-        "proiectare"
-      ]
-    },
-    "requirements": [
-      {
-        "name": "Pretul ofertei",
-        "description": "Componenta financiara",
-        "weight": 40.0
-      },
-      {
-        "name": "Gradul de adecvare al graficului general de realizare a investiției publice și resursele alocate",
-        "description": "Gradul de adecvare al graficului general de realizare a investiției publice (durata, succesiunea activităților și inter-relaționarea acestora, inclusiv drumul critic, identificarea punctelor cheie de control – jaloanelor), precum și resursele alocate pentru realizarea activităților în cadrul Contractului prin raportare la metodologia prezentată (Punctaj maxim: 25 puncte)",
-        "weight": 25.0
-      },
-      {
-        "name": "Demonstrarea unei metodologii corespunzătoare pentru asigurarea calității lucrărilor – Planul de management al calității (P3)",
-        "description": "Demonstrarea unei metodologii corespunzătoare pentru obținerea asigurării că lucrările sunt realizate la parametrii calitativi solicitați – Planul de management al calității lucrărilor executate (Punctaj maxim: 25 puncte).",
-        "weight": 25.0
-      },
-      {
-        "name": "Calificarea și experiența profesională a personalului desemnat pentru executarea contractului – experți-cheie propuși (P4)",
-        "description": "Evaluarea experienței profesionale relevante a experților-cheie propuși pentru realizarea activităților din cadrul Contractului: 1. Manager de proiect (maxim 5 puncte) și 2. Inginer proiectant instalații gaze naturale – autorizat ANRE tip PGD (maxim 5 puncte). Punctaj maxim factor: 10 puncte.",
-        "weight": 10.0
-      }
-    ],
-    "documents": [],
-    "key": "SICAP (anunt de participare)::SCN1181327"
   }
 ]
