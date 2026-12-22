@@ -1,5 +1,108 @@
 [
   {
+    "source": "SICAP (anunt de participare)",
+    "id": "SCN1183309",
+    "title": "SERVICII ELABORARE DOCUMENTAȚIE TEHNICĂ AUTORIZARE LUCRĂRI DE CONSTRUIRE, PROIECT TEHNIC DE EXECUȚIE, ASISTENȚĂ TEHNICĂ DIN PARTEA PROIECTANTULUI ȘI EXECUȚIA LUCRĂRILOR DE CONSTRUCȚII PRIVIND OBIECTIVUL DE INVESTIȚII MODERNIZARE STRĂZI ÎN LOCALITĂȚILE CĂLATA, CĂLĂȚELE, FINCIU ȘI DEALU NEGRU DIN COMUNA CLĂLĂȚELE, JUDEȚUL CLUJ",
+    "authority": "5626626 - COMUNA CALATELE",
+    "cpv": [
+      "45233140-2"
+    ],
+    "published": "2026-12-22T16:28:29+02:00",
+    "deadline": "2027-01-13T15:00:00+02:00",
+    "value": "8391201,74 RON",
+    "url": "https://e-licitatie.ro/pub/procedure/view/100338613/",
+    "match_reason": {
+      "cpv": [],
+      "keywords": [
+        "asistenta tehnica din partea proiectantului"
+      ]
+    },
+    "requirements": [
+      {
+        "name": "Pretul ofertei",
+        "description": "Componenta financiara",
+        "weight": 40.0
+      },
+      {
+        "name": "Experiența personalului angajat în implementarea contractului (Manager de proiect)",
+        "description": "Componenta tehnica",
+        "weight": 10.0
+      },
+      {
+        "name": "Metodologia de executare a lucrarilor  ( Cap A din Formular Propunere Tehnică)",
+        "description": "Componenta tehnica",
+        "weight": 20.0
+      },
+      {
+        "name": "Graficul de executie al lucrarilor ( Cap B din Formular Propunere Tehnică)",
+        "description": "Componenta tehnica",
+        "weight": 10.0
+      },
+      {
+        "name": "Resurse ( Cap C din Formular Propunere Tehnică)",
+        "description": "Componenta tehnica",
+        "weight": 10.0
+      },
+      {
+        "name": "Managementul Contractului  ( Cap D din Formular Propunere Tehnică)",
+        "description": "Componenta tehnica",
+        "weight": 10.0
+      }
+    ],
+    "documents": [],
+    "key": "SICAP (anunt de participare)::SCN1183309"
+  },
+  {
+    "source": "SICAP (anunt de participare)",
+    "id": "SCN1183303",
+    "title": "Servicii de proiectare (faza PT + DDE, DTAC, inclusiv verificarea tehnică de calitate), execuția lucrărilor și asistența tehnică din partea proiectantului pentru obiectivul: “EXTINDERE SISTEM DE ALIMENTARE CU APĂ POTABILĂ ȘI REȚEA CANALIZARE MENAJERĂ ÎN COMUNA FUNDENI, JUDEȚUL CĂLĂRAȘI”",
+    "authority": "3796942 - Comuna Fundeni",
+    "cpv": [
+      "45231300-8"
+    ],
+    "published": "2026-12-22T15:10:35+02:00",
+    "deadline": "2027-01-19T15:00:00+02:00",
+    "value": "16909953,21 RON",
+    "url": "https://e-licitatie.ro/pub/procedure/view/100338603/",
+    "match_reason": {
+      "cpv": [],
+      "keywords": [
+        "proiectare",
+        "asistenta tehnica din partea proiectantului",
+        "faza pt"
+      ]
+    },
+    "requirements": [
+      {
+        "name": "Pretul ofertei",
+        "description": "Componenta financiara",
+        "weight": 40.0
+      },
+      {
+        "name": "Factorul de evaluare nr. 2: Durata de garanție acordată lucrării – Pondere 15% – direct proporțional\nPentru acest factor de evaluare se va acorda punctajul P2.\nDurata de garanție acordată lucrării – punctaj maxim 15 puncte.",
+        "description": "Componența tehnică a ofertei",
+        "weight": 15.0
+      },
+      {
+        "name": "Factorul de evaluare nr. 3: Experiența deținută de personalul de specialitate: cu o pondere de 16% din total punctaj, punctaj maxim 16 puncte. – direct proporțional\nPentru acest factor de evaluare se va acorda punctajul P3.",
+        "description": "Componența tehnică a ofertei",
+        "weight": 16.0
+      },
+      {
+        "name": "Factorul de evaluare nr. 4: Gradul de adecvare al graficului general de realizare a investiției publice, resursele alocate pentru realizarea activităților în cadrul Contractului prin raportare la metodologia de executare a activităților – Pondere 15% – punctaj maxim 15 puncte",
+        "description": "Componența tehnică a ofertei",
+        "weight": 15.0
+      },
+      {
+        "name": "Factorul de evaluare nr. 5: Gradul de valorificare a deșeurilor nepericuloase din construcții și desființări – Pondere 14% – direct proporțional\nPentru acest factor de evaluare se va acorda punctajul P5.\nGradul de valorificare a deșeurilor nepericuloase din construcții și desființări – punctaj maxim 14 puncte.",
+        "description": "Componența tehnică a ofertei",
+        "weight": 14.0
+      }
+    ],
+    "documents": [],
+    "key": "SICAP (anunt de participare)::SCN1183303"
+  },
+  {
     "source": "SICAP (achizitie directa)",
     "id": "ADV1562127",
     "title": "ACHIZIȚIE SERVICIU PROIECTARE CABLARE",
