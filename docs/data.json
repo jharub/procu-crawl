@@ -1,5 +1,182 @@
 [
   {
+    "source": "SICAP (anunt de participare)",
+    "id": "SCN1183388",
+    "title": "Proiectare si executie lucrari „Dezvoltarea retelelor inteligente de distributie a gazelor naturale in vederea cresterii nivelului de flexibilitate, siguranta, eficienta in operare, precum si de integrare a activitatilor de transport, distributie si consum final in comunele Furculesti, Piatra si Tiganesti, judetul Teleorman\"",
+    "authority": "49513521 - A.D.I. \"INFIINTARE RETEA DE GAZE NATURALE IN COMUNELE FURCULESTI, PIATRA SI TIGANESTI JUDETUL TELEORMAN\"",
+    "cpv": [
+      "45231221-0"
+    ],
+    "published": "2026-12-23T18:35:01+02:00",
+    "deadline": "2027-01-08T15:00:00+02:00",
+    "value": "20468298 RON",
+    "url": "https://e-licitatie.ro/pub/procedure/view/100338783/",
+    "match_reason": {
+      "cpv": [],
+      "keywords": [
+        "proiectare"
+      ]
+    },
+    "requirements": [
+      {
+        "name": "Pretul ofertei",
+        "description": "Componenta financiara",
+        "weight": 40.0
+      },
+      {
+        "name": "Gradul de adecvare al graficului general de realizare lucrarilor",
+        "description": "componenta tehnica",
+        "weight": 30.0
+      },
+      {
+        "name": "Experiența experților implicați",
+        "description": "componenta tehnica",
+        "weight": 20.0
+      },
+      {
+        "name": "Procent (în greutate) din deșeurile nepericuloase provenite din construcții generate pe șantierul de construcții ce vor fi pregătite pentru reutilizare, reciclare şi alte operațiuni de valorificare a materialelor (DCD)",
+        "description": "componenta tehnica",
+        "weight": 10.0
+      }
+    ],
+    "documents": [],
+    "key": "SICAP (anunt de participare)::SCN1183388"
+  },
+  {
+    "source": "SICAP (anunt de participare)",
+    "id": "SCN1183380",
+    "title": "Execuție lucrări pentru obiectivul de investiție „Recreere și natura – Înființare de zone verzi pentru o comunitate sănătoasă în Orașul Târgu Frumos, Județul Iași”",
+    "authority": "4541068 - ORASUL TARGU FRUMOS",
+    "cpv": [
+      "45112710-5"
+    ],
+    "published": "2026-12-23T15:58:52+02:00",
+    "deadline": "2027-01-08T15:00:00+02:00",
+    "value": "4656825,99 RON",
+    "url": "https://e-licitatie.ro/pub/procedure/view/100338775/",
+    "match_reason": {
+      "cpv": [],
+      "keywords": [
+        "arhitectura"
+      ]
+    },
+    "requirements": [
+      {
+        "name": "Pretul ofertei",
+        "description": "Componenta financiara",
+        "weight": 60.0
+      },
+      {
+        "name": "P2 - Perioada de garanție a lucrărilor",
+        "description": "Se punctează perioada de garanție a lucrărilor ofertată (Gof), în luni, peste minimul de 36 de luni, până la 72 de luni. Cerința minimă de conformitate: Gof ≥ 36 de luni pentru lucrările și dotările G1–G3, fără excluderi; Gof < 36 de luni sau o declarație cu excluderi atrage neconformitatea ofertei. Materialul vegetal are regimul distinct G4 din Caietul de sarcini (12 luni, nepunctat), care nu este excludere. Gof se declară în Formularul nr. 4, cap. 11, Tabelul 11.G, și devine angajament contractual (Anexa 6 - Angajamentele punctate, la contract). Pondere 5%, punctaj maxim 5 puncte. Datorită numărului redus de caractere mai multe informații se regăsesc în fișierul „Instrucțiuni pentru ofertanți”.",
+        "weight": 5.0
+      },
+      {
+        "name": "P3 - Planificarea execuției - jaloane anticipate și rezerve de timp",
+        "description": "Se punctează angajamente de planificare peste nivelul minim din Caietul de sarcini, cap. 10.3: anticiparea jaloanelor intermediare J2–J5, rezerva de timp pentru intemperii pe drumul critic și marja dintre livrare și montaj la cele 8 materiale și echipamente cu termen lung E1–E8. Cerința minimă de conformitate C3.1–C3.8 nu se punctează; neîndeplinirea ei atrage neconformitatea. Valorile se declară în Formularul nr. 4, Tabelele 5.J, 5.R și 5.E, și devin angajamente contractuale (Anexa 6 la contract, A-3.1–A-3.6). Pondere 10%, maximum 10 puncte. Datorită numărului redus de caractere mai multe informații se regăsesc în fișierul „Instrucțiuni pentru ofertanți”.",
+        "weight": 10.0
+      },
+      {
+        "name": "P4 - Controlul calității peste nivelul minim",
+        "description": "Se punctează angajamente de control al calității peste nivelul minim din Caietul de sarcini: puncte de oprire suplimentare din lista închisă HP1–HP10, probe suplimentare din lista închisă PS1–PS4, laborator independent de producătorul/furnizorul de beton, termene maxime de tratare a neconformităților și registru de trasabilitate. Cerința minimă C4.1–C4.12 nu se punctează; neîndeplinirea ei atrage neconformitatea. Elementele se declară în Formularul nr. 4, Tabelele 4.H, 4.T, 4.L, 4.N și 4.R, și devin angajamente contractuale (Anexa 6). Pondere 15%, maximum 15 puncte. Datorită numărului redus de caractere mai multe informații se regăsesc în fișierul „Instrucțiuni pentru ofertanți”.",
+        "weight": 15.0
+      },
+      {
+        "name": "P5 - Gestionarea deșeurilor de pe șantier",
+        "description": "Factor de evaluare privind protecția mediului (art. 187 alin. (4^1) din Legea nr. 98/2016). Se punctează procentul ofertat n de deșeuri nepericuloase (capitolul 17 al Listei deșeurilor și ambalajele 15 01, fără 17 05 04, deșeuri periculoase și capitolul 20) predate spre valorificare materială, în greutate, peste minimul de 70,0%. Cerința minimă de conformitate: C5.1–C5.4 (Formularul nr. 4, cap. 8, Tabelele 8.D și 8.W); neîndeplinirea atrage neconformitatea. Penalitate: clauza 9.2 lit. c) din contract. Pondere 10%, maximum 10 puncte. Datorită numărului redus de caractere mai multe informații se regăsesc în fișierul „Instrucțiuni pentru ofertanți”.",
+        "weight": 10.0
+      }
+    ],
+    "documents": [],
+    "key": "SICAP (anunt de participare)::SCN1183380"
+  },
+  {
+    "source": "SICAP (achizitie directa)",
+    "id": "ADV1562225",
+    "title": "ACHIZITIE SERVICIU PROIECTARE INSTALATII FIBRA OPTICA",
+    "authority": "26382613 UNITATEA MILITARA 01221 TIMISOARA",
+    "cpv": [
+      "71242000-6"
+    ],
+    "published": "2026-12-23T15:35:29+02:00",
+    "deadline": "2026-12-29T13:00:00+02:00",
+    "value": "138000.0",
+    "url": "https://e-licitatie.ro/pub/notices/adv-notices/view/100752501",
+    "match_reason": {
+      "cpv": [
+        "71242000"
+      ],
+      "keywords": [
+        "proiectare"
+      ]
+    },
+    "description": "U.M. 01221 Timisoara in calitate de autoritate contractanta delegata, realizeaza un studiu de piata in vederea achiziționării serviciului de PROIECTARE INSTALATII FIBRA OPTICA conform specificatiilor atasate la sectiunea caiet de sarcini. OBLIGATORIU OFERTELE SE VOR TRANSMITE NUMAI PE ADRESA DE MAIL CU CONFIRMARE DE PRIMIRE – achizitii.um01221@forter.ro . Pentru situatia in care transmiterea ofertelor se face la alta adresa, acestea nu vor fi luate in considerare..",
+    "requirements": [
+      {
+        "name": "Conditii de participare",
+        "description": "Oferta va contine obligatoriu informatii despre societate, persoana de contact, termenul de prestare(asumat de ofertant), oferta financiara, certificatul de garantie si certificatul de origine al produselor. Se vor lua in calcul ofertele transmise prin email la adresa radu.constantin@forter.ro. Termenul limita de transmitere :23.12.2026. Ofertele parţiale se acceptă doar în situaţia în care nu se va primi nicio ofertă care să conţină toate produsele solicitate de autoritatea contractantă . In situatia in care ofertantul nu se incadreaza in termenul stabilit, oferta nu va fi evaluata. Valabilitatea ofertei trebuie sa fie de minim 30 zile de la data depunerii."
+      },
+      {
+        "name": "Conditii contractuale",
+        "description": "Plata se va face pe baza facturii in original prin virament, in cont deschis la TREZORERIA STATULUI dupa receptia serviciilor in termenul legal. Prestarea serviciului se va efectua la sediul UM cuprinse in documentul atasat. Dacă serviciile nu corespund cerinţelor solicitate, acestea vor fi achitate pana la remediere."
+      },
+      {
+        "name": "Criteriul de atribuire",
+        "description": "Achizitia se realizeaza in conformitate cu legea 98/2016 prin ACHIZITIE DIRECTA, iar criteriul de atribuire va fi pretul cel mai scazut/oferta . Pretul va cuprinde inclusiv transportul.Ofertele transmise dupa data si ora limita de transmitere nu vor fi evaluate. Ofertele care nu indeplinesc caracteristicile tehnice solicitate de autoritatea contractanta, nu vor fi admise."
+      }
+    ],
+    "documents": [
+      {
+        "name": "20261223_N_Caiet_De_Sarcini_Proiectare_Modernizare_Infrastructuri_IT -[01221].pdf",
+        "url": "https://e-licitatie.ro/pub/notices/adv-notices/view/100752501"
+      }
+    ],
+    "key": "SICAP (achizitie directa)::ADV1562225"
+  },
+  {
+    "source": "SICAP (anunt de participare)",
+    "id": "SCN1183371",
+    "title": "Servicii de proiectare si executie lucrări pentru obiectivul de investitii ,,Reorganizare, extindere, reabilitare, modenizare și dotare Unitate Funcțională Arși a Spitalului Judetean  de Urgență Dr. Constantin Andreoiu Ploiești”.",
+    "authority": "2842889 - JUDETUL PRAHOVA",
+    "cpv": [
+      "45215140-0"
+    ],
+    "published": "2026-12-23T15:29:01+02:00",
+    "deadline": "2027-01-26T15:00:00+02:00",
+    "value": "3809360,03 RON",
+    "url": "https://e-licitatie.ro/pub/procedure/view/100338765/",
+    "match_reason": {
+      "cpv": [],
+      "keywords": [
+        "proiectare"
+      ]
+    },
+    "requirements": [
+      {
+        "name": "Pretul ofertei",
+        "description": "Componenta financiara",
+        "weight": 40.0
+      },
+      {
+        "name": "B1. Demonstrarea unei metodologii corespunzătoare pentru obținerea asigurării că lucrările sunt realizate la parametrii calitativi solicitați (Planul de management al calității lucrărilor executate)",
+        "description": "Componenta tehnica – B1. Demonstrarea unei metodologii corespunzătoare pentru obținerea asigurării că lucrările sunt realizate la parametrii calitativi solicitați (Planul de management al calității lucrărilor executate).\n\nInformațiile analizate în oferta-Informațiile prezentate în propunerea tehnică \n-Capitolul 3 „Planul de management al calității în cadrul contractului\" .\n-Capitolul 4 Graficul general de realizare a investiției publice în cadrul Contractului /\nGraficul general de realizare a lucrărilor\nInformații relevante în Caietul de sarcini:\n-Cap. 5.3 Personalul Contractantului.\n-Cap. 6.1 – Planul calității.\n-Capitolul 6.2 Planul de control al calității.",
+        "weight": 20.0
+      },
+      {
+        "name": "B2. Gradul de adecvare al graficului general de realizare a investiției publice (succesiunea activităților și inter-relaționarea acestora, inclusiv drumul critic, identificarea punctelor cheie de control (jaloanelor)), resursele alocate pentru realizarea activităților în cadrul Contractului prin raportare la metodologia de realizare a activităților contractului;",
+        "description": "Componenta tehnica – B2. Gradul de adecvare al graficului general de realizare a investiției publice (succesiunea activităților și inter-relaționarea acestora, inclusiv drumul critic, identificarea punctelor cheie de control (jaloanelor)), resursele alocate pentru realizarea activităților în cadrul Contractului prin raportare la metodologia de realizare a activităților contractului.\n\n\nInformațiile analizate în oferta-Informațiile prezentate în propunerea tehnică la: \n-Capitolul 2 - “Metodologia de executare a activităților contractului.\n-Capitolul 4 – Grafic general de realizare a investiției publice în cadrul Contractului.\n\nInformații relevante în Caietul de sarcini:\n-Capitolul 4 informații privind activitățile solicitate prin prezentul Caiet de Sarcini.\n-Capitolul 5 Rezumatul informațiilor și cerințele tehnice.\n-Capitolul 7 Cerințe specifice de managementul Contractului.",
+        "weight": 16.0
+      },
+      {
+        "name": "B3. Experiența profesională a personalului desemnat (experți cheie propuși) pentru realizarea activităților în cadrul Contractului.",
+        "description": "B3. Experiența profesională a personalului desemnat (experți cheie propuși) pentru realizarea activităților în cadrul Contractului.24%",
+        "weight": 24.0
+      }
+    ],
+    "documents": [],
+    "key": "SICAP (anunt de participare)::SCN1183371"
+  },
+  {
     "source": "SICAP (achizitie directa)",
     "id": "ADV1562203",
     "title": "Evaluare tehnica usi industriale tip rulou",
