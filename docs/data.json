@@ -1,6 +1,46 @@
 [
   {
     "source": "SICAP (anunt de participare)",
+    "id": "SCN1183435",
+    "title": "Servicii de elaborare/actualizare în format GIS a Planului Urbanistic General și a Regulamentului Local de Urbanism pentru UAT Comuna Sărmaș, județul Harghita",
+    "authority": "4367868 - COMUNA SARMAS",
+    "cpv": [
+      "71410000-5"
+    ],
+    "published": "2026-12-24T17:01:59+02:00",
+    "deadline": "2027-01-05T15:00:00+02:00",
+    "value": "500000 RON",
+    "url": "https://e-licitatie.ro/pub/procedure/view/100338891/",
+    "match_reason": {
+      "cpv": [
+        "71410000"
+      ],
+      "keywords": [
+        "urbanism"
+      ]
+    },
+    "requirements": [
+      {
+        "name": "Pretul ofertei",
+        "description": "Componenta financiara",
+        "weight": 40.0
+      },
+      {
+        "name": "Experiența similară a experților\ncheie",
+        "description": "Componenta tehnica",
+        "weight": 30.0
+      },
+      {
+        "name": "Metodologia de elaborare",
+        "description": "Componenta tehnica",
+        "weight": 30.0
+      }
+    ],
+    "documents": [],
+    "key": "SICAP (anunt de participare)::SCN1183435"
+  },
+  {
+    "source": "SICAP (anunt de participare)",
     "id": "SCN1183429",
     "title": "Servicii de proiectare, asistenta tehnica din partea proiectantului si executie lucrari in vederea realizarii proiectului „CONSOLIDARE CLADIRE DISPENSAR SAT MIRONEASA, COMUNA MIRONEASA, JUDETUL IASI”",
     "authority": "4540453 - COMUNA MIRONEASA",
