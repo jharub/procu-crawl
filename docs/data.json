@@ -1,6 +1,690 @@
 [
   {
     "source": "SICAP (anunt de participare)",
+    "id": "SCN1183429",
+    "title": "Servicii de proiectare, asistenta tehnica din partea proiectantului si executie lucrari in vederea realizarii proiectului „CONSOLIDARE CLADIRE DISPENSAR SAT MIRONEASA, COMUNA MIRONEASA, JUDETUL IASI”",
+    "authority": "4540453 - COMUNA MIRONEASA",
+    "cpv": [
+      "45200000-9"
+    ],
+    "published": "2026-12-24T14:48:29+02:00",
+    "deadline": "2027-01-11T15:00:00+02:00",
+    "value": "1995000 RON",
+    "url": "https://e-licitatie.ro/pub/procedure/view/100338885/",
+    "match_reason": {
+      "cpv": [],
+      "keywords": [
+        "proiectare",
+        "asistenta tehnica din partea proiectantului"
+      ]
+    },
+    "requirements": [
+      {
+        "name": "Pretul ofertei",
+        "description": "Componenta financiara",
+        "weight": 40.0
+      },
+      {
+        "name": "Expert E1: Manager de contract",
+        "description": "Experiență concretizată ca Manager de contract in cel putin 1 contract avand ca obiect executie/proiectare si executie constructii civile in care expertul a avut calitatea de manager de contract",
+        "weight": 10.0
+      },
+      {
+        "name": "Expert E2: Arhitect cu drept de semnatură",
+        "description": "Experiență concretizată ca Arhitect cu drept de semnatură in cel putin 1 contract avand ca obiect proiectare sau proiectare si executie constructii civile.",
+        "weight": 10.0
+      },
+      {
+        "name": "Expert E3: Inginer proiectant pentru specialitatea structură de rezistență",
+        "description": "Experiență concretizată ca Inginer proiectant pentru specialitatea structură de rezistență in cel putin 1 contract avand ca obiect proiectare sau proiectare si executie constructii civile",
+        "weight": 10.0
+      },
+      {
+        "name": "Expert E4: Inginer proiectant pentru specialitatea instalații HVAC",
+        "description": "Experiență concretizată ca Inginer proiectant pentru specialitatea instalații HVAC in cel putin 1 contract avand ca obiect proiectare  sau proiectare si executie constructii civile",
+        "weight": 10.0
+      },
+      {
+        "name": "Perioada de garanție a lucrărilor",
+        "description": "Autoritatea contractanta acorda punctaj pentru ofertele care prezintă o perioada suplimentara de garanție a lucrărilor (pana la 60 luni) față de garanția minim acceptata a lucrărilor de 36 de luni. Perioada de garanție suplimentara a lucrărilor se va prezenta obligatoriu in număr de luni.",
+        "weight": 20.0
+      }
+    ],
+    "documents": [],
+    "key": "SICAP (anunt de participare)::SCN1183429"
+  },
+  {
+    "source": "SICAP (anunt de participare)",
+    "id": "CN1099354",
+    "title": "Servicii de proiectare – D.T.A.C., D.T.O.E., P.Th., D.E., verificarea tehnică a proiectelor și asistență tehnică din partea proiectantului - Înființare parc industrial în orașul Turceni, județul Gorj (cod MySMIS 367271)",
+    "authority": "4813480 - Orasul Turceni",
+    "cpv": [
+      "71322000-1"
+    ],
+    "published": "2026-12-24T13:00:57+02:00",
+    "deadline": "2027-02-01T15:00:00+02:00",
+    "value": "1657300 RON",
+    "url": "https://e-licitatie.ro/pub/procedure/view/100338866/",
+    "match_reason": {
+      "cpv": [
+        "71322000"
+      ],
+      "keywords": [
+        "proiectare",
+        "asistenta tehnica din partea proiectantului"
+      ]
+    },
+    "requirements": [
+      {
+        "name": "Pretul ofertei",
+        "description": "Componenta financiara",
+        "weight": 40.0
+      },
+      {
+        "name": "F2 – Experiența experților-cheie",
+        "description": "Experiența specifică a experților-cheie E1–E6, exprimată prin numărul de proiecte similare (art. 187 alin. (5) lit. b) din Legea nr. 98/2016): E1 – șef de proiect/coordonator general (arhitect) – max. 7 p; E2 – inginer proiectant structuri – max. 5 p; E3 – inginer proiectant drumuri – max. 5 p; E4 – inginer proiectant instalații și rețele edilitare – max. 5 p; E5 – auditor energetic pentru clădiri – max. 4 p; E6 – inginer proiectant instalații electrice (ANRE) – max. 4 p.",
+        "weight": 30.0
+      },
+      {
+        "name": "F3.1 – Metodologia de prestare a serviciilor",
+        "description": "Factorul F3 – Metodologie, plan de lucru și abordarea cerințelor de mediu (30 p), subfactorul 3.1 (10 p). Elemente analizate: Formularul 5, pct. 1.1–1.7, raportat la cap. V (V.1–V.4), cap. VII și cap. VIII din caietul de sarcini. Se punctează numai elementele care depășesc cerințele minime ale caietului de sarcini (art. 32 alin. (2) din H.G. nr. 395/2016).",
+        "weight": 10.0
+      },
+      {
+        "name": "F3.2 – Planul de lucru și alocarea resurselor",
+        "description": "Factorul F3 – Metodologie, plan de lucru și abordarea cerințelor de mediu (30 p), subfactorul 3.2 (10 p). Elemente analizate: Formularul 5, pct. 2.1–2.3, raportat la cap. V.1 (jaloanele J0–J5), cap. IX și cap. XII din caietul de sarcini. Se punctează numai elementele care depășesc cerințele minime ale caietului de sarcini (art. 32 alin. (2) din H.G. nr. 395/2016).",
+        "weight": 10.0
+      },
+      {
+        "name": "F3.3 – Integrarea cerințelor DNSH, nZEB și de adaptare la schimbările climatice în proiectare",
+        "description": "Factorul F3 (30 p), subfactorul 3.3 (10 p) – factor de evaluare privind protecția mediului (art. 187 alin. (4¹) din Legea nr. 98/2016). Elemente analizate: Formularul 5, pct. 3.1–3.4, și Formularul 10, raportate la cap. VI.12 (nZEB) și cap. VI.15 (DNSH și imunizare climatică) din caietul de sarcini. Se punctează numai elementele care depășesc cerințele minime ale caietului de sarcini.",
+        "weight": 10.0
+      }
+    ],
+    "documents": [],
+    "key": "SICAP (anunt de participare)::CN1099354"
+  },
+  {
+    "source": "SICAP (anunt de participare)",
+    "id": "CN1099384",
+    "title": "Proiectare si executie lucrari in cadrul proiectului „Restaurarea și renaturarea zonei de bifurcație a brațului Bala pentru asigurarea condițiilor de navigație și de protecție a mediului pe Dunăre”",
+    "authority": "1644670 - REGIA AUTONOMA \"ADMINISTRATIA FLUVIALA A DUNARII DE JOS\" GALATI",
+    "cpv": [
+      "45240000-1"
+    ],
+    "published": "2026-12-24T13:00:13+02:00",
+    "deadline": "2027-02-22T15:00:00+02:00",
+    "value": "988292819,81 RON",
+    "url": "https://e-licitatie.ro/pub/procedure/view/100338837/",
+    "match_reason": {
+      "cpv": [],
+      "keywords": [
+        "proiectare"
+      ]
+    },
+    "requirements": [
+      {
+        "name": "Pretul ofertei",
+        "description": "Componenta financiara",
+        "weight": 40.0
+      },
+      {
+        "name": "1. Experienta detinuta de E1 – Manager de contract (Reprezentantul Antreprenorului)",
+        "description": "Experiența deținută în poziția de Manager sau coordonator de contract (Reprezentantul Antreprenorului) sau in funcții echivalente din punct de vedere al responsabilităților în cadrul a minim unui contract în al cărui obiect să se regăsească proiectare și execuție/ execuție de lucrări similare care se încadrează în STAS 4273/83 sau echivalent, punctul 2.7 Categoria construcțiilor hidrotehnice pentru căi interioare de transport pe apa și/sau 2.8 Categoria construcțiilor hidrotehnice portuare sau echivalent.",
+        "weight": 10.0
+      },
+      {
+        "name": "2. Experienta detinuta de E2 – Manager  de proiectare",
+        "description": "Experiență deținută în poziția de manager/responsabil/coordonator proiectare  sau în funcții echivalente din punct de vedere al responsabilităților minim în cadrul a unui contract în al cărui obiect să se regăsească proiectare și/sau proiectare și execuție în fazele SF și/sau DALI și/sau proiect tehnic pentru lucrări similare care se încadrează în STAS 4273/83 sau echivalent, punctul 2.7 Categoria construcțiilor hidrotehnice pentru căi interioare de transport pe apă și/sau 2.8 Categoria construcțiilor hidrotehnice portuare sau echivalent.",
+        "weight": 10.0
+      },
+      {
+        "name": "3. Durata suplimentara a perioadei de garantie a lucrarilor, cu exceptia lucrarilor de dragaj.",
+        "description": "Componenta tehnica-\nDurata suplimentara a perioadei de garantie a lucrarilor, cu exceptia lucrarilor de dragaj, care fac obiectul contractului, acordata suplimentar perioadei de garantie minime solicitate in caietul de sarcini, de 36 luni.",
+        "weight": 15.0
+      },
+      {
+        "name": "4. Planul de management al calității lucrărilor executate",
+        "description": "Demonstrarea unei metodologii corespunzătoare pentru obținerea asigurării că lucrările sunt realizate la parametrii calitativi solicitați",
+        "weight": 25.0
+      }
+    ],
+    "documents": [],
+    "key": "SICAP (anunt de participare)::CN1099384"
+  },
+  {
+    "source": "SICAP (anunt de participare)",
+    "id": "SCN1183424",
+    "title": "Proiectare și Execuție (Modernizare) „Pod pe DN 15 km 297+918 la Straja (Stejaru)”",
+    "authority": "16054368 - COMPANIA NATIONALA DE ADMINISTRARE A INFRASTRUCTURII RUTIERE S.A.",
+    "cpv": [
+      "45221111-3"
+    ],
+    "published": "2026-12-24T12:49:55+02:00",
+    "deadline": "2027-01-18T15:00:00+02:00",
+    "value": "20204023,02 RON",
+    "url": "https://e-licitatie.ro/pub/procedure/view/100338830/",
+    "match_reason": {
+      "cpv": [],
+      "keywords": [
+        "proiectare"
+      ]
+    },
+    "requirements": [
+      {
+        "name": "Pretul ofertei",
+        "description": "Componenta financiara",
+        "weight": 40.0
+      },
+      {
+        "name": "Perioada de garantie a lucrarilor",
+        "description": "Autoritatea contractanta acorda punctaj pentru ofertarea unei perioade de garantie a lucrarilor suplimentara fata de perioada de garantie minim acceptata de 36 de luni",
+        "weight": 12.0
+      },
+      {
+        "name": "Metodologia de realizare a contractului si planificarea resurselor tehnice si umane in corelare cu specificul si complexitatea activitatilor",
+        "description": "Descrierea, reprezentarea grafica si planificare activitatilor contractului in corelare cu  resursele tehnice si umane raportat la specificul si complexitatea activitatilor.",
+        "weight": 30.0
+      },
+      {
+        "name": "Experienta detinuta de MANAGERUL DE PROIECT",
+        "description": "Experienta detinuta de MANAGERUL DE PROIECT\tExperienta detinuta in pozitia de Manager Proiect si/ sau Director Proiect si/ sau Coordonator Proiect si/ sau Adjunct Director Proiect si/ sau Adjunct Manager Proiect si/ sau Adjunct Coordonator Proiect in cadrul unor contracte de supervizare executie lucrari si/sau supervizare proiectare si executie lucrari si/ sau executie lucrari si/sau proiectare si executie lucrari de constructie noua si/ sau modernizare si/ sau largire drumuri nationale si/ sau drumuri expres si/ sau autostrazi si / sau drumuri judetene.",
+        "weight": 12.0
+      },
+      {
+        "name": "Experienta detinuta de INGINERUL PROIECTANT DE PODURI",
+        "description": "Experienta detinuta in pozitia de Inginer proiectant de poduri si/ sau Inginer proiectant structuri si/ sau Inginer Lucrari de Arta in contract/contracte in cadrul caruia/carora au fost elaborate si/sau actualizate si/sau revizuite studii de fezabilitate si/ sau proiecte tehnice pentru constructie noua si/sau modernizare si/ sau largire de autostrazi si/sau drumuri nationale si/sau drumuri expres si/sau drumuri judetene si/sau strazi urbane care au inclus poduri si/ sau pasaje si/ sau viaducte cu o lungime de minim 30 metri fiecare.",
+        "weight": 6.0
+      }
+    ],
+    "documents": [],
+    "key": "SICAP (anunt de participare)::SCN1183424"
+  },
+  {
+    "source": "SICAP (anunt de participare)",
+    "id": "SCN1183416",
+    "title": "Proiectare si Executie lucrari pentru investitia : „Înființare sistem de canalizare în comuna Apateu, județul Arad, etapa I”",
+    "authority": "3519372 - COMUNA  APATEU",
+    "cpv": [
+      "45232400-6"
+    ],
+    "published": "2026-12-24T10:14:33+02:00",
+    "deadline": "2027-01-11T15:00:00+02:00",
+    "value": "8980665,2 RON",
+    "url": "https://e-licitatie.ro/pub/procedure/view/100338820/",
+    "match_reason": {
+      "cpv": [],
+      "keywords": [
+        "proiectare"
+      ]
+    },
+    "requirements": [
+      {
+        "name": "Pretul ofertei",
+        "description": "Componenta financiara",
+        "weight": 40.0
+      },
+      {
+        "name": "Demonstrarea unei abordări și a unei metodologii corespunzătoare pentru realizarea activităților și obținerea rezultatelor în cadrul contractului",
+        "description": "Componenta tehnica",
+        "weight": 24.0
+      },
+      {
+        "name": "Gradul de adecvare al graficului general de realizare a investiției și al resurselor alocate",
+        "description": "Componenta tehnica",
+        "weight": 10.0
+      },
+      {
+        "name": "Performanta de mediu",
+        "description": "Componenta tehnica",
+        "weight": 16.0
+      },
+      {
+        "name": "Garanția extinsă a lucrărilor",
+        "description": "Componenta tehnica",
+        "weight": 10.0
+      }
+    ],
+    "documents": [],
+    "key": "SICAP (anunt de participare)::SCN1183416"
+  },
+  {
+    "source": "SICAP (anunt de participare)",
+    "id": "SCN1183401",
+    "title": "Servicii de proiectare lucrari de reabilitare conducte aductiune Dn 1000 mm si Dn 800 mm",
+    "authority": "RO 16914128 - APA CANAL S.A.",
+    "cpv": [
+      "71322000-1"
+    ],
+    "published": "2026-12-24T09:00:23+02:00",
+    "deadline": "2027-01-18T15:00:00+02:00",
+    "value": "750000 RON",
+    "url": "https://e-licitatie.ro/pub/procedure/view/100338800/",
+    "match_reason": {
+      "cpv": [
+        "71322000"
+      ],
+      "keywords": [
+        "proiectare"
+      ]
+    },
+    "requirements": [
+      {
+        "name": "Pretul ofertei",
+        "description": "Componenta financiara",
+        "weight": 40.0
+      },
+      {
+        "name": "Experienţa deţinută de șef de proiect – inginer hidrotehnic/ construcții",
+        "description": "Experienţa deţinută în poziţia de Sef de proiect",
+        "weight": 30.0
+      },
+      {
+        "name": "Experienţa deţinută de proiectant de specialitate rețele de apă",
+        "description": "Experienţa deţinută în poziţia de proiectant de specialitate rețele de apă",
+        "weight": 20.0
+      },
+      {
+        "name": "Experienţa deţinută de inginer geolog/ geotehnician",
+        "description": "Experienţa deţinută în poziţia de inginer geolog/ geotehnician",
+        "weight": 10.0
+      }
+    ],
+    "documents": [],
+    "key": "SICAP (anunt de participare)::SCN1183401"
+  },
+  {
+    "source": "SICAP (anunt de participare)",
+    "id": "SCN1183400",
+    "title": "Servicii de elab. a doc. tehnico-economice, faza PT+PAC+POE+DDE+AT din partea proiectantului pe parcursul derulării exec. lucrărilor și verificarea tehnică a proiect. tehnic și al detaliilor de execuție + Certificat de performanță energ. pentru clădirea aferentă invest. +  doc. pentru obținerea autoriz. de sec. la incendiu și  EXEC. lucrări proiect cod SMIS 365078",
+    "authority": "4417214 - Municipiul Craiova",
+    "cpv": [
+      "45000000-7"
+    ],
+    "published": "2026-12-24T08:58:18+02:00",
+    "deadline": "2027-01-21T15:00:00+02:00",
+    "value": "2667450 RON",
+    "url": "https://e-licitatie.ro/pub/procedure/view/100338799/",
+    "match_reason": {
+      "cpv": [],
+      "keywords": [
+        "faza pt"
+      ]
+    },
+    "requirements": [
+      {
+        "name": "Pretul ofertei",
+        "description": "Componenta financiara",
+        "weight": 40.0
+      },
+      {
+        "name": "Experiența profesională specifică deţinută de expertul cheie - Manager de contract/Reprezentant al contractantului – Pt1",
+        "description": "Componenta tehnică  - Experiența deținută în pozitia de Reprezentant Contractant și/ sau Responsabil de contract și/ sau Manager Proiect și/ sau Director de proiect și/sau Coordonator proiect/lucrare și/sau a îndeplinit același tip de activități ca cele pe care urmează să le îndeplinească în cadrul a minim un contract de proiectare și execuție/ execuție lucrări pentru construcții civile de categorie de importanță C sau superioară, conform HG nr. 766/1997.",
+        "weight": 15.0
+      },
+      {
+        "name": "Experiența deţinută de expertul cheie aferent etapei de proiectare - Șef de proiect – Pt2",
+        "description": "Componenta tehnică - Experiența deținută în poziția de Șef de proiect sau similar în cadrul a minim un contract  de proiectare sau proiectare și execuție lucrări de construire/ consolidare/ extindere/ reabilitare/ modernizare construcție civilă de categoria de importanță C sau superioară, conform HG nr. 766/1997.",
+        "weight": 10.0
+      },
+      {
+        "name": "Experiența deţinută de expertul cheie aferent etapei de proiectare - Arhitect – Pt3",
+        "description": "Componenta tehnică - Experiența deținută în poziția de Arhitect în cadrul a minim un contract  de proiectare sau proiectare și execuție lucrări de construire/ consolidare/ extindere/ reabilitare/ modernizare construcție civilă de categoria de importanță C sau superioară, conform HG nr. 766/1997.",
+        "weight": 5.0
+      },
+      {
+        "name": "Experiența deţinută de expertul cheie aferent etapei de proiectare - Inginer proiectant CCIA – Pt4",
+        "description": "Componenta tehnică - Experiența deținută în poziția de  Inginer proiectant în cadrul a minim un contract  de proiectare sau proiectare și execuție lucrări de construire/ consolidare/ extindere/ reabilitare/ modernizare construcție civilă de categoria de importanță C sau superioară",
+        "weight": 5.0
+      },
+      {
+        "name": "Demonstrarea unei metodologii adecvate de implementare a contractului, precum și o planificare adecvată a resurselor umane și a activităților - Atribuțiile membrilor echipei implicate în implementarea activităților contractului precum și alocarea și interacțiunea sarcinilor și responsabilităților dintre ei – Pt5",
+        "description": "Componenta tehnică",
+        "weight": 10.0
+      },
+      {
+        "name": "Perioada de garanție extinsă a lucrărilor – Pt6",
+        "description": "Componenta tehnica",
+        "weight": 15.0
+      }
+    ],
+    "documents": [],
+    "key": "SICAP (anunt de participare)::SCN1183400"
+  },
+  {
+    "source": "TED",
+    "id": "899911-2026",
+    "title": "România – Lucrări de construcţii de drumuri – Proiectare si executie lucrari pentru obiectivul de investitii „Ocolitoare Tohanul Vechi, orașul Zărnești, județul Brașov”",
+    "authority": "Orasul Zarnesti (Primaria Orasului Zarnesti)",
+    "cpv": [
+      "45233120",
+      "45233120",
+      "71322500",
+      "71356200"
+    ],
+    "published": "2026-12-24+01:00",
+    "deadline": "2027-02-01+02:00",
+    "value": "32718129",
+    "url": "https://ted.europa.eu/en/notice/-/detail/899911-2026",
+    "match_reason": {
+      "cpv": [
+        "71322500"
+      ],
+      "keywords": []
+    },
+    "key": "TED::899911-2026"
+  },
+  {
+    "source": "TED",
+    "id": "900165-2026",
+    "title": "România – Servicii de consultanţă în domeniul ingineriei şi al construcţiilor – Contract - Servicii de supervizare și dirigenție de șantier pentru obiectivele de investiții: LOT 1 - Modernizare Depoul de Tramvaie Colentina; LOT 2 - Modernizare Depoul de Tramvaie Titan",
+    "authority": "MUNICIPIUL BUCURESTI",
+    "cpv": [
+      "71310000",
+      "71310000",
+      "71310000",
+      "71520000",
+      "71520000"
+    ],
+    "published": "2026-12-24+01:00",
+    "deadline": "2027-01-18+02:00",
+    "value": "8327663.81",
+    "url": "https://ted.europa.eu/en/notice/-/detail/900165-2026",
+    "match_reason": {
+      "cpv": [],
+      "keywords": []
+    },
+    "key": "TED::900165-2026"
+  },
+  {
+    "source": "TED",
+    "id": "900396-2026",
+    "title": "România – Lucrări de construcţii de monumente istorice sau memoriale – Proiectare, executie lucrari și asistenta tehnica din partea proiectantului pe perioada executiei lucrarilor pentru obiectivul de investitie: „Reabilitarea și dezvoltarea turistică a ansamblului Episcopiei Hușilor, monument istoric - Biserica ”Sf. Apostoli Petru și Pavel”, Palatul Episcopal, Pivnițele Casei Domnești, Zid de incintă, municipiul Huși, județul Vaslui”- 11388",
+    "authority": "COMPANIA NATIONALA DE INVESTITII SA",
+    "cpv": [
+      "45212314",
+      "45212314",
+      "45200000",
+      "71000000"
+    ],
+    "published": "2026-12-24+01:00",
+    "deadline": "2027-01-26+02:00",
+    "value": "45830743.23",
+    "url": "https://ted.europa.eu/en/notice/-/detail/900396-2026",
+    "match_reason": {
+      "cpv": [
+        "71000000"
+      ],
+      "keywords": []
+    },
+    "key": "TED::900396-2026"
+  },
+  {
+    "source": "TED",
+    "id": "900413-2026",
+    "title": "România – Lucrări de construcţii de lucrări hidraulice – Proiectare si executie lucrari in cadrul proiectului „Restaurarea și renaturarea zonei de bifurcație a brațului Bala pentru asigurarea condițiilor de navigație și de protecție a mediului pe Dunăre”",
+    "authority": "REGIA AUTONOMA \"ADMINISTRATIA FLUVIALA A DUNARII DE JOS\" GALATI",
+    "cpv": [
+      "45240000",
+      "45240000",
+      "71322000",
+      "71356200"
+    ],
+    "published": "2026-12-24+01:00",
+    "deadline": "2027-02-22+02:00",
+    "value": "988292819.81",
+    "url": "https://ted.europa.eu/en/notice/-/detail/900413-2026",
+    "match_reason": {
+      "cpv": [
+        "71322000"
+      ],
+      "keywords": []
+    },
+    "key": "TED::900413-2026"
+  },
+  {
+    "source": "TED",
+    "id": "900526-2026",
+    "title": "România – Contoare de electricitate – \"Produse si servicii necesare dezvoltarii Sistemelor de Masurare Inteligenta\"",
+    "authority": "DISTRIBUȚIE ENERGIE ELECTRICĂ ROMANIA S.A.",
+    "cpv": [
+      "38554000",
+      "38554000",
+      "32581000",
+      "71600000"
+    ],
+    "published": "2026-12-24+01:00",
+    "deadline": "2027-01-28+02:00",
+    "value": "451283425.6",
+    "url": "https://ted.europa.eu/en/notice/-/detail/900526-2026",
+    "match_reason": {
+      "cpv": [],
+      "keywords": []
+    },
+    "key": "TED::900526-2026"
+  },
+  {
+    "source": "TED",
+    "id": "900633-2026",
+    "title": "România – Staţie electrică de transformare – „Modernizare SCADA stația 400/110/20 kV Oradea Sud”",
+    "authority": "COMPANIA NATIONALA DE TRANSPORT AL ENERGIEI ELECTRICE \"TRANSELECTRICA\" S.A.- STT Cluj Napoca",
+    "cpv": [
+      "45232221",
+      "45232221",
+      "31600000",
+      "71323100"
+    ],
+    "published": "2026-12-24+01:00",
+    "deadline": "2027-02-22+02:00",
+    "value": "32542099.23",
+    "url": "https://ted.europa.eu/en/notice/-/detail/900633-2026",
+    "match_reason": {
+      "cpv": [],
+      "keywords": []
+    },
+    "key": "TED::900633-2026"
+  },
+  {
+    "source": "TED",
+    "id": "900659-2026",
+    "title": "România – Lucrări de construcţii de unităţi spitaliceşti – Servicii de elaborare proiect tehnic cu detalii de execuție, asistenta tehnica din partea proiectantului pe parcursul derulării lucrărilor și executie lucrari în cadrul proiectului „Creșterea siguranței pacienților în SPITALUL GENERAL CAI FERATE GALATI”",
+    "authority": "SPITALUL GENERAL C.F GALATI",
+    "cpv": [
+      "45215140",
+      "45215140",
+      "71322000",
+      "71356200"
+    ],
+    "published": "2026-12-24+01:00",
+    "deadline": "2027-01-14+02:00",
+    "value": "11908907.59",
+    "url": "https://ted.europa.eu/en/notice/-/detail/900659-2026",
+    "match_reason": {
+      "cpv": [
+        "71322000"
+      ],
+      "keywords": []
+    },
+    "key": "TED::900659-2026"
+  },
+  {
+    "source": "TED",
+    "id": "901187-2026",
+    "title": "România – Servicii de proiectare tehnică pentru construcţia de lucrări publice – Servicii de proiectare – D.T.A.C., D.T.O.E., P.Th., D.E., verificarea tehnică a proiectelor și asistență tehnică din partea proiectantului - Înființare parc industrial în orașul Turceni, județul Gorj (cod MySMIS 367271)",
+    "authority": "Orasul Turceni",
+    "cpv": [
+      "71322000",
+      "71322000",
+      "71220000",
+      "71321000",
+      "71322500",
+      "71328000",
+      "71356200"
+    ],
+    "published": "2026-12-24+01:00",
+    "deadline": "2027-02-01+02:00",
+    "value": "1657300",
+    "url": "https://ted.europa.eu/en/notice/-/detail/901187-2026",
+    "match_reason": {
+      "cpv": [
+        "71322000",
+        "71322000",
+        "71220000",
+        "71321000",
+        "71322500"
+      ],
+      "keywords": []
+    },
+    "key": "TED::901187-2026"
+  },
+  {
+    "source": "TED",
+    "id": "901438-2026",
+    "title": "România – Lucrări de construcţii de monumente istorice sau memoriale – Proiectare (PT+CS+DE) + asistenta tehnica din partea proiectantului si executia lucrarilor la obiectivul de investitii: ”Centru Cultural Multifunctional OMNIA”,",
+    "authority": "Municipiul Bistrita",
+    "cpv": [
+      "45212314",
+      "45212314",
+      "71000000",
+      "71356200"
+    ],
+    "published": "2026-12-24+01:00",
+    "deadline": "2027-01-04+02:00",
+    "value": "26845508.06",
+    "url": "https://ted.europa.eu/en/notice/-/detail/901438-2026",
+    "match_reason": {
+      "cpv": [
+        "71000000"
+      ],
+      "keywords": []
+    },
+    "key": "TED::901438-2026"
+  },
+  {
+    "source": "TED",
+    "id": "901651-2026",
+    "title": "România – Servicii de supraveghere a lucrărilor – Servicii de supervizare prin diriginti de santier pentru obiectivul „Lucrari de restaurare ale spatiilor interioare pentru Palatul Administrativ al Judetului Dolj, monument istoric de interes national",
+    "authority": "CONSILIUL JUDETEAN DOLJ",
+    "cpv": [
+      "71520000",
+      "71520000"
+    ],
+    "published": "2026-12-24+01:00",
+    "deadline": "2027-02-09+02:00",
+    "value": "542580",
+    "url": "https://ted.europa.eu/en/notice/-/detail/901651-2026",
+    "match_reason": {
+      "cpv": [],
+      "keywords": []
+    },
+    "key": "TED::901651-2026"
+  },
+  {
+    "source": "TED",
+    "id": "901790-2026",
+    "title": "România – Aparate de reîncărcare – Contract de achiziţie publică de Furnizare, Construcție și Montaj – Stații de reîncărcare pentru vehicule electrice în județul Iași",
+    "authority": "JUDETUL IASI",
+    "cpv": [
+      "31681500",
+      "31681500",
+      "45200000",
+      "45311200",
+      "71321000"
+    ],
+    "published": "2026-12-24+01:00",
+    "deadline": "2027-02-01+02:00",
+    "value": "5223989.89",
+    "url": "https://ted.europa.eu/en/notice/-/detail/901790-2026",
+    "match_reason": {
+      "cpv": [
+        "71321000"
+      ],
+      "keywords": []
+    },
+    "key": "TED::901790-2026"
+  },
+  {
+    "source": "TED",
+    "id": "901876-2026",
+    "title": "România – Lucrări de construcţii de centrale termice – PROIECTAREA si EXECUTIA LUCRARILOR pentru obiectivul de investitii: CENTRALA TERMICA GEOTERMALA IN INCINTA OBIECTIVULUI GRADINA TERMALA IOSIA",
+    "authority": "MUNICIPIUL ORADEA",
+    "cpv": [
+      "45251200",
+      "45251200",
+      "71321200"
+    ],
+    "published": "2026-12-24+01:00",
+    "deadline": "2027-02-22+02:00",
+    "value": "21214593.25",
+    "url": "https://ted.europa.eu/en/notice/-/detail/901876-2026",
+    "match_reason": {
+      "cpv": [],
+      "keywords": []
+    },
+    "key": "TED::901876-2026"
+  },
+  {
+    "source": "TED",
+    "id": "902367-2026",
+    "title": "România – Servicii de cadastru – Acord Cadru – Servicii Cadastrale – 36 luni",
+    "authority": "MUNICIPIUL BACAU",
+    "cpv": [
+      "71354300",
+      "71354300"
+    ],
+    "published": "2026-12-24+01:00",
+    "deadline": "2027-01-28+02:00",
+    "value": "11228220",
+    "url": "https://ted.europa.eu/en/notice/-/detail/902367-2026",
+    "match_reason": {
+      "cpv": [],
+      "keywords": []
+    },
+    "key": "TED::902367-2026"
+  },
+  {
+    "source": "TED",
+    "id": "902947-2026",
+    "title": "România – Servicii de supraveghere a lucrărilor – Servicii de supervizare aferente proiectului „CORIDOR DE MOBILITATE „MAGISTRALA VERDE” ÎN TIMIȘOARA – BD. 16 DECEMBRIE 1989 – CALEA ȘAGULUI ” - Cod SMIS 356962, finanțat prin Programul Regional Vest 2021-2027",
+    "authority": "Municipiul Timisoara",
+    "cpv": [
+      "71520000",
+      "71520000"
+    ],
+    "published": "2026-12-24+01:00",
+    "deadline": "2027-01-27+02:00",
+    "value": "3506126.64",
+    "url": "https://ted.europa.eu/en/notice/-/detail/902947-2026",
+    "match_reason": {
+      "cpv": [],
+      "keywords": []
+    },
+    "key": "TED::902947-2026"
+  },
+  {
+    "source": "TED",
+    "id": "903096-2026",
+    "title": "România – Lucrări de construcţii de conducte de alimentare cu gaz – Lucrări proiectare și execuție \" Infiintare sistem de distributie inteligent a gazelor naturale in comunele Marculesti, Gheorghe Lazar, Scanteia, Cosambesti, Bucu, Valea Ciorii, Judetul Ialomita\"",
+    "authority": "ASOCIAȚIA DEZVOLTARE INTERCOMUNITARĂ LUNCA IALOMIȚEI",
+    "cpv": [
+      "45231221",
+      "45231221",
+      "71322200",
+      "71356200",
+      "79930000"
+    ],
+    "published": "2026-12-24+01:00",
+    "deadline": "2027-01-08+02:00",
+    "value": "50138754.25",
+    "url": "https://ted.europa.eu/en/notice/-/detail/903096-2026",
+    "match_reason": {
+      "cpv": [],
+      "keywords": []
+    },
+    "key": "TED::903096-2026"
+  },
+  {
+    "source": "SICAP (anunt de participare)",
     "id": "SCN1183388",
     "title": "Proiectare si executie lucrari „Dezvoltarea retelelor inteligente de distributie a gazelor naturale in vederea cresterii nivelului de flexibilitate, siguranta, eficienta in operare, precum si de integrare a activitatilor de transport, distributie si consum final in comunele Furculesti, Piatra si Tiganesti, judetul Teleorman\"",
     "authority": "49513521 - A.D.I. \"INFIINTARE RETEA DE GAZE NATURALE IN COMUNELE FURCULESTI, PIATRA SI TIGANESTI JUDETUL TELEORMAN\"",
