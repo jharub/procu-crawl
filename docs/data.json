@@ -1,5 +1,416 @@
 [
   {
+    "source": "SICAP (achizitie directa)",
+    "id": "ADV1562387",
+    "title": "Serviciu de consultanță,dirigenție de șantier și supraveghere lucrări la obiectivul de investiții, cod proiect 2009-C/I 1715, cazarma 1715 Focșani",
+    "authority": "4297584 MINISTERUL APARARII - UNITATEA MILITARA 02417 FOCSANI",
+    "cpv": [
+      "71247000-1"
+    ],
+    "published": "2026-12-29T16:03:07+02:00",
+    "deadline": "2026-12-30T12:00:00+02:00",
+    "value": "36364.0",
+    "url": "https://e-licitatie.ro/pub/notices/adv-notices/view/100752725",
+    "match_reason": {
+      "cpv": [
+        "71247000"
+      ],
+      "keywords": []
+    },
+    "description": "Serviciu de consultanță ,dirigenție de șantier și supraveghere lucrări la obiectivul de investiții, cod proiect 2009-C/I, cazarma 1715 Focșani, asa cum sunt detaliate in Caietul de sarcini atasat. Valoarea estimata este 36364,00 lei fara TVA.",
+    "requirements": [
+      {
+        "name": "Conditii de participare",
+        "description": "Ofertantii  interesati vor inainta la sediul U.M. 02417 Focsani, str. Cezar Bolliac, nr. 3-5 sau e- mail: smuf.achizitii@mapn.ro,  oferta tehnica si oferta financiara. Totodata  serviciul  ofertat  va fi postat  in catalogul electronic SEAP de catre furnizorul serviciului.,"
+      },
+      {
+        "name": "Conditii contractuale",
+        "description": "Serviciile vor fi prestate  la sediul U.M. 02417 Focsani, str. Cezar Bolliac, nr. 3-5, in urma contractului  incheiat . Plata se va face in maxim 60 de zile, doar in cont deschis la Trezorerie. Conditiile din Caietul de sarcini atasat vor ramane ferme pe toata durata derularii contractului. Durata contractului este de 65 luni de la data semnarii bilaterale,"
+      },
+      {
+        "name": "Criteriul de atribuire",
+        "description": "Serviciul   va fi adjudecat on-line, tipul achizitiei fiind Cumparare Directa. Vor fi calificate doar ofertele ce indeplinesc specificatiile tehnice cerute. Finalizarea achizitiei se va face on-line prin intermediul Catalogului SEAP cu operatorul economic a carui propunere financiara va avea pretul cel mai scazut. In cazul in care, pe primul loc in clasamentul provizoriu dupa evaluarea financiara au fost depuse 2 sau mai multe oferte admisibile cu preturi egale, in vederea departajarii, se vor solicita reofertari . Daca în urma acestei operatiuni nu se realizeaza departajarea ofertelor, se reia operatiunea doar  inca o data. Daca dupa a doua  reofertare nu se poate stabili oferta clasata pe locul I, autoritatea contractanta va anula procedura de atribuire, pentru lotul respectiv,  in baza art 212, alin.1, lit c din Legea 98/ 2016."
+      }
+    ],
+    "documents": [
+      {
+        "name": "Caiet de sarcini.pdf",
+        "url": "https://e-licitatie.ro/pub/notices/adv-notices/view/100752725"
+      }
+    ],
+    "key": "SICAP (achizitie directa)::ADV1562387"
+  },
+  {
+    "source": "SICAP (anunt de participare)",
+    "id": "SCN1183555",
+    "title": "Furnizare adăposturi modulare de călători pentru stații de transport public, inclusiv servicii de proiectare",
+    "authority": "RO 1102556 - RATBV S.A.",
+    "cpv": [
+      "44212321-5"
+    ],
+    "published": "2026-12-29T14:57:41+02:00",
+    "deadline": "2027-01-19T15:00:00+02:00",
+    "value": "593376,2 RON",
+    "url": "https://e-licitatie.ro/pub/procedure/view/100339175/",
+    "match_reason": {
+      "cpv": [],
+      "keywords": [
+        "proiectare"
+      ]
+    },
+    "requirements": [
+      {
+        "name": "Pretul ofertei",
+        "description": "Componenta financiara",
+        "weight": 75.0
+      },
+      {
+        "name": "Factorul tehnic 1",
+        "description": "Autonomia energetică a sistemului fotovoltaic",
+        "weight": 5.0
+      },
+      {
+        "name": "Factorul tehnic 2",
+        "description": "Grosimea peretelui profilelor de oțel",
+        "weight": 20.0
+      }
+    ],
+    "documents": [],
+    "key": "SICAP (anunt de participare)::SCN1183555"
+  },
+  {
+    "source": "SICAP (achizitie directa)",
+    "id": "ADV1562377",
+    "title": "Contract de lucrari (proiectare si executie) pentru obiectivul \"Realizare centrala termica proprie ptr deservirea BMI\"",
+    "authority": "4222239 SPITALUL JUDETEAN DE URGENTA DROBETA TURNU SEVERIN",
+    "cpv": [
+      "45331100-7"
+    ],
+    "published": "2026-12-29T14:44:06+02:00",
+    "deadline": "2027-01-04T16:30:00+02:00",
+    "value": "900000.0",
+    "url": "https://e-licitatie.ro/pub/notices/adv-notices/view/100752716",
+    "match_reason": {
+      "cpv": [],
+      "keywords": [
+        "proiectare"
+      ]
+    },
+    "description": "Contract de lucrari (proiectare si executie) pentru obiectivul \"Realizare centrala termica proprie ptr deservirea BMI\", conform caietului de sarcini atasat prezentului anunt.",
+    "requirements": [
+      {
+        "name": "Conditii de participare",
+        "description": "ofertantii depun odată cu oferta toate autorizatiile necesare pentru aceste lucrări (certificat constatator, ISCIR, ANRE pentru gaze naturale instalatii electrice, responsabil tehnic cu executia, proiectanti si sudori), conform capitolului 9 din caietul de sarcini si art. 172 si 173 din Legea nr. 98/2016. Ofertele fără aceste autorizatii se resping."
+      },
+      {
+        "name": "Conditii contractuale",
+        "description": "Conform caietului de sarcini atasat. Termenul de finalizare a proiectării si executiei, inclusiv probele si notificarea finalizării, este 1 februarie 2027."
+      },
+      {
+        "name": "Criteriul de atribuire",
+        "description": "Criteriul de atribuire propus este preţul cel mai scăzut, aplicat numai ofertelor care indeplinesc toate cerintele caietului de sarcini"
+      }
+    ],
+    "documents": [
+      {
+        "name": "CAIET SARCINI_signed.pdf",
+        "url": "https://e-licitatie.ro/pub/notices/adv-notices/view/100752716"
+      }
+    ],
+    "key": "SICAP (achizitie directa)::ADV1562377"
+  },
+  {
+    "source": "SICAP (anunt de participare)",
+    "id": "SCN1183549",
+    "title": "Proiectare tehnică, asistență tehnică din partea proiectantului și execuție de lucrări pentru „Eficientizare energetică clădire Centru de vizitare Sulina” cod SMIS 357145",
+    "authority": "3722040 - ADMINISTRATIA REZERVATIEI BIOSFEREI DELTA DUNARII",
+    "cpv": [
+      "45453000-7"
+    ],
+    "published": "2026-12-29T14:43:44+02:00",
+    "deadline": "2027-01-28T15:00:00+02:00",
+    "value": "5949869,36 RON",
+    "url": "https://e-licitatie.ro/pub/procedure/view/100339168/",
+    "match_reason": {
+      "cpv": [],
+      "keywords": [
+        "proiectare",
+        "asistenta tehnica din partea proiectantului"
+      ]
+    },
+    "requirements": [
+      {
+        "name": "Pretul ofertei",
+        "description": "Componenta financiara",
+        "weight": 40.0
+      },
+      {
+        "name": "2.1.Demonstrarea unei metodologii corespunzătoare pentru obținerea asigurării că serviciile și lucrările sunt realizate la parametrii calitativi solicitați",
+        "description": "Componentă tehnică",
+        "weight": 20.0
+      },
+      {
+        "name": "Experiența profesională - \n2.2.1. Manager de contract / Reprezentantul Antreprenorului – Pep1",
+        "description": "Componentă tehnică",
+        "weight": 10.0
+      },
+      {
+        "name": "Experiența profesională  2.2.2. Arhitect șef de proiect (coordonator colectiv de proiectare) – Pep2",
+        "description": "Componentă tehnică",
+        "weight": 10.0
+      },
+      {
+        "name": "Experiența profesională 2.2.3. Inginer proiectant instalații termice / HVAC – Pep3",
+        "description": "Componentă tehnică",
+        "weight": 10.0
+      },
+      {
+        "name": "Gradul de adecvare al planului de lucru propus – durata, succesiunea logică și cronologică a activităților și identificarea punctelor de reper (jaloanelor) pentru realizarea activităților în cadrul Contractului prin raportare la metodologia prezentată",
+        "description": "Componentă tehnică",
+        "weight": 10.0
+      }
+    ],
+    "documents": [],
+    "key": "SICAP (anunt de participare)::SCN1183549"
+  },
+  {
+    "source": "SICAP (anunt de participare)",
+    "id": "CN1099462",
+    "title": "Servicii de elaborare a documentației tehnico-economice la stadiul  PT + DDE, asistență tehnică din partea proiectantului, execuție lucrări și furnizare dotări în cadrul proiectului cu titlul “Extinderea și dotarea Spitalului Județean de Urgență “DR. CONSTANTIN OPRIȘ”",
+    "authority": "3627315 - JUDETUL MARAMURES (CONSILIUL JUDETEAN MARAMURES)",
+    "cpv": [
+      "45215140-0"
+    ],
+    "published": "2026-12-29T12:53:15+02:00",
+    "deadline": "2027-02-18T15:00:00+02:00",
+    "value": "285753092,31 RON",
+    "url": "https://e-licitatie.ro/pub/procedure/view/100339133/",
+    "match_reason": {
+      "cpv": [],
+      "keywords": [
+        "asistenta tehnica din partea proiectantului"
+      ]
+    },
+    "requirements": [
+      {
+        "name": "Pretul ofertei",
+        "description": "Componenta financiara",
+        "weight": 40.0
+      },
+      {
+        "name": "Demonstrarea unei metodologii adecvate de implementare a contractului, precum și o planificare adecvată a resurselor umane și a activităților",
+        "description": "Demonstrarea unei metodologii adecvate de implementare a contractului, precum și o planificare adecvată a  resurselor umane și a activităților\nA fost stabilit un număr de 6 subfactori care vor fi utilizați de comisia de evaluare ca puncte de reper în aprecierea subfactorului.\nFiecare subfactor va fi apreciat în funcţie de calificativul „foarte bine/ bine/acceptabil\". Comisia de evaluare va acorda calificativul luând în considerare liniile directoare prezentate în caietul de saricini.\nFiecărui calificativ îi corespunde o notă.  Punctajul tehnic total al componentei tehnice se calculează prin însumarea punctajelor tehnice obţinute în urma aplicării fiecărui subfactor de evaluare. Punctajul aferent unui subfactor de evaluare va fi obţinut prin acordarea notei corespunzătoare calificativului obţinut de oferta respectivă la evaluarea acelui subfactor.\nPunctajul total maxim ce poate fi acordat pentru acest factor de evaluare este de 40 puncte.\nDescrierea completa se regaseste in caietul de s",
+        "weight": 40.0
+      },
+      {
+        "name": "Experiența experților – implicați – Manager de proiect (contract)",
+        "description": "Componenta tehnică",
+        "weight": 10.0
+      },
+      {
+        "name": "Șef/coordonator/director proiect",
+        "description": "Componenta tehnică",
+        "weight": 10.0
+      }
+    ],
+    "documents": [],
+    "key": "SICAP (anunt de participare)::CN1099462"
+  },
+  {
+    "source": "SICAP (anunt de participare)",
+    "id": "CN1099469",
+    "title": "Servicii  pentru realizarea Documentației de Avizare a Lucrărilor de Intervenții (D.A.L.I.), inclusiv studiile, testele  și expertizele necesare obiectivului de investiții „Reparații capitale/Restaurare a monumentului de for public  ARCUL de TRIUMF - București”, Monument Istoric,  categoria A, Cod LMI B-II -m-A-18001",
+    "authority": "4283520 - Centrul de Cultura Palatele Brancovenesti de la Portile Bucurestiului",
+    "cpv": [
+      "71241000-9"
+    ],
+    "published": "2026-12-29T12:52:55+02:00",
+    "deadline": "2027-02-03T15:00:00+02:00",
+    "value": "949000 RON",
+    "url": "https://e-licitatie.ro/pub/procedure/view/100339119/",
+    "match_reason": {
+      "cpv": [
+        "71241000"
+      ],
+      "keywords": [
+        "d.a.l.i"
+      ]
+    },
+    "requirements": [
+      {
+        "name": "Pretul ofertei",
+        "description": "Componenta financiara",
+        "weight": 36.0
+      },
+      {
+        "name": "Demonstrarea unei metodologii adecvate de implementare a contractului, precum și o planificare adecvată a resurselor umane și a activităților.",
+        "description": "Componenta tehnica",
+        "weight": 36.0
+      },
+      {
+        "name": "Experienta profesionala ; Arhitect cu drept de semnătură, specialist/expert atestat MC - domeniul de atestare 1 restaurare arhitectură, specializarea C – șef proiect complex sau D – șef de proiect de specialitate",
+        "description": "Componenta tehnica",
+        "weight": 16.0
+      },
+      {
+        "name": "Experienta profesionala : Proiectant structuri: specialist/expert atestat MC în domeniul protejării monumentelor istorice, domeniul de atestare 4 consolidare/restaurare, structuri istorice), specializarea D – șef de proiect de specialitate (structuri istorice)",
+        "description": "Componenta tehnica",
+        "weight": 12.0
+      }
+    ],
+    "documents": [],
+    "key": "SICAP (anunt de participare)::CN1099469"
+  },
+  {
+    "source": "SICAP (anunt de participare)",
+    "id": "SCN1183533",
+    "title": "Reparație la canal de revizie linia 1D, Depoul Locomotive Timișoara –proiectare si executie”",
+    "authority": "RO 11054545 - SNTFC ,,CFR CALATORI\" SA",
+    "cpv": [
+      "45234100-7"
+    ],
+    "published": "2026-12-29T12:04:26+02:00",
+    "deadline": "2027-01-14T15:00:00+02:00",
+    "value": "213856,84 RON",
+    "url": "https://e-licitatie.ro/pub/procedure/view/100339083/",
+    "match_reason": {
+      "cpv": [],
+      "keywords": [
+        "proiectare"
+      ]
+    },
+    "requirements": [],
+    "documents": [],
+    "key": "SICAP (anunt de participare)::SCN1183533"
+  },
+  {
+    "source": "SICAP (achizitie directa)",
+    "id": "ADV1562353",
+    "title": "Achiziția serviciilor de dirigenție de șantier pentru proiectul „Lucrări de intervenții la Pavilionul administrativ 45-145-01” cod SMIS 334170",
+    "authority": "4229660 INSPECTORATUL DE JANDARMI JUDETEAN ARGES - U.M. 0681 PITESTI",
+    "cpv": [
+      "71247000-1"
+    ],
+    "published": "2026-12-29T11:58:51+02:00",
+    "deadline": "2026-12-30T14:00:00+02:00",
+    "value": "223285.05",
+    "url": "https://e-licitatie.ro/pub/notices/adv-notices/view/100752684",
+    "match_reason": {
+      "cpv": [
+        "71247000"
+      ],
+      "keywords": []
+    },
+    "description": "Se intentioneaza achiziționarea serviciilor de dirigenție de șantier pentru proiectul „Lucrări de intervenții la Pavilionul administrativ 45-145-01” cod SMIS 334170",
+    "requirements": [
+      {
+        "name": "Conditii de participare",
+        "description": "Conform Caiet de sarcini nr. 1.738.154 din 22.12.2026 atasat la prezentul anunt. Pentru ca oferta sa fie declarata „conforma”, aceasta trebuie sa îndeplineasca toate caracteristicile tehnice solicitate de autoritatea contractanta în caietul de sarcini. In cazul în care oferta contine preturi conditionate, aceasta va fi declarata neconforma. Ofertele care vor depasi limita fondurilor ce pot fi disponibilizate vor fi considerate inacceptabile în baza prevederilor art. 137 alin. 2) din H.G. nr. 395/2016. Propunerea tehnico-financiara va fi transmisa autoritatii contractante pe adresa de e-mail: achizitii@jandarmeriaarges.ro, si va fi întocmita conform documentatiei anexate."
+      },
+      {
+        "name": "Conditii contractuale",
+        "description": "Conform Caiet de sarcini nr. 1.738.154 din 22.12.2026"
+      },
+      {
+        "name": "Criteriul de atribuire",
+        "description": "Conform Caiet de sarcini nr. 1.738.154 din 22.12.2026 Oferta castigatoare se stabileste prin aplicarea criteriului pretul cel mai scazut"
+      }
+    ],
+    "documents": [
+      {
+        "name": "IJJ_AG_Caiet de sarcini  serviciu de dirigentie de santier (3).pdf",
+        "url": "https://e-licitatie.ro/pub/notices/adv-notices/view/100752684"
+      }
+    ],
+    "key": "SICAP (achizitie directa)::ADV1562353"
+  },
+  {
+    "source": "SICAP (anunt de participare)",
+    "id": "SCN1183528",
+    "title": "Execuție lucrări de restaurare pentru 15 obiective de investiții din cadrul proiectului ,,S.O.S Muzeul Satului Baia Mare – Masuri de conservare si restaurare a patrimoniului de arhitectura vernaculara” – Lot. 4",
+    "authority": "19235350 - Muzeul Judetean de Etnografie si Arta Populara Maramures",
+    "cpv": [
+      "45454100-5"
+    ],
+    "published": "2026-12-29T11:06:45+02:00",
+    "deadline": "2027-01-25T15:00:00+02:00",
+    "value": "4223578,51 RON",
+    "url": "https://e-licitatie.ro/pub/procedure/view/100339074/",
+    "match_reason": {
+      "cpv": [],
+      "keywords": [
+        "arhitectura"
+      ]
+    },
+    "requirements": [
+      {
+        "name": "Pretul ofertei",
+        "description": "Componenta financiara",
+        "weight": 50.0
+      },
+      {
+        "name": "Experiența personalului-cheie\ndesemnat pentru executarea\ncontractului",
+        "description": "Proiect similar: lucrări de restaurare\nla un monument istoric,\nrecepționate, în care persoana a\navut funcția propusă. Minim 1\nproiect/persoană (nepunctat).\nPentru fiecare proiect peste minim:\n5 puncte – a) specialist atestat MC,\nmax. 20 p; b) manager de proiect,\nmax. 20 p. Persoane diferite.\nDovezi: CV și documente de la\nbeneficiari (nume, funcție,\nmonument, data recepției).",
+        "weight": 40.0
+      },
+      {
+        "name": "Perioada de garanție a lucrărilor",
+        "description": "Minim 5 ani de la recepția la\nterminare (sub 5 ani – ofertă\nneconformă), în ani întregi: 5 ani –\n0 p; 6 ani – 5 p; 7 ani sau mai mult\n– 10 p.",
+        "weight": 10.0
+      }
+    ],
+    "documents": [],
+    "key": "SICAP (anunt de participare)::SCN1183528"
+  },
+  {
+    "source": "SICAP (anunt de participare)",
+    "id": "SCN1183520",
+    "title": "Execuția lucrărilor pentru obiectivul de investiții „Reabilitarea zonei degradate și neutilizate Șumuștău”",
+    "authority": "4634515 - Municipiul Orastie",
+    "cpv": [
+      "45112700-2"
+    ],
+    "published": "2026-12-29T10:18:19+02:00",
+    "deadline": "2027-01-26T15:00:00+02:00",
+    "value": "9099062,79 RON",
+    "url": "https://e-licitatie.ro/pub/procedure/view/100339062/",
+    "match_reason": {
+      "cpv": [],
+      "keywords": [
+        "arhitectura"
+      ]
+    },
+    "requirements": [
+      {
+        "name": "Pretul ofertei",
+        "description": "Componenta financiara",
+        "weight": 50.0
+      },
+      {
+        "name": "Factorul 2 – Experiența managerului de contract (10 puncte).",
+        "description": "Cerința minimă, stabilită la capitolul 5.4 din caietul de sarcini, nu se punctează: managerul de contract are studii superioare absolvite cu diplomă de licență în domeniul construcțiilor, al arhitecturii peisagere/peisagisticii sau echivalent și a îndeplinit funcția de manager de contract/coordonator/manager de proiect/director de proiect (sau adjunct al acestora) în cel puțin 1 contract de lucrări similare. Oferta care nu dovedește îndeplinirea cerinței minime nu satisface cerințele caietului de sarcini și se respinge ca neconformă, în temeiul art. 137 alin. (3) lit. a) din HG nr. 395/2016, după solicitarea de clarificări, în condițiile legii.\nSe punctează numai experiența care depășește cerința minimă, respectiv numărul total de contracte de lucrări similare, astfel cum sunt definite la pct. III.1.3.a), în care persoana nominalizată a îndeplinit una dintre funcțiile de mai sus:",
+        "weight": 10.0
+      },
+      {
+        "name": "Factorul 3 – Perioada de garanție suplimentară a lucrărilor (10 puncte",
+        "description": "Garanția minimă obligatorie este de 60 de luni (5 ani) de la recepția la terminarea lucrărilor și nu se punctează. Se punctează numai garanția suplimentară, exprimată în ani întregi, de cel mult  2 ani:",
+        "weight": 10.0
+      },
+      {
+        "name": "Factorul 4 – Emisiile de CO2 ale utilajelor (20 de puncte).",
+        "description": "Factor de mediu, în aplicarea art. 187 alin. (5) lit. a) din Legea nr. 98/2016. Factorul are trei subfactori, câte unul pentru fiecare dintre utilajele pe care ofertantul le va folosi la executarea contractului Cele trei utilaje sunt cele prevăzute în articolele din listele cu cantități de lucrări (formularele F3): săpătură mecanică cu excavatorul, împrăștierea și nivelarea pământului cu buldozerul, compactarea mecanică a umpluturilor cu rulou compresor:",
+        "weight": 20.0
+      },
+      {
+        "name": "Factorul 5 – Perioada de întreținere a plantațiilor după recepția la terminarea lucrărilor (10 puncte)",
+        "description": "Cerința minimă, care nu se punctează: întreținerea plantațiilor până la recepția la terminarea lucrărilor și înlocuirea, în perioada de garanție, a exemplarelor neprinse sau uscate. Se punctează numărul de sezoane de vegetație complete (1 aprilie – 31 octombrie) ulterioare recepției la terminarea lucrărilor în care ofertantul asigură, pe cheltuiala sa, întreținerea materialului dendrofloricol plantat – udare, mulcire și prășit, tăieri de formare și de corecție, tratamente fitosanitare, verificarea și refacerea tutorilor:",
+        "weight": 10.0
+      }
+    ],
+    "documents": [],
+    "key": "SICAP (anunt de participare)::SCN1183520"
+  },
+  {
     "source": "TED",
     "id": "905566-2026",
     "title": "România – Servicii de proiectare a sistemelor de energie electrică – ,,Elaborarea serviciilor de proiectare (SF+PTh+CS+DTAC) privind lucrari de investitii in instalatiile electrice de medie si joasa tensiune din zona Moldovei – 4 loturi”",
@@ -43253,884 +43664,6 @@
       "keywords": []
     },
     "key": "TED::760218-2026"
-  },
-  {
-    "source": "SICAP (anunt de participare)",
-    "id": "SCN1181608",
-    "title": "Servicii de elaborare documentații tehnice: Temă de proiectare,  Audit Energetic și  Documentația de avizare a Lucrărilor de Intervenții (DALI) pentru obiectivul de investiții ,,Obținerea autorizației de securitate la incendiu pentru imobilul cu destinația centru multifuncțional de servicii socio-medicale”",
-    "authority": "14206842 - DIRECTIA DE ASISTENTA SOCIALA BRASOV",
-    "cpv": [
-      "79930000-2"
-    ],
-    "published": "2026-10-30T15:22:20+02:00",
-    "deadline": "2026-11-10T15:00:00+02:00",
-    "value": "569421,49 RON",
-    "url": "https://e-licitatie.ro/pub/procedure/view/100335273/",
-    "match_reason": {
-      "cpv": [],
-      "keywords": [
-        "proiectare",
-        "dali"
-      ]
-    },
-    "requirements": [
-      {
-        "name": "Pretul ofertei",
-        "description": "Componenta financiara",
-        "weight": 40.0
-      },
-      {
-        "name": "Experiența profesională Șef proiect",
-        "description": "Calificarea educațională și/sau profesională: Arhitect cu drept de semnătură OAR. Pentru personalul nerezident studii universitare finalizate cu diplomă de licență corespunzătoare emisă în țara de rezidență, înscris în Tabloul Naţional al Arhitecţilor în condițiile Legii 184/2001, republicată.",
-        "weight": 10.0
-      },
-      {
-        "name": "Inginer construcții civile",
-        "description": "Calificarea educațională și/sau profesională: Studii universitare finalizate cu diplomă de licență în domeniul ingineriei civile.",
-        "weight": 10.0
-      },
-      {
-        "name": "Inginer proiectant instalații electrice",
-        "description": "Calificarea educațională și/sau profesională: Absolvent de studii superioare tehnice specializarea instalații electrice sau echivalentul acestora, studii absolvite cu diplomă de licență / diploma de absolvire sau echivalent. Inginerul instalații electrice, persoană fizică română sau străină, va deține autorizarea ANRE tip IIA, pentru proiectare de instalaţii electrice conform prevederilor Regulamentului aprobat prin Ordinul ANRE nr. 66/2023.",
-        "weight": 10.0
-      },
-      {
-        "name": "Proiectant cu autorizație de proiectare a sistemelor și instalațiilor de ventilare pentru evacuarea fumului și gazelor fierbinți, cu excepția celor de tip natural organizat",
-        "description": "Calificarea educațională și/sau profesională: Absolvent de studii superioare tehnice având autorizație de proiectare a sistemelor şi instalaţiilor de ventilare pentru evacuarea fumului şi gazelor fierbinţi, cu excepţia celor de tip natural-organizat",
-        "weight": 10.0
-      },
-      {
-        "name": "Proiectant cu autorizație de proiectare a sistemelor și instalațiilor de semnalizare, alarmare și alertare în caz de incendiu",
-        "description": "Calificarea educațională și/sau profesională: Absolvent de studii superioare tehnice având autorizație\npentru proiectantul cu autorizație de proiectare a sistemelor și instalațiilor de semnalizare, alarmare și alertare în caz de incendiu",
-        "weight": 10.0
-      },
-      {
-        "name": "Proiectant cu autorizație pentru proiectare a sistemelor și instalațiilor de limitare și stingere",
-        "description": "Calificarea educațională și/sau profesională: Absolvent de studii superioare tehnice având autorizație\npentru proiectantul cu autorizație pentru proiectare a sistemelor și instalațiilor de limitare și stingere.",
-        "weight": 10.0
-      }
-    ],
-    "documents": [],
-    "key": "SICAP (anunt de participare)::SCN1181608"
-  },
-  {
-    "source": "SICAP (achizitie directa)",
-    "id": "ADV1555334",
-    "title": "Proiectare și execuție lucrări de reparații și modernizare a instalațiilor electrice, inclusiv realizarea sistemelor fotovoltaice cu stocare, la Complexul Sportiv Național Orșova și Centrul Olimpic Năvodari",
-    "authority": "4203849 FEDERATIA ROMANA DE CANOTAJ",
-    "cpv": [
-      "45310000-3"
-    ],
-    "published": "2026-10-30T15:10:14+02:00",
-    "deadline": "2026-11-10T10:00:00+02:00",
-    "value": "871300.0",
-    "url": "https://e-licitatie.ro/pub/notices/adv-notices/view/100743882",
-    "match_reason": {
-      "cpv": [],
-      "keywords": [
-        "proiectare"
-      ]
-    },
-    "description": "Federația Română de Canotaj intenționează să achiziționeze lucrări de reparații și modernizare a instalațiilor electrice, inclusiv prin realizarea unor sisteme fotovoltaice cu stocare a energiei electrice, la Complexul Sportiv Național Orșova și Centrul Olimpic Năvodari.\nContractul are ca obiect proiectarea și execuția lucrărilor, incluzând elaborarea documentațiilor tehnice necesare, furnizarea echipamentelor și materialelor, instalarea și integrarea sistemelor fotovoltaice cu stocare în instalațiile electrice existente, efectuarea verificărilor și probelor, punerea în funcțiune și recepția lucrărilor, în conformitate cu cerințele caietului de sarcini.\nAchiziția este structurată în două loturi distincte:\nLotul 1 – Complexul Sportiv Național Orșova: lucrări de modernizare a instalațiilor electrice și realizarea unui sistem fotovoltaic cu puterea instalată de minimum 103,40 kWp și capacitatea nominală de stocare de minimum 102,4 kWh. Valoarea estimată: 538.800 lei fără TVA.\nLotul 2 – Centrul Olimpic Năvodari, str. Taberei nr. 1, județul Constanța: lucrări de modernizare a instalațiilor electrice și realizarea unui sistem fotovoltaic cu puterea instalată de minimum 50,15 kWp și capacitatea nominală de stocare de minimum 100 kWh. Valoarea estimată: 332.500 lei fără TVA.\nValoarea totală estimată a achiziției este de 871.300 lei fără TVA.\nOperatorii economici pot depune oferte pentru unul sau pentru ambele loturi, evaluarea și atribuirea urmând să se realizeze separat pentru fiecare lot.\nLucrările vor fi executate cu respectarea cerințelor tehnice, a condițiilor de calitate și a obligațiilor prevăzute în caietul de sarcini.",
-    "requirements": [
-      {
-        "name": "Conditii contractuale",
-        "description": "Contractul se va încheia pentru fiecare lot atribuit, în conformitate cu oferta declarată câștigătoare și cu prevederile caietului de sarcini.\nExecutarea contractului va cuprinde serviciile de proiectare, furnizarea echipamentelor și materialelor necesare, execuția lucrărilor de reparații și modernizare a instalațiilor electrice, instalarea și integrarea sistemelor fotovoltaice cu stocare, efectuarea probelor și verificărilor, punerea în funcțiune și recepția lucrărilor.\nContractantul va avea obligația respectării cerințelor tehnice, a normelor de calitate, securitate și sănătate în muncă, precum și a reglementărilor aplicabile lucrărilor executate.\nTermenele de proiectare și execuție, condițiile de recepție, obligațiile privind garanția lucrărilor și echipamentelor, precum și celelalte condiții contractuale vor fi cele prevăzute în caietul de sarcini și în contractul încheiat cu operatorul economic desemnat câștigător.\nPlata se va efectua în baza documentelor justificative și a facturilor emise, în condițiile stabilite prin contract și cu respectarea legislației aplicabile."
-      }
-    ],
-    "documents": [
-      {
-        "name": "CAIET DE SARCINI LUCRARI DE REPARATII SI MODERNIZARE INSTALATII ELECTRICE.pdf",
-        "url": "https://e-licitatie.ro/pub/notices/adv-notices/view/100743882"
-      }
-    ],
-    "key": "SICAP (achizitie directa)::ADV1555334"
-  },
-  {
-    "source": "SICAP (anunt de participare)",
-    "id": "SCN1181606",
-    "title": "Servicii de proiectare, verificare tehnică, asistență tehnică din partea proiectantului și execuția lucrărilor pentru proiectul „ÎNFIINȚAREA SISTEMULUI PUBLIC DE ALIMENTARE CU APĂ ȘI COLECTAREA APELOR UZATE MENAJERE, ÎN AGLOMERAREA COADA LACULUI, ORAȘUL DĂRMĂNEȘTI, JUDEȚUL BACĂU”",
-    "authority": "4352921 - ORASUL DARMANESTI (PRIMARIA DARMANESTI)",
-    "cpv": [
-      "45231300-8"
-    ],
-    "published": "2026-10-30T14:55:36+02:00",
-    "deadline": "2026-11-20T15:00:00+02:00",
-    "value": "23821156,48 RON",
-    "url": "https://e-licitatie.ro/pub/procedure/view/100335271/",
-    "match_reason": {
-      "cpv": [],
-      "keywords": [
-        "proiectare",
-        "asistenta tehnica din partea proiectantului"
-      ]
-    },
-    "requirements": [
-      {
-        "name": "Pretul ofertei",
-        "description": "Componenta financiara",
-        "weight": 40.0
-      },
-      {
-        "name": "2.1. Demonstrarea unei abordări și a unei metodologii corespunzătoare pentru realizarea activităților de proiectare și obținerea rezultatelor în cadrul Contractului în ceea ce privesc serviciile de proiectare ofertate",
-        "description": "Componenta tehnica (descriere conform Caiet de sarcini)",
-        "weight": 10.0
-      },
-      {
-        "name": "2.2. Demonstrarea unei metodologii corespunzătoare pentru obținerea asigurării că activitățile de proiectare și rezultatele acestora sunt realizate la parametrii calitativi solicitați (Planul de management/gestionare a calității în cadrul Contractului)",
-        "description": "Componenta tehnica (descriere conform Caiet de sarcini)",
-        "weight": 10.0
-      },
-      {
-        "name": "2.3. Experiența experților cheie, concretizată în numărul de proiecte în care respectivii experți au îndeplinit același tip de activități ca cele pe care urmează să le îndeplinească în viitorul contract – Șeful de Proiect – inginer specializarea inginerie civilă",
-        "description": "Componenta tehnica (descriere conform Caiet de sarcini)",
-        "weight": 5.0
-      },
-      {
-        "name": "2.4. Experiența experților cheie, concretizată în numărul de proiecte în care respectivii experți au îndeplinit același tip de activități ca cele pe care urmează să le îndeplinească în viitorul contract – Inginerul proiectant specializarea construcții și alimentări cu apă și canalizări (inginerie sanitară / hidrotehnică / hidroenergetică)",
-        "description": "Componenta tehnica (descriere conform Caiet de sarcini)",
-        "weight": 5.0
-      },
-      {
-        "name": "2.5. Gradul de adecvare al graficului general de realizare a investiției publice (durata, succesiunea activităților și inter-relaționarea acestora, inclusiv drumul critic, identificarea punctelor cheie de control (jalonelor), resursele alocate pentru realizarea activităților în cadrul Contractului prin raportare la metodologia de executare a lucrărilor)",
-        "description": "Componenta tehnica (descriere conform Caiet de sarcini)",
-        "weight": 10.0
-      },
-      {
-        "name": "2.6. Demonstrarea unei metodologii corespunzătoare pentru obținerea asigurării că lucrările sunt realizate la parametrii calitativi solicitați (Planul de management al calității lucrărilor executate)",
-        "description": "Componenta tehnica (descriere conform Caiet de sarcini)",
-        "weight": 10.0
-      },
-      {
-        "name": "2.7. Experiența experților cheie, concretizată în numărul de proiecte în care respectivii experți au îndeplinit același tip de activități ca cele pe care urmează să le îndeplinească în viitorul contract – Managerului de contract – inginer specializarea inginerie civilă – (Coordonator colectiv de execuție) reprezentant al Antreprenorului",
-        "description": "Componenta tehnica (descriere conform Caiet de sarcini)",
-        "weight": 5.0
-      },
-      {
-        "name": "2.8. Experiența experților cheie, concretizată în numărul de proiecte în care respectivii experți au îndeplinit același tip de activități ca cele pe care urmează să le îndeplinească în viitorul contract – Șeful de Șantier – inginer specializarea inginerie civilă",
-        "description": "Componenta tehnica (descriere conform Caiet de sarcini)",
-        "weight": 5.0
-      }
-    ],
-    "documents": [],
-    "key": "SICAP (anunt de participare)::SCN1181606"
-  },
-  {
-    "source": "SICAP (anunt de participare)",
-    "id": "SCN1181605",
-    "title": "Servicii de supervizare a lucrărilor pentru execuția obiectivelor de investiții din cadrul proiectului integrat ”Promovarea patrimoniului cultural și istoric al municipiului Bârlad”",
-    "authority": "4539912 - MUNICIPIUL BARLAD",
-    "cpv": [
-      "71247000-1"
-    ],
-    "published": "2026-10-30T14:54:51+02:00",
-    "deadline": "2026-11-16T15:00:00+02:00",
-    "value": "450000 RON",
-    "url": "https://e-licitatie.ro/pub/procedure/view/100335270/",
-    "match_reason": {
-      "cpv": [
-        "71247000"
-      ],
-      "keywords": []
-    },
-    "requirements": [
-      {
-        "name": "Pretul ofertei",
-        "description": "Componenta financiara",
-        "weight": 40.0
-      },
-      {
-        "name": "F2. Experiența profesională specifică a expertului cheie principal cu rol: Reprezentant Supervizor / Coordonator / manager / șef de proiect",
-        "description": "Componenta tehnică",
-        "weight": 33.0
-      },
-      {
-        "name": "F3.1. Experiența profesională specifică a expertului cheie principal cu rol: Diriginte de șantier – Drumuri, poduri, tunele, piste de aviație, transport pe cablu – de interes local (subdomeniul 3.3)",
-        "description": "Componenta tehnică",
-        "weight": 9.0
-      },
-      {
-        "name": "F3.2. Experiența profesională specifică a expertului cheie principal cu rol: Diriginte de șantier – Lucrări tehnico-edilitare de alimentări cu apă și de canalizare (subdomeniul 6.1)",
-        "description": "Componenta tehnică",
-        "weight": 9.0
-      },
-      {
-        "name": "F3.3. Experiența profesională specifică a expertului cheie principal cu rol: Diriginte de șantier – Instalații electrice (subdomeniul 8.1)",
-        "description": "Componenta tehnică",
-        "weight": 9.0
-      }
-    ],
-    "documents": [],
-    "key": "SICAP (anunt de participare)::SCN1181605"
-  },
-  {
-    "source": "SICAP (achizitie directa)",
-    "id": "ADV1555325",
-    "title": "Servicii de elaborare documentatie in scopul obtinerii autorizatiei ISU , aferent proiect SMIS 325044",
-    "authority": "4905592 ORASUL ABRUD",
-    "cpv": [
-      "71322000-1"
-    ],
-    "published": "2026-10-30T14:24:43+02:00",
-    "deadline": "2026-11-05T14:00:00+02:00",
-    "value": "44586.0",
-    "url": "https://e-licitatie.ro/pub/notices/adv-notices/view/100743871",
-    "match_reason": {
-      "cpv": [
-        "71322000"
-      ],
-      "keywords": [
-        "proiectare"
-      ]
-    },
-    "description": "Servicii de elaborare documentatie in scopul obtinerii autorizatiei ISU , aferent obiectiv\"Reabilitare si modernizare cladire existenta (corp principal Scoala Gimnaziala ), desfiintare centrala termica, construire anexa si depozit de lemne, amenajare teren sport si incinta\", COD SMIS 325044, in conformitate cu prevederile Orinului 180/2022 pentru aprobarea Normelor metodologice privind avizarea și autorizarea de securitate la incendiu și protecție civilă-anexa 12",
-    "requirements": [
-      {
-        "name": "Conditii de participare",
-        "description": "- Depunerea ofertei privind : elaborare documentatie in conformitate cu prevederie ordinulu 180/2022 -Anexa 12 (verificata de verificatori de proiecte atestati - cerinta Ci si Cc , inclusiv referatele verificatorilor de proiecte atestați pentru cerința „securitate la incendiu“ ) cu termen de realizare 30 zile de la data emiterii ordinului de incepere a serviciilor, pana la data limita din cadrul prezentului anunt (05.11.2026,ora 14,00) la sediul Primariei Orasului Abrud/ sau in cadrul platformei SEAP( in acest caz fiecare operator economic va informa autoritatea contractanta la adresa de e-mail : boncutiu_mihaela @yahoo.com -pana in data limita de depunere oferte, ora 16.00)/ sau pe adresa de e-mail: boncutiu_mihaela@yahoo.com."
-      },
-      {
-        "name": "Conditii contractuale",
-        "description": "Elaborare documentatie in termen de 30zile de la emiterea orinului de incepere, conform clauze contractuale  acceptate de ambele parti"
-      },
-      {
-        "name": "Criteriul de atribuire",
-        "description": "pretul cel mai scazut"
-      }
-    ],
-    "documents": [],
-    "key": "SICAP (achizitie directa)::ADV1555325"
-  },
-  {
-    "source": "SICAP (anunt de participare)",
-    "id": "SCN1181595",
-    "title": "Servicii de elaborare/actualizare în format GIS a Planului Urbanistic General și a Regulamentului Local de Urbanism pentru UAT Comuna Gogoșu, județul Dolj",
-    "authority": "4554009 - COMUNA GOGOSU( CONSILIUL LOCAL)",
-    "cpv": [
-      "71410000-5"
-    ],
-    "published": "2026-10-30T13:48:56+02:00",
-    "deadline": "2026-11-11T15:00:00+02:00",
-    "value": "375455,55 RON",
-    "url": "https://e-licitatie.ro/pub/procedure/view/100335259/",
-    "match_reason": {
-      "cpv": [
-        "71410000"
-      ],
-      "keywords": [
-        "urbanism"
-      ]
-    },
-    "requirements": [
-      {
-        "name": "Pretul ofertei",
-        "description": "Componenta financiara",
-        "weight": 40.0
-      },
-      {
-        "name": "Experiența similară a experților cheie",
-        "description": "Componenta tehnica",
-        "weight": 30.0
-      },
-      {
-        "name": "Metodologia de elaborare",
-        "description": "Componenta tehnica",
-        "weight": 30.0
-      }
-    ],
-    "documents": [],
-    "key": "SICAP (anunt de participare)::SCN1181595"
-  },
-  {
-    "source": "SICAP (achizitie directa)",
-    "id": "ADV1555300",
-    "title": "Servicii de studii, proiectare si asistenta tehnica pentru parc fotovoltaic de cca 400 kw cu stocare integrata si sistem de pompe de caldura",
-    "authority": "5172597 SPITALUL ORASANESC REGELE CAROL I COSTESTI",
-    "cpv": [
-      "79930000-2"
-    ],
-    "published": "2026-10-30T13:00:48+02:00",
-    "deadline": "2026-11-02T12:00:00+02:00",
-    "value": "190000.0",
-    "url": "https://e-licitatie.ro/pub/notices/adv-notices/view/100743839",
-    "match_reason": {
-      "cpv": [],
-      "keywords": [
-        "proiectare"
-      ]
-    },
-    "description": "Conform caiet de sarcini atasat",
-    "requirements": [
-      {
-        "name": "Conditii de participare",
-        "description": "Conform caiet de sarcini atasat\nOfertele vor fi transmise pe  adresa de mail:  spitalcostesti@yahoo.com"
-      },
-      {
-        "name": "Conditii contractuale",
-        "description": "conform caiet de sarcini"
-      },
-      {
-        "name": "Criteriul de atribuire",
-        "description": "Pretul cel mai scazut"
-      }
-    ],
-    "documents": [
-      {
-        "name": "CAIET SARCINI PANOURI.PDF",
-        "url": "https://e-licitatie.ro/pub/notices/adv-notices/view/100743839"
-      }
-    ],
-    "key": "SICAP (achizitie directa)::ADV1555300"
-  },
-  {
-    "source": "SICAP (anunt de participare)",
-    "id": "CN1097910",
-    "title": "Servicii de elaborare studiu de fezabilitate și studii de teren pentru obiectivul de investiții „Inel legătură a Municipiului Târgu Mureș, Zona Nord-Vest (Sâncraiu de Mureș - Sângeorgiu de Mureș) – Tronson 1 (Comuna Pănet – Municipiul Târgu Mureș)”",
-    "authority": "18955388 - ASOCIATIA ZONA METROPOLITANA TIRGU MURES",
-    "cpv": [
-      "79314000-8"
-    ],
-    "published": "2026-10-30T13:00:32+02:00",
-    "deadline": "2026-12-03T15:00:00+02:00",
-    "value": "3710000 RON",
-    "url": "https://e-licitatie.ro/pub/procedure/view/100335256/",
-    "match_reason": {
-      "cpv": [],
-      "keywords": [
-        "studiu de fezabilitate"
-      ]
-    },
-    "requirements": [
-      {
-        "name": "Pretul ofertei",
-        "description": "Componenta financiara",
-        "weight": 40.0
-      },
-      {
-        "name": "Demonstrarea unei metodologii adecvate de implementare a contractului, precum și o planificare adecvată a resurselor umane și a activităților",
-        "description": "Demonstrarea unei metodologii adecvate de implementare a contractului, precum și o planificare adecvată a resurselor umane și a activităților",
-        "weight": 30.0
-      },
-      {
-        "name": "Experiența deținută de Coordonatorul de proiect",
-        "description": "Experiența profesională deținută în poziția de Coordonator proiect și/sau Director proiect și/sau Manager proiect și/sau Șef echipă proiectare și/sau funcții similare, în cadrul unor contracte care au avut ca obiect elaborarea și/sau actualizarea și/sau revizuirea și/sau completarea documentațiilor tehnico-economice pentru investiții în infrastructura rutieră. Dacă experiența profesională demonstrată prin documentele justificative prezentate nu permite încadrarea într-unul dintre pragurile de punctare prevăzute pentru factorul de evaluare „Experiența experților-cheie”, oferta va fi considerată conformă, cu condiția îndeplinirii cerinței minime de experiență prevăzută la cap. 7, însă nu se va acorda punctaj pentru experiența suplimentară a expertului respectiv.",
-        "weight": 10.0
-      },
-      {
-        "name": "Experiența deținută de Proiectantul drumuri",
-        "description": "Experiența profesională deținută în poziția de Proiectant drumuri și/sau funcții similare în cadrul unor contracte care au avut ca obiect elaborarea și/sau actualizarea și/sau revizuirea și/sau completarea documentațiilor tehnico-economice pentru investiții în infrastructura rutieră. Dacă experiența profesională demonstrată prin documentele justificative prezentate nu permite încadrarea într-unul dintre pragurile de punctare prevăzute pentru factorul de evaluare „Experiența experților-cheie”, oferta va fi considerată conformă, cu condiția îndeplinirii cerinței minime de experiență prevăzută la cap. 7, însă nu se va acorda punctaj pentru experiența suplimentară a expertului respectiv.",
-        "weight": 10.0
-      },
-      {
-        "name": "Experiența deținută de Specialistul pentru procedura de evaluare a impactului asupra mediului",
-        "description": "Experiența profesională deținută în poziția de Specialist pentru procedura de evaluare a impactului asupra mediului și/sau funcții similare în cadrul unor contracte care au avut ca obiect elaborarea documentațiilor necesare procedurii de evaluare a impactului asupra mediului și/sau elaborarea studiilor și documentațiilor de mediu necesare promovării unor investiții. Dacă experiența profesională demonstrată prin documentele justificative prezentate nu permite încadrarea într-unul dintre pragurile de punctare prevăzute pentru factorul de evaluare „Experiența experților-cheie”, oferta va fi considerată conformă, cu condiția îndeplinirii cerinței minime de experiență prevăzută la cap. 7, însă nu se va acorda punctaj pentru experiența suplimentară a expertului respectiv.",
-        "weight": 10.0
-      }
-    ],
-    "documents": [],
-    "key": "SICAP (anunt de participare)::CN1097910"
-  },
-  {
-    "source": "SICAP (anunt de participare)",
-    "id": "CN1097907",
-    "title": "Proiectare şi execuţie de lucrări pentru proiectul de investiţie imobiliară „Realizare pavilioane noi, lucrări de intervenție și reabilitare rețele utilități în cazarma 1231 Caracal”",
-    "authority": "4332487 - MINISTERUL APARARII - U.M. 02517 CRAIOVA",
-    "cpv": [
-      "45000000-7"
-    ],
-    "published": "2026-10-30T13:00:31+02:00",
-    "deadline": "2026-12-07T15:00:00+02:00",
-    "value": "167869719,86 RON",
-    "url": "https://e-licitatie.ro/pub/procedure/view/100335255/",
-    "match_reason": {
-      "cpv": [],
-      "keywords": [
-        "proiectare"
-      ]
-    },
-    "requirements": [
-      {
-        "name": "Pretul ofertei",
-        "description": "Componenta financiara",
-        "weight": 40.0
-      },
-      {
-        "name": "EXPERIENŢA PROFESIONALĂ SPECIFICĂ A EXPERŢILOR-CHEIE AI ECHIPEI DE PROIECTARE",
-        "description": "numărul de contracte similare în care fiecare dintre cei 3 experţi-cheie ai echipei de proiectare a îndeplinit acelaşi rol ca în contractul ce urmează a fi atribuit",
-        "weight": 15.0
-      },
-      {
-        "name": "Durata suplimentară a perioadei de garanţie a lucrărilor",
-        "description": "Durata ofertată peste perioada minimă de garanţie prevăzută în caietul de sarcini",
-        "weight": 15.0
-      },
-      {
-        "name": "Durata de mentenanţă a echipamentelor şi instalaţiilor care necesită mentenanţă periodică",
-        "description": "Durata pe care ofertantul se angajează să asigure mentenanţa preventivă şi corectivă, în limita preţului ofertat",
-        "weight": 15.0
-      },
-      {
-        "name": "EXPERIENŢA PROFESIONALĂ SPECIFICĂ A EXPERŢILOR-CHEIE AI ECHIPEI DE EXECUȚIE",
-        "description": "numărul de contracte similare în care fiecare dintre cei 2 experţi-cheie ai echipei de execuție a îndeplinit acelaşi rol ca în contractul ce urmează a fi atribuit.",
-        "weight": 15.0
-      }
-    ],
-    "documents": [],
-    "key": "SICAP (anunt de participare)::CN1097907"
-  },
-  {
-    "source": "SICAP (anunt de participare)",
-    "id": "CN1097902",
-    "title": "ACORD CADRU - PROIECTARE SI ASISTENTA TEHNICA LUCRARI DE REABILITARE/SISTEMATIZARE/OPTIMIZARE SISTEM DISTRIBUTIE/DEVIERE RETEA DE DISTRIBUTIE GAZE NATURALE SI INFIINTARE DISTRIBUTII NOI GAZE NATURALE",
-    "authority": "RO23308833 - DISTRIGAZ SUD RETELE S.R.L.",
-    "cpv": [
-      "71322200-3"
-    ],
-    "published": "2026-10-30T13:00:18+02:00",
-    "deadline": "2026-12-07T15:00:00+02:00",
-    "value": "132751251 RON",
-    "url": "https://e-licitatie.ro/pub/procedure/view/100335245/",
-    "match_reason": {
-      "cpv": [],
-      "keywords": [
-        "proiectare"
-      ]
-    },
-    "requirements": [
-      {
-        "name": "Pretul ofertei",
-        "description": "Componenta financiara",
-        "weight": 40.0
-      },
-      {
-        "name": "Condițiile de mediu, securitate si sanatate in munca",
-        "description": "Componenta mediu/securitate si sanatate in munca",
-        "weight": 20.0
-      },
-      {
-        "name": "PERSONALUL UTILIZAT PENTRU REALIZAREA SERVICIILOR SI ORGANIZAREA ACESTUIA",
-        "description": "Componenta tehnica",
-        "weight": 30.0
-      },
-      {
-        "name": "Performanta in domeniul responsabilitatii sociale si sustenabilitatii",
-        "description": "Componenta sociala",
-        "weight": 5.0
-      },
-      {
-        "name": "Angajarea unei persoane aflata in somaj in ultimele 6 luni sau a unei persoane cu dizabilitati",
-        "description": "Componenta incluziune sociala",
-        "weight": 5.0
-      }
-    ],
-    "documents": [],
-    "key": "SICAP (anunt de participare)::CN1097902"
-  },
-  {
-    "source": "SICAP (anunt de participare)",
-    "id": "CN1097901",
-    "title": "Elaborare documentaţie tehnică pentru autorizarea executării lucrărilor (DTAC), proiect tehnic pentru execuţia lucrărilor (PT), asistență tehnică din partea proiectantului pe perioada executării lucrărilor și execuție lucrări pentru  obiectivele de investiții:\nLOT 1 - “MODERNIZARE STRADA VICAR HOSSZÚ LÁSZLÓ”\nLOT 2 - “MODERNIZARE STRADA PALTINULUI”",
-    "authority": "4230487 - MUNICIPIUL ORADEA",
-    "cpv": [
-      "45233140-2"
-    ],
-    "published": "2026-10-30T13:00:15+02:00",
-    "deadline": "2026-12-07T15:00:00+02:00",
-    "value": "3469877,09 RON",
-    "url": "https://e-licitatie.ro/pub/procedure/view/100335243/",
-    "match_reason": {
-      "cpv": [],
-      "keywords": [
-        "asistenta tehnica din partea proiectantului"
-      ]
-    },
-    "requirements": [
-      {
-        "name": "Pretul ofertei",
-        "description": "Componenta financiara",
-        "weight": 40.0
-      },
-      {
-        "name": "Garantia tehnica acordata lucrarilor, conform art. 21 din contract",
-        "description": "Componenta tehnica",
-        "weight": 20.0
-      },
-      {
-        "name": "Experienta profesională a persoanei nominalizate ca Manager de contract/Coordonator de contract – inginer constructor specializarea CFDP sau echivalent pentru persoanele juridice straine",
-        "description": "Componenta tehnica",
-        "weight": 20.0
-      },
-      {
-        "name": "Experienta profesionala a persoanei nominalizate ca Inginer Proiectant de drumuri – inginer constructor specializarea CFDP sau legislatiei echivalente din tara in care ofertantul este rezident",
-        "description": "Componenta tehnica",
-        "weight": 10.0
-      },
-      {
-        "name": "Experienta profesionala a persoanei nominalizate ca Inginer constructor drumuri – inginer constructor specializarea CFDP sau legislatiei echivalente din tara in care ofertantul este rezident",
-        "description": "Componenta tehnica",
-        "weight": 10.0
-      }
-    ],
-    "documents": [],
-    "key": "SICAP (anunt de participare)::CN1097901"
-  },
-  {
-    "source": "SICAP (anunt de participare)",
-    "id": "CN1097905",
-    "title": "Servicii de elaborare a proiectului tehnic si verificare tehnica a proiectului tehnic pentru obiectivul de investitii ,,Construire Casa Colectiei de Stiinte ale Naturii” Braila.",
-    "authority": "4205491 - U.A.T. JUDETUL BRAILA",
-    "cpv": [
-      "71322000-1"
-    ],
-    "published": "2026-10-30T13:00:14+02:00",
-    "deadline": "2026-12-07T15:00:00+02:00",
-    "value": "1666000 RON",
-    "url": "https://e-licitatie.ro/pub/procedure/view/100335242/",
-    "match_reason": {
-      "cpv": [
-        "71322000"
-      ],
-      "keywords": [
-        "proiectare"
-      ]
-    },
-    "requirements": [
-      {
-        "name": "Pretul ofertei",
-        "description": "Componenta financiara",
-        "weight": 40.0
-      },
-      {
-        "name": "Atribuțiile membrilor echipei în implementarea activităților contractului și, dacă este cazul, contribuția fiecărui membru al grupului de operatori economici, precum și distribuirea și interacțiunea sarcinilor și responsabilităților dintre ei",
-        "description": "Componentă tehnică",
-        "weight": 18.0
-      },
-      {
-        "name": "Experiența experților – cheie, concretizată în numărul de proiecte similare în care respectivii experți au îndeplinit același tip de activități ca cele pe care urmează să le îndeplinească în viitorul contract - Sef de proiect",
-        "description": "Componentă tehnică",
-        "weight": 10.0
-      },
-      {
-        "name": "Experiența experților cheie-concretizată în numărul de proiecte similare în care respectivii experți au îndeplinit același tip de activități ca cele pe care urmează să le îndeplinească în viitorul contract - Arhitect cu drept de semnatura",
-        "description": "Componentă tehnică",
-        "weight": 8.0
-      },
-      {
-        "name": "Experiența experților cheie -concretizată în numărul de proiecte similare în care respectivii experți au îndeplinit același tip de activități ca cele pe care urmează să le îndeplinească în viitorul contract - Inginer Proiectant de structuri",
-        "description": "Componentă tehnică",
-        "weight": 6.0
-      },
-      {
-        "name": "Gradul de adecvare al planului de lucru propus – încadrarea în timp, succesiunea logică și cronologică a activităților, durata activităților propuse - pentru realizarea activităților în cadrul Contractului prin raportare la metodologia prezentată în ofertă",
-        "description": "Componenta tehnica",
-        "weight": 18.0
-      }
-    ],
-    "documents": [],
-    "key": "SICAP (anunt de participare)::CN1097905"
-  },
-  {
-    "source": "SICAP (anunt de participare)",
-    "id": "CN1097915",
-    "title": "Servicii de proiectare, asistență tehnică și execuție de lucrări în cadrul obiectivului de investiții Reabilitare străzi din municipiul Baia Mare, ca urmare a derulării Proiectului Regional de Dezvoltare a Infrastructurii de Apă și Apă Uzată – CARTIER FERNEZIU, CARTIER GRIVIȚA, ORAȘUL VECHI.",
-    "authority": "3627692 - MUNICIPIUL BAIA MARE",
-    "cpv": [
-      "45233142-6"
-    ],
-    "published": "2026-10-30T13:00:04+02:00",
-    "deadline": "2026-12-08T15:00:00+02:00",
-    "value": "33173682,1 RON",
-    "url": "https://e-licitatie.ro/pub/procedure/view/100335236/",
-    "match_reason": {
-      "cpv": [],
-      "keywords": [
-        "proiectare"
-      ]
-    },
-    "requirements": [
-      {
-        "name": "Pretul ofertei",
-        "description": "Componenta financiara",
-        "weight": 50.0
-      },
-      {
-        "name": "2. Experienţa profesională a Experților cheie",
-        "description": "Componentă tehnică",
-        "weight": 30.0
-      },
-      {
-        "name": "3. Durata de garanție acordată lucrărilor",
-        "description": "Componentă tehnică",
-        "weight": 20.0
-      }
-    ],
-    "documents": [],
-    "key": "SICAP (anunt de participare)::CN1097915"
-  },
-  {
-    "source": "SICAP (anunt de participare)",
-    "id": "SCN1181594",
-    "title": "Servicii de elaborare a documentațiilor tehnico-economice pentru obiectivul de investiții „De la Epoca Bronzului la comunitatea contemporană – conservarea și valorificarea sitului arheologic Otomani, comuna Sălacea, județul Bihor”, Cod SMIS: 365475",
-    "authority": "4784300 - Comuna Salacea",
-    "cpv": [
-      "71322000-1"
-    ],
-    "published": "2026-10-30T12:50:31+02:00",
-    "deadline": "2026-11-16T15:00:00+02:00",
-    "value": "296000 RON",
-    "url": "https://e-licitatie.ro/pub/procedure/view/100335232/",
-    "match_reason": {
-      "cpv": [
-        "71322000"
-      ],
-      "keywords": [
-        "proiectare"
-      ]
-    },
-    "requirements": [
-      {
-        "name": "Pretul ofertei",
-        "description": "Componenta financiara",
-        "weight": 40.0
-      },
-      {
-        "name": "Experiența profesională specifică a șefului de proiect",
-        "description": "Se evaluează experiența profesională specifică a expertului-cheie propus pentru poziția de șef de proiect / coordonator al echipei de proiectare, demonstrată prin participarea efectivă la activități de coordonare și/sau elaborare și/sau actualizare și/sau revizuire și/sau completare a documentațiilor tehnico-economice, indiferent de fază (SF, DALI, DTAC/DTAD, PT, DE sau documentații echivalente), aferente unor obiective/lucrări situate în zona unui sit arheologic și/sau a unui centru istoric și/sau a unui monument istoric.",
-        "weight": 15.0
-      },
-      {
-        "name": "Experienta profesională specifică a arhitectului",
-        "description": "Se evaluează experiența specifică a arhitectului nominalizat în ofertă, demonstrată prin participarea efectivă la elaborarea și/sau actualizarea și/sau revizuirea și/sau completarea documentațiilor tehnico-economice de arhitectură, indiferent de fază, aferente unor obiective/lucrări situate în zona unui sit arheologic și/sau a unui centru istoric și/sau a unui monument istoric.\nSe acceptă documente justificative echivalente din care să rezulte obiectivul, faza documentației și rolul efectiv al arhitectului.\nFiecare proiect se punctează o singură dată.\nCerința privind dreptul de semnătură al arhitectului este obligatorie și nu constituie element de punctare suplimentară.\nLipsa experienței specifice punctabile nu conduce la respingerea ofertei dacă sunt îndeplinite cerințele minime prevăzute în Caietul de sarcini.",
-        "weight": 5.0
-      },
-      {
-        "name": "Planificarea și organizarea activităților de proiectare",
-        "description": "Pentru subfactorii „Planificarea și corelarea activităților de proiectare” și „Organizarea și alocarea resurselor umane” se acordă exclusiv 0, 7 sau 15 puncte, iar pentru „Identificarea și gestionarea riscurilor” se acordă exclusiv 0, 5 sau 10 puncte, în funcție de nivelul demonstrat integral.\n\nNu se acordă punctaje intermediare. Respectarea cerințelor minime din Caietul de sarcini nu generează punctaj suplimentar.\n\nMăsurile propuse pentru punctare trebuie să fie concrete, aplicabile și verificabile pe parcursul executării contractului, constituind angajamente ale ofertantului.\n\nObținerea a 0 puncte pentru un subfactor nu determină respingerea ofertei, dacă sunt îndeplinite toate cerințele minime obligatorii. Neîndeplinirea acestora se analizează separat, la verificarea conformității propunerii tehnice.",
-        "weight": 40.0
-      }
-    ],
-    "documents": [],
-    "key": "SICAP (anunt de participare)::SCN1181594"
-  },
-  {
-    "source": "SICAP (achizitie directa)",
-    "id": "ADV1555292",
-    "title": "Achiziție proiecte tehnice pentru sistemele de detecție, semnalizare și avertizare incendiu pentru obiectivele din cadrul CSS “Revis” Hîrlău",
-    "authority": "9899076 Directia Generala de Asistenta Sociala si Protectia Copilului Iasi",
-    "cpv": [
-      "71321000-4"
-    ],
-    "published": "2026-10-30T12:40:03+02:00",
-    "deadline": "2026-11-05T13:00:00+02:00",
-    "value": "44628.1",
-    "url": "https://e-licitatie.ro/pub/notices/adv-notices/view/100743830",
-    "match_reason": {
-      "cpv": [
-        "71321000"
-      ],
-      "keywords": [
-        "proiectare"
-      ]
-    },
-    "description": "Achiziție proiecte tehnice pentru sistemele de detecție, semnalizare și avertizare incendiu pentru obiectivele din cadrul CSS “Revis” Hîrlău, conform Scrisorii de intentie nr. 51898/30.10.2026 postată pe siteul DGASPC Iasi la adresa www.dasiasi.ro/Anunturi/Anunturi de intentie pentru cumparari directe.",
-    "requirements": [
-      {
-        "name": "Conditii de participare",
-        "description": "Achiziție proiecte tehnice pentru sistemele de detecție, semnalizare și avertizare incendiu pentru obiectivele din cadrul CSS “Revis” Hîrlău, conform Scrisorii de intentie nr. 51898/30.10.2026 postată pe siteul DGASPC Iasi la adresa www.dasiasi.ro/Anunturi/Anunturi de intentie pentru cumparari directe."
-      },
-      {
-        "name": "Conditii contractuale",
-        "description": "Achiziție proiecte tehnice pentru sistemele de detecție, semnalizare și avertizare incendiu pentru obiectivele din cadrul CSS “Revis” Hîrlău, conform Scrisorii de intentie nr. 51898/30.10.2026 postată pe siteul DGASPC Iasi la adresa www.dasiasi.ro/Anunturi/Anunturi de intentie pentru cumparari directe."
-      },
-      {
-        "name": "Criteriul de atribuire",
-        "description": "preţul cel mai scăzut, raportat la valoarea în lei fără TVA a fiecărui lot în parte."
-      }
-    ],
-    "documents": [
-      {
-        "name": "Scrisoare de intentie proiecte tehnice incendiu Hirlau.pdf",
-        "url": "https://e-licitatie.ro/pub/notices/adv-notices/view/100743830"
-      }
-    ],
-    "key": "SICAP (achizitie directa)::ADV1555292"
-  },
-  {
-    "source": "SICAP (anunt de participare)",
-    "id": "SCN1181593",
-    "title": "Servicii de proiectare -  Elaborarea studiului de fezabilitate  pentru: \"Reducerea riscului la inundații in BH Buzău aval de acumularea Siriu \"",
-    "authority": "23706189 - Administratia Bazinala de Apa Buzau Ialomita",
-    "cpv": [
-      "71322000-1"
-    ],
-    "published": "2026-10-30T12:35:10+02:00",
-    "deadline": "2026-11-16T15:00:00+02:00",
-    "value": "695041,32 RON",
-    "url": "https://e-licitatie.ro/pub/procedure/view/100335231/",
-    "match_reason": {
-      "cpv": [
-        "71322000"
-      ],
-      "keywords": [
-        "proiectare"
-      ]
-    },
-    "requirements": [
-      {
-        "name": "Pretul ofertei",
-        "description": "Componenta financiara",
-        "weight": 40.0
-      },
-      {
-        "name": "2. Șef de proiect",
-        "description": "Descriere: Operatorii economici au obligația de a nominaliza un șef de proiect, absolvent cu studii superioare cu diploma de licența sau echivalent în domeniul construcții hidrotehnice, cu experiență profesională specifică ca șef de proiect in care a derulat activități de coordonare echipe multidisciplinare (proiectare-SF, PT+CS, DE, elaborare studii, strategii/planuri), în cel puțin un proiect similar (indiferent de faza de proiectare), în care a prestat aceleași tip de activități pe care urmează să le îndeplinească în acest contract.",
-        "weight": 20.0
-      },
-      {
-        "name": "3. Inginerul proiectant de construcții hidrotehnice",
-        "description": "Descriere:\nInginer proiectant de construcții hidrotehnice, absolvent cu studii superioare cu diploma de licență sau echivalent  în domeniul tehnic al construcțiilor, specializarea construcții hidrotehnice, cu experiență în proiectarea soluțiilor hidrotehnice de tip „infrastructura verde” și experiență profesională specifică, ca inginer proiectant de construcții hidrotehnice în cel puțin un proiect similar (indiferent de faza de proiectare), în care a prestat aceleași tip de activități pe care urmează să le îndeplinească în acest contract.",
-        "weight": 20.0
-      },
-      {
-        "name": "Raționament utilizat în evaluarea conținutului propunerii tehnice",
-        "description": "Raționament utilizat în evaluarea conținutului propunerii tehnice",
-        "weight": 20.0
-      }
-    ],
-    "documents": [],
-    "key": "SICAP (anunt de participare)::SCN1181593"
-  },
-  {
-    "source": "SICAP (achizitie directa)",
-    "id": "ADV1555257",
-    "title": ",,Servicii de proiectare pentru obiectivul: „Anveloparea clădirii în care funcționează Grădinița cu Program Prelungit nr. 28 și Creșa nr.10 (aflate pe str. Retezat nr.1) arondate liceului Vlad Țepeș, Timișoara” faza DTAC si PT+AT+ASI",
-    "authority": "45858102 ADMINISTRATIA PENTRU SANATATE SI EDUCATIE A MUNICIPIULUI TIMISOARA",
-    "cpv": [
-      "71322000-1"
-    ],
-    "published": "2026-10-30T10:39:11+02:00",
-    "deadline": "2026-11-05T23:59:00+02:00",
-    "value": "250000.0",
-    "url": "https://e-licitatie.ro/pub/notices/adv-notices/view/100743722",
-    "match_reason": {
-      "cpv": [
-        "71322000"
-      ],
-      "keywords": [
-        "proiectare"
-      ]
-    },
-    "description": "Prin prezenta achiziție publică se dorește încheierea unui contract pentru Servicii de proiectare pentru obiectivul: „Anveloparea clădirii în care funcționează Grădinița cu Program Prelungit nr. 28 și Creșa nr.10 (aflate pe str. Retezat nr.1) arondate liceului Vlad Țepeș, Timișoara” faza DTAC si PT+AT+ASI  în conformitate cu documentaţia de atribuire și a documentelor faza DALI atașate. Atribuirea contractului de achizitie publică se va face prin achiziţie directă, conform prevederilor art. 7 alin. (5) și alin. (7) din Legea nr. 98/2016 privind achizițiile publice.",
-    "requirements": [
-      {
-        "name": "Conditii de participare",
-        "description": "Ofertanții vor fi înregistrați în catalogul electronic SEAP. Se vor respecta cerințele impuse prin Invitația nr. ASEMT2026-002871 din 29.10.2026. Operatorii economici vor publica în SEAP pachetul de servicii ofertat, înainte de data limită de depunere a ofertelor. Denumirea pachetului de servicii va coține obligatoriu numărul anunțului publicitar (ex: ADV.....). Se vor oferta toate serviciile solicitate conform documentației de atribuire atașate. Ofertele care nu satisfac in mod corespunzator cerintele documentatiei de atribuire, sunt considerate neconforme, în conformitate cu prevederile art. 215 alin (5) din Legea nr.98/2016 privind achizitiile publice."
-      },
-      {
-        "name": "Conditii contractuale",
-        "description": "Conform draft contract atașat"
-      },
-      {
-        "name": "Criteriul de atribuire",
-        "description": "Oferta câștigătoare va fi stabilită conform criteriului de atribuire „cel mai bun raport calitate-preţ”, în conformitate cu prevederile art. 187 alin. (3), lit. a) din Legea nr. 98/2016 actualizată și art. 32 din HG 395/2016 cu modificările și completările ulteroioare. Algoritmul de calcul și modul de acordare a punctajului sunt prezentate în cadrul documentației de atribuire atașate. Ofertantul care are cel mai mare punctaj total va fi declarat câștigător. În cazul în care două sau mai multe oferte sunt clasate pe primul loc, cu punctaje egale, departajarea se va realiza prin compararea punctajului obținut la factorii de evaluare, în ordinea descrescătoare a ponderilor acestora. În situația în care egalitatea privește factorii de evaluare cu aceeași pondere, departajarea se va realiza conform precizărilor din Anexa Caietului de sarcini."
-      }
-    ],
-    "documents": [
-      {
-        "name": "Documentatie atribuire+Documente DALI_compressed.pdf",
-        "url": "https://e-licitatie.ro/pub/notices/adv-notices/view/100743722"
-      }
-    ],
-    "key": "SICAP (achizitie directa)::ADV1555257"
-  },
-  {
-    "source": "SICAP (achizitie directa)",
-    "id": "ADV1555254",
-    "title": "Sistem antiefracție, sistem control acces si extindere sistem supraveghere video pentru judecatoria Huedin, inclusiv servicii de proiectare, avizare și punere în funcțiune",
-    "authority": "4565300 TRIBUNALUL CLUJ",
-    "cpv": [
-      "35120000-1"
-    ],
-    "published": "2026-10-30T10:33:08+02:00",
-    "deadline": "2026-11-06T15:00:00+02:00",
-    "value": "49586.76",
-    "url": "https://e-licitatie.ro/pub/notices/adv-notices/view/100743782",
-    "match_reason": {
-      "cpv": [],
-      "keywords": [
-        "proiectare"
-      ]
-    },
-    "description": "Sistem antiefracție, sistem control acces si extindere sistem supraveghere video pentru judecatoria Huedin, inclusiv servicii de proiectare, avizare și punere în funcțiune, compus din următoarele: LOT 1. Sistem supraveghere video Judecătoria Huedin – EXTINDERE LOT 2. Sistem antiefracție Judecătoria Huedin LOT 3. Sistem control acces Judecătoria Huedin",
-    "requirements": [
-      {
-        "name": "Conditii de participare",
-        "description": "cf documentatiei atasate"
-      },
-      {
-        "name": "Conditii contractuale",
-        "description": "cf documentatiei atasate"
-      },
-      {
-        "name": "Criteriul de atribuire",
-        "description": "pretul cel mai scazut, raportat la valoarea cumulata a celor 3 loturi"
-      }
-    ],
-    "documents": [
-      {
-        "name": "TRCJ_Solicitare oferta_documentatie atribuire_sisteme judecatoria Huedin.pdf",
-        "url": "https://e-licitatie.ro/pub/notices/adv-notices/view/100743782"
-      }
-    ],
-    "key": "SICAP (achizitie directa)::ADV1555254"
-  },
-  {
-    "source": "SICAP (anunt de participare)",
-    "id": "SCN1181576",
-    "title": "Execuție lucrări la obiectivul de investiție „Reabilitarea și modernizarea parcului `Libertății` și dezafectare roată agrement din municipiul Onești, județul Bacău” Cod SMIS 349635",
-    "authority": "4353250 - MUNICIPIUL ONESTI",
-    "cpv": [
-      "45112711-2"
-    ],
-    "published": "2026-10-30T08:44:04+02:00",
-    "deadline": "2026-11-18T15:00:00+02:00",
-    "value": "17020211,86 RON",
-    "url": "https://e-licitatie.ro/pub/procedure/view/100335212/",
-    "match_reason": {
-      "cpv": [],
-      "keywords": [
-        "arhitectura"
-      ]
-    },
-    "requirements": [
-      {
-        "name": "Pretul ofertei",
-        "description": "Componenta financiara",
-        "weight": 40.0
-      },
-      {
-        "name": "Perioada de garanție acordată lucrărilor",
-        "description": "Componenta tehnica",
-        "weight": 30.0
-      },
-      {
-        "name": "Experiență personal expert cheie manager de proiect/manager de contract/sau echivalent",
-        "description": "Componenta tehnica",
-        "weight": 10.0
-      },
-      {
-        "name": "Experienţă personal expert cheie şef de şantier",
-        "description": "Componenta tehnica",
-        "weight": 10.0
-      },
-      {
-        "name": "Experiență personal expert cheie inginer instalații electrice",
-        "description": "Componenta tehnica",
-        "weight": 10.0
-      }
-    ],
-    "documents": [],
-    "key": "SICAP (anunt de participare)::SCN1181576"
   },
   {
     "source": "SICAP (anunt de participare)",
