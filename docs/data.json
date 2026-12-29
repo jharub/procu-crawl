@@ -1,5 +1,88 @@
 [
   {
+    "source": "SICAP (anunt de participare)",
+    "id": "SCN1183561",
+    "title": "Servicii de revizuire a documentației tehnice fazele D.T.A.C, P.T.  și asistență tehnică pentru obiectivul de investiții „Demolarea corpurilor C2, C6, C7, C8, construirea, împrejmuirea și branșarea unei structuri de îngrijire paliativă în cadrul Spitalului Orășenesc „Dr. Valer Russu” Luduș”",
+    "authority": "4323543 - SPITALUL ORASENESC \"DR. VALER RUSSU\" LUDUS",
+    "cpv": [
+      "71322000-1"
+    ],
+    "published": "2026-12-29T17:08:42+02:00",
+    "deadline": "2027-01-28T15:00:00+02:00",
+    "value": "477000 RON",
+    "url": "https://e-licitatie.ro/pub/procedure/view/100339184/",
+    "match_reason": {
+      "cpv": [
+        "71322000"
+      ],
+      "keywords": [
+        "proiectare"
+      ]
+    },
+    "requirements": [
+      {
+        "name": "Pretul ofertei",
+        "description": "Componenta financiara",
+        "weight": 40.0
+      },
+      {
+        "name": "Experiența profesională specifică pentru Manager de contract/Proiect",
+        "description": "Descriere: Componenta calitativă. Experiența similară a experților cheie implicați în prestarea serviciilor:\n1. arhitect\n2. inginer proiectant specialist construcții civile, industriale și agricole\n3. inginer proiectant specialist rețele electrice\n4. inginer proiectant specialist rețele termice și sanitare\n5. Inginer proiectant specialist  CFDP",
+        "weight": 60.0
+      }
+    ],
+    "documents": [],
+    "key": "SICAP (anunt de participare)::SCN1183561"
+  },
+  {
+    "source": "SICAP (anunt de participare)",
+    "id": "SCN1183560",
+    "title": "Servicii de proiectare și execuție lucrări pentru obiectivul „EFICIENTIZARE ENERGETICĂ LOT 1 – CENTRU – BLOCURI PM1, PM2, PM3, PM8, VILE JUDECĂTORIE, ORAȘUL BUFTEA, JUDEȚUL ILFOV”",
+    "authority": "4434029 - Primaria Orasului Buftea",
+    "cpv": [
+      "45321000-3"
+    ],
+    "published": "2026-12-29T16:27:33+02:00",
+    "deadline": "2027-01-25T15:00:00+02:00",
+    "value": "21967127,1 RON",
+    "url": "https://e-licitatie.ro/pub/procedure/view/100339183/",
+    "match_reason": {
+      "cpv": [],
+      "keywords": [
+        "proiectare"
+      ]
+    },
+    "requirements": [
+      {
+        "name": "Pretul ofertei",
+        "description": "Componenta financiara",
+        "weight": 80.0
+      },
+      {
+        "name": "2. Experiența specifică a managerului de proiect\nDescriere criteriu: componenta tehnică",
+        "description": "componenta tehnică",
+        "weight": 5.0
+      },
+      {
+        "name": "3. Perioada de garanție suplimentară a lucrărilor\nDescriere criteriu: componenta tehnică",
+        "description": "componenta tehnică",
+        "weight": 5.0
+      },
+      {
+        "name": "4. Gestionarea deșeurilor de pe șantier\nDescriere criteriu: componenta tehnică",
+        "description": "componenta tehnică",
+        "weight": 5.0
+      },
+      {
+        "name": "5. Planul de management al calității lucrărilor executate\nDescriere criteriu: componenta tehnică",
+        "description": "Componenta tehnica",
+        "weight": 5.0
+      }
+    ],
+    "documents": [],
+    "key": "SICAP (anunt de participare)::SCN1183560"
+  },
+  {
     "source": "SICAP (achizitie directa)",
     "id": "ADV1562387",
     "title": "Serviciu de consultanță,dirigenție de șantier și supraveghere lucrări la obiectivul de investiții, cod proiect 2009-C/I 1715, cazarma 1715 Focșani",
