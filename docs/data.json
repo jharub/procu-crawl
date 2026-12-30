@@ -1,5 +1,169 @@
 [
   {
+    "source": "SICAP (achizitie directa)",
+    "id": "ADV1562435",
+    "title": "SERVICIUL DE EVALUARE TEHNICA PENTRU STATII DE SPALARE AUTOBUZE, TROLEIBUZE SI TRAMVAIE",
+    "authority": "1589886 Societatea de Transport Bucuresti STB SA – Societate în Insolvență/ In Insolvency/ en Procedure Collective",
+    "cpv": [
+      "71319000-7"
+    ],
+    "published": "2026-12-30T17:17:53+02:00",
+    "deadline": "2027-01-05T23:59:00+02:00",
+    "value": "200000.0",
+    "url": "https://e-licitatie.ro/pub/notices/adv-notices/view/100752811",
+    "match_reason": {
+      "cpv": [
+        "71319000"
+      ],
+      "keywords": []
+    },
+    "description": "Societatea de Transport Bucuresti STB S.A. intentioneaza achizitionarea cf. Art. 12 din Legea 99/2016 de de ” SERVICIUL DE EVALUARE TEHNICA PENTRU STATII DE SPALARE AUTOBUZE, TROLEIBUZE SI TRAMVAIE \", conform documentatiei atasate.",
+    "requirements": [
+      {
+        "name": "Conditii de participare",
+        "description": "Conform prevederilor din documentatia atasata"
+      },
+      {
+        "name": "Conditii contractuale",
+        "description": "Achizitia se va finaliza prin contract, avand la baza oferta desemnata castigatoare si conditiile din documentatia atasata"
+      },
+      {
+        "name": "Criteriul de atribuire",
+        "description": "Pretul cel mai scazut"
+      }
+    ],
+    "documents": [
+      {
+        "name": "170942 - SVA 447 - Servicii Evaluare tehnica Statii de spalare .pdf",
+        "url": "https://e-licitatie.ro/pub/notices/adv-notices/view/100752811"
+      }
+    ],
+    "key": "SICAP (achizitie directa)::ADV1562435"
+  },
+  {
+    "source": "SICAP (anunt de participare)",
+    "id": "SCN1183603",
+    "title": "AHE Pîngărați. Servicii de expertiza si proiect tehnic de executie pentru efectuarea lucrarilor de remediere a grinzii de beton, cale rulare și sistem de prindere - platforma aval CHE Pangarati",
+    "authority": "RO 13267213 - SPEEH HIDROELECTRICA SA",
+    "cpv": [
+      "71242000-6"
+    ],
+    "published": "2026-12-30T17:06:39+02:00",
+    "deadline": "2027-01-26T15:00:00+02:00",
+    "value": "84000 RON",
+    "url": "https://e-licitatie.ro/pub/procedure/view/100339295/",
+    "match_reason": {
+      "cpv": [
+        "71242000"
+      ],
+      "keywords": [
+        "proiectare"
+      ]
+    },
+    "requirements": [
+      {
+        "name": "Pretul ofertei",
+        "description": "Componenta financiara",
+        "weight": 40.0
+      },
+      {
+        "name": "Experiența experților-cheie, concretizată în numărul de proiecte similare",
+        "description": "Prin proiecte similare se intelege intocmire de proiecte tehnice, expertize tehnice si DALI-uri pentru lucrari hidrotehnice.",
+        "weight": 60.0
+      }
+    ],
+    "documents": [],
+    "key": "SICAP (anunt de participare)::SCN1183603"
+  },
+  {
+    "source": "SICAP (anunt de participare)",
+    "id": "SCN1183597",
+    "title": "Servicii pentru realizarea studiilor, expertizelor tehnice și documentațiilor de specialitate, precum și pentru verificarea tehnică a documentațiilor tehnico-economice, faza DALI",
+    "authority": "1589886 - Societatea de Transport Bucuresti STB SA – Societate în Insolvență/ In Insolvency/ en Procedure Collective",
+    "cpv": [
+      "71319000-7"
+    ],
+    "published": "2026-12-30T16:14:44+02:00",
+    "deadline": "2027-01-29T15:00:00+02:00",
+    "value": "645190 RON",
+    "url": "https://e-licitatie.ro/pub/procedure/view/100339286/",
+    "match_reason": {
+      "cpv": [
+        "71319000"
+      ],
+      "keywords": [
+        "dali"
+      ]
+    },
+    "requirements": [
+      {
+        "name": "Pretul ofertei",
+        "description": "Componenta financiara",
+        "weight": 40.0
+      },
+      {
+        "name": "1. Abordarea propusă pentru implementarea contractului",
+        "description": "Ofertantul va prezenta in propunerea tehnica abordarea propusă conform caietului de sarcini, cap. 5.1.MODUL DE PREZENTARE AL OFERTEI pct a).",
+        "weight": 20.0
+      },
+      {
+        "name": "2. Încadrarea în timp, succesiunea şi durata activităților propuse",
+        "description": "Ofertantul va prezenta încadrarea în timp, succesiunea şi durata activităților propuse conform caietului de sarcini, cap. 5.1.MODUL DE PREZENTARE AL OFERTEI pct b).",
+        "weight": 20.0
+      },
+      {
+        "name": "3. Atribuţiile membrilor echipei în implementarea activităţilor precum şi distribuirea şi interacţiunea sarcinilor şi responsabilităţilor dintre ei",
+        "description": "Ofertantul va prezenta atribuţiile membrilor echipei prestatorului implicat în implementarea activităţilor precum şi distribuirea şi interacţiunea sarcinilor şi responsabilităţilor dintre ei conform caietului de sarcini, cap. 5.1.MODUL DE PREZENTARE AL OFERTEI pct b) și c)",
+        "weight": 20.0
+      }
+    ],
+    "documents": [],
+    "key": "SICAP (anunt de participare)::SCN1183597"
+  },
+  {
+    "source": "SICAP (achizitie directa)",
+    "id": "ADV1562428",
+    "title": "Servicii de proiectare pentru obținerea autorizației de securitate la incendiu pentru ansamblul imobilelor C1, C2, C3 din Agenția Brăila",
+    "authority": "RO 361684 Banca Nationala a Romaniei",
+    "cpv": [
+      "71322000-1"
+    ],
+    "published": "2026-12-30T15:51:08+02:00",
+    "deadline": "2027-01-22T12:00:00+02:00",
+    "value": "205905.0",
+    "url": "https://e-licitatie.ro/pub/notices/adv-notices/view/100752804",
+    "match_reason": {
+      "cpv": [
+        "71322000"
+      ],
+      "keywords": [
+        "proiectare"
+      ]
+    },
+    "description": "Servicii de proiectare pentru obținerea autorizației de securitate la incendiu pentru ansamblul imobilelor C1, C2, C3 din Agenția Brăila, conform specificațiilor din caietul de sarcini",
+    "requirements": [
+      {
+        "name": "Conditii de participare",
+        "description": "Limba de redactare a ofertei: limba română\nOferta va cuprinde propunerea financiară, propunerea tehnică și documentele ce însoțesc oferta.\nPROPUNEREA FINANCIARĂ\nSe vor completa și prezenta documentele indicate în documentația de atribuire – Instrucțiuni către ofertanți\nPropunerea  financiară are caracter ferm și obligatoriu din punctul de vedere al conținutului pe toată perioada de valabilitate a ofertei/durata contractului.\nPropunerea financiară va cuprinde toate cheltuielile legate de îndeplinirea contractului.\nPrețurile ofertate vor fi exprimate în lei fără TVA, cu precizarea valorii TVA si a celei cu TVA inclus, la doua zecimale. Informații suplimentare se regăsesc în documentația de atribuire.\nOfertele care depășesc valoarea estimată vor fi respinse.\nPROPUNEREA TEHNICĂ\nSe vor completa și prezenta documentele indicate în documentația de atribuire – Instrucțiuni către ofertanți\nPropunerea tehnică va conține Formularul propunere tehnică (cu anexe) și va fi elaborată astfel încât să rezulte că ofertantul corespunde și își asumă în totalitate cerințele caietului de sarcini, iar prestarea serviciilor ofertate se va face cu respectarea integrală a prevederilor legislației și a normelor în vigoare.\nDOCUMENTE CE INSOȚESC OFERTA – conform precizărilor din documentația de atribuire\nOferta are caracter ferm și obligatoriu pe toata perioada de valabilitate a ofertei.\nDurata de valabilitate a ofertei: min. 3 luni de la data limită de depunere a ofertelor."
+      },
+      {
+        "name": "Conditii contractuale",
+        "description": "Durata contractului: 24 luni. \nDetalii suplimentare se regăsesc în Documentația de achiziție."
+      },
+      {
+        "name": "Criteriul de atribuire",
+        "description": "Criteriu de atribuire:  prețul cel mai scăzut \nEVALUAREA OFERTELOR\nComisia de evaluare va întocmi mai întâi clasamentul (prin ordonarea descrescătoare a punctajelor obținute, oferta clasată pe primul loc fiind oferta cu cel mai mare punctaj) și va verifica doar oferta clasată pe primul loc. \nDacă oferta clasată pe primul loc este admisibilă, comisia de evaluare va proceda la atribuirea achiziției, iar celelalte oferte nu vor mai fi analizate, urmând a fi declarate ”oferte participante”. \nDacă oferta clasată pe primul loc nu este admisibilă, comisia de evaluare va reface clasamentul fără a lua în considerare oferta respinsă și va verifica doar oferta clasată pe primul loc. Această regulă se aplică până când una dintre oferte este declarată admisibilă sau toate ofertele sunt declarate inadmisibile."
+      }
+    ],
+    "documents": [
+      {
+        "name": "Documentatia de atribuire-semnat.7z.p7m",
+        "url": "https://e-licitatie.ro/pub/notices/adv-notices/view/100752804"
+      }
+    ],
+    "key": "SICAP (achizitie directa)::ADV1562428"
+  },
+  {
     "source": "SICAP (anunt de participare)",
     "id": "SCN1183590",
     "title": "Creșterea rezilienței urbane și dezvoltării infrastructurii verzi în Municipiul Gheorgheni prin reabilitarea și modernizarea Grădinii Csíky – Execuție lucrări",
