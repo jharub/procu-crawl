@@ -1,5 +1,418 @@
 [
   {
+    "source": "SICAP (anunt de participare)",
+    "id": "SCN1183644",
+    "title": "Proiectare și execuție de lucrări în cadrul Proiectului: Înființare centru de creativitate și inovare Robotics Hub prin consolidarea, reabilitarea și punerea în valoare a obiectivelor: C4 – Stația Ventilatoare Centru, C12 – Casa Mașinii la skip nou și C18 – Puțul nou cu skip, aflate în perimetrul Ansamblului Exploatarea Minieră Petrila",
+    "authority": "4374474 - JUDETUL HUNEDOARA",
+    "cpv": [
+      "45454100-5"
+    ],
+    "published": "2026-12-31T13:32:12+02:00",
+    "deadline": "2027-01-25T15:00:00+02:00",
+    "value": "12485451,09 RON",
+    "url": "https://e-licitatie.ro/pub/procedure/view/100339370/",
+    "match_reason": {
+      "cpv": [],
+      "keywords": [
+        "proiectare"
+      ]
+    },
+    "requirements": [
+      {
+        "name": "Pretul ofertei",
+        "description": "Componenta financiara",
+        "weight": 40.0
+      },
+      {
+        "name": "Demonstrarea unei metodologii corespunzătoare de realizare a lucrărilor la parametrii calitativi solicitați (Planul de management al calității lucrărilor executate)",
+        "description": "În conformitate cu Anexa detaliere factori de evaluare",
+        "weight": 20.0
+      },
+      {
+        "name": "Gradul de adecvare al Programului de execuție al întregului contract (proiectare și execuție lucrări)",
+        "description": "În conformitate cu Anexa detaliere factori de evaluare",
+        "weight": 20.0
+      },
+      {
+        "name": "4.\tExperienta profesionala specifica  echipa experti",
+        "description": "În conformitate cu Anexa detaliere factori de evaluare",
+        "weight": 20.0
+      }
+    ],
+    "documents": [],
+    "key": "SICAP (anunt de participare)::SCN1183644"
+  },
+  {
+    "source": "SICAP (anunt de participare)",
+    "id": "CN1099541",
+    "title": "Acord - Cadru Lucrari de  Regenerare Urbana de pe raza Sectorului 2 a municipiului Bucuresti”",
+    "authority": "4204038 - Sectorul 2 al Municipiului Bucuresti",
+    "cpv": [
+      "45112710-5"
+    ],
+    "published": "2026-12-31T13:11:28+02:00",
+    "deadline": "2027-02-08T15:00:00+02:00",
+    "value": "1468847784,35 RON",
+    "url": "https://e-licitatie.ro/pub/procedure/view/100339363/",
+    "match_reason": {
+      "cpv": [],
+      "keywords": [
+        "arhitectura"
+      ]
+    },
+    "requirements": [
+      {
+        "name": "Pretul ofertei",
+        "description": "Componenta financiara",
+        "weight": 65.0
+      },
+      {
+        "name": "FACTORUL F2  Metodologia de implementare și planificarea resurselor și activităților\nSubfactorul F2.1 – Planificarea integrată și corelarea activităților – 5 puncte\nSubfactorul F2.2 – Planificarea și corelarea resurselor – 5 puncte\nSubfactorul F2.3 – Monitorizarea progresului și gestionarea riscurilor – 5 puncte\nSubfactorul F2.4 – Controlul calității, trasabilitatea și măsurile corective – 5 punct",
+        "description": "Prin acest factor se evaluează avantajele operaționale suplimentare oferite de metodologia propusă pentru executarea lucrărilor, organizarea activităților în amplasamente multiple, planificarea și mobilizarea resurselor, controlul progresului fizic și gestionarea riscurilor de execuție.\nMetodologia va fi elaborată prin raportare la activitățile și cantitățile aferente celui mai mare contract subsecvent și la mecanismul de atribuire și executare a contractelor subsecvente.\nPunctajul se acordă pentru angajamente și instrumente de organizare suplimentare, distincte de obligațiile minime prevăzute în caietul de sarcini",
+        "weight": 20.0
+      },
+      {
+        "name": "FACTORUL F3 – CALITATEA ABORDĂRII TEHNICE PENTRU LUCRĂRILE DE HORTICULTURĂ, PEISAGISTICĂ ȘI SILVICULTURĂ\nF3.1 – Protecția vegetației existente – 1 punct \nF3.2 – Controlul calității materialului dendrofloricol – 1 punct\nF3.3 – Monitorizarea lucrărilor de plantare și transplantare – 1 punct\nF3.4 – Integrarea peisagistică – 1 punct\nF3.5 – Prevenirea și tratarea neconformităților specifice vegetației",
+        "description": "Prin acest factor se evaluează măsurile tehnice suplimentare propuse pentru protejarea vegetației existente, asigurarea calității lucrărilor de plantare și transplantare, integrarea peisagistică a amenajărilor și monitorizarea evoluției materialului vegetal.\nFactorul nu evaluează vechimea, numărul de contracte sau experiența profesională individuală a specialiștilor desemnați, ci calitatea măsurilor și a rezultatelor tehnice asumate pentru execuția lucrărilor.",
+        "weight": 5.0
+      },
+      {
+        "name": "F4 – Caracteristicile de mediu ale transportului\nF4.1 – Transport efectuat cu vehicule cu emisii zero la evacuare – maximum 3 puncte\nF4.2 – Transport efectuat cu vehicule conforme EURO VI/EURO 6 sau cu emisii zero – maximum 2 puncte",
+        "description": "Prin acest factor se evaluează reducerea impactului asupra mediului determinat de activitățile de transport al materialelor, produselor, echipamentelor și deșeurilor rezultate din executarea lucrărilor.\nEvaluarea se realizează în funcție de angajamentele ofertantului privind utilizarea unor vehicule cu performanțe de mediu superioare, raportate la activitatea efectivă de transport, nu la simplul număr de vehicule declarate.",
+        "weight": 5.0
+      },
+      {
+        "name": "FACTORUL F5 – COMPONENTA SOCIALĂ: IMPLICAREA PERSOANELOR CARE SUNT UNICI ÎNTREȚINĂTORI DE FAMILIE",
+        "description": "Prin acest factor se urmărește stimularea implicării efective în executarea lucrărilor a persoanelor care au calitatea de unic întreținător de familie, prin asumarea unui angajament de participare la activitățile contractului.\nEvaluarea se realizează în funcție de numărul minim de persoane pe care ofertantul se angajează să le implice în executarea celui mai mare contract subsecvent.",
+        "weight": 5.0
+      }
+    ],
+    "documents": [],
+    "key": "SICAP (anunt de participare)::CN1099541"
+  },
+  {
+    "source": "SICAP (anunt de participare)",
+    "id": "CN1099536",
+    "title": "Servicii de elaborare Plan Urbanistic Zonal (PUZ) și Regulament Local de Urbanism (RLU) aferent pentru „Înființare de capacități de producere a energiei electrice din surse solare pentru autoconsumul Municipiului Arad”, pe parcela identificată prin C.F. nr. 364237 - Arad",
+    "authority": "3519925 - MUNICIPIUL ARAD",
+    "cpv": [
+      "71410000-5"
+    ],
+    "published": "2026-12-31T13:11:23+02:00",
+    "deadline": "2027-02-04T15:00:00+02:00",
+    "value": "206611,57 RON",
+    "url": "https://e-licitatie.ro/pub/procedure/view/100339360/",
+    "match_reason": {
+      "cpv": [
+        "71410000"
+      ],
+      "keywords": [
+        "urbanism",
+        "plan urbanistic"
+      ]
+    },
+    "requirements": [
+      {
+        "name": "Pretul ofertei",
+        "description": "Componenta financiara",
+        "weight": 40.0
+      },
+      {
+        "name": "Experienta personal cheie\nDurata de prestare a serviciilor",
+        "description": "componenta tehnica",
+        "weight": 60.0
+      }
+    ],
+    "documents": [],
+    "key": "SICAP (anunt de participare)::CN1099536"
+  },
+  {
+    "source": "SICAP (achizitie directa)",
+    "id": "ADV1562446",
+    "title": "EXECUȚIA LUCRĂRILOR (INCLUSIV PROIECTARE) PENTRU OBIECTIVUL EXTINDERE SISTEM DE ILUMINAT PUBLIC CARTIER EDEN, MUNICIPIUL PLOIEȘTI",
+    "authority": "2844855 MUNICIPIUL PLOIESTI",
+    "cpv": [
+      "45310000-3"
+    ],
+    "published": "2026-12-31T10:33:32+02:00",
+    "deadline": "2027-01-14T23:59:00+02:00",
+    "value": "723368.42",
+    "url": "https://e-licitatie.ro/pub/notices/adv-notices/view/100752829",
+    "match_reason": {
+      "cpv": [],
+      "keywords": [
+        "proiectare"
+      ]
+    },
+    "description": "Încheierea unui contract de executie lucrari pentru obiectivul \"Extindere sistem de iluminat public Cartier Eden, Municipiul Ploiesti, Judetul Prahova\". Investitia propusa în cadrul acestui proiect este necesara în vederea extinderii sistemului de iluminat public in cartierul Eden, pe strazile Londra, Bratislava, Lisabona, Viena, Berna, Madrid si Roma. Realizarea extinderii sistemului public de iluminat în cartier, are rolul de a asigura atat orientarea si circulatia în siguranta a pietonilor si vehiculelor pe timp de noapte, cat si crearea unui ambient.\nContractul de proiectare si executie lucrari prevede realizarea urmatoarelor categorii de servicii si lucrari:\nServicii de proiectare si asistenta tehnica\n- Etapa I - Elaborarea documentatiei necesare obtinerii avizelor si studiilor solicitate prin Certificatul de Urbanism nr. 846/18.11.2026; (PAC);\n- Etapa II - Elaborarea documentatiei tehnice, faza Proiect pentrn Autorizatia de Construire\n- Etapa III - Elaborarea proiectului tehnic de execuţie, a detaliilor de execuţie;\n- Etapa IV- Asigurarea asistenţei tehnice din partea proiectantului.\nLucrari Executie\n-Alimentare energie electrica;\nContractantul va trebui sa proiecteze, sa execute, sa finalizeze si sa intretina în perioada de garantie lucrarile, materialele si componentele aferente proiectului de investitii mai sus mentionat, inclusiv asistenta tehnica pe perioada executiei lucrarilor.",
+    "requirements": [
+      {
+        "name": "Conditii de participare",
+        "description": "Conform Documentației de Atribuire, respectiv Instrucțiuni pentru Ofertanți"
+      },
+      {
+        "name": "Conditii contractuale",
+        "description": "Conform Documentației de Atribuire, respectiv Instrucțiuni pentru Ofertanți"
+      },
+      {
+        "name": "Criteriul de atribuire",
+        "description": "CEL MAI BUN RAPORT CALITATE-PREȚ"
+      }
+    ],
+    "documents": [
+      {
+        "name": "Documentatie Atribuire.pdf",
+        "url": "https://e-licitatie.ro/pub/notices/adv-notices/view/100752829"
+      }
+    ],
+    "key": "SICAP (achizitie directa)::ADV1562446"
+  },
+  {
+    "source": "SICAP (anunt de participare)",
+    "id": "SCN1183632",
+    "title": "Servicii de proiectare, verificare tehnică, asistență tehnică din partea proiectantului și execuția lucrărilor aferente obiectivului de investiții „Construire sală de sport cu caracter temporar pentru acoperirea terenului de sport al Liceului Teoretic Nicolae Iorga”, situat în B-dul Ion Mihalache nr. 126, Sector 1, București",
+    "authority": "RO 4505359 - Sector 1 (Sectorul 1 al municipiului Bucuresti)",
+    "cpv": [
+      "45212221-1"
+    ],
+    "published": "2026-12-31T09:45:57+02:00",
+    "deadline": "2027-02-01T15:00:00+02:00",
+    "value": "2966072,76 RON",
+    "url": "https://e-licitatie.ro/pub/procedure/view/100339326/",
+    "match_reason": {
+      "cpv": [],
+      "keywords": [
+        "proiectare",
+        "asistenta tehnica din partea proiectantului"
+      ]
+    },
+    "requirements": [
+      {
+        "name": "Pretul ofertei",
+        "description": "Componenta financiara",
+        "weight": 40.0
+      },
+      {
+        "name": "F2.1 Experiența profesională specifică a Managerului de contract/proiect",
+        "description": "Componentă tehnică – sub-factor al factorului F2 „Experiența profesională specifică a experților-cheie” (F2 total 40%). Se punctează experiența suplimentară față de cerința minimă (un contract/proiect similar) prevăzută la pct. 6.2.1 din Caietul de sarcini, respectiv contractele similare de execuție sau de proiectare și execuție lucrări în care expertul propus a deținut poziția de Manager de proiect/contract. Detalii în Anexa la fișa de date privind factorii de evaluare.",
+        "weight": 10.0
+      },
+      {
+        "name": "F2.2 Experiența profesională specifică a Șefului de proiect",
+        "description": "Componentă tehnică – sub-factor al factorului F2 „Experiența profesională specifică a experților-cheie” (F2 total 40%). Se punctează experiența suplimentară față de cerința minimă (un contract/proiect similar) prevăzută la pct. 6.2.1 din Caietul de sarcini, respectiv obiectivele de investiții similare, realizate în cadrul unor contracte de proiectare sau de proiectare și execuție lucrări, la care expertul propus a participat în calitate de Șef de proiect. Detalii în Anexa la fișa de date privind factorii de evaluare.",
+        "weight": 10.0
+      },
+      {
+        "name": "F2.3 Experiența profesională specifică a Inginerului proiectant construcții civile/structuri de rezistență",
+        "description": "Componentă tehnică – sub-factor al factorului F2 „Experiența profesională specifică a experților-cheie” (F2 total 40%). Se punctează experiența suplimentară față de cerința minimă (un contract/proiect similar) prevăzută la pct. 6.2.1 din Caietul de sarcini, respectiv obiectivele de investiții similare, realizate în cadrul unor contracte de proiectare sau de proiectare și execuție lucrări, la care expertul propus a participat în calitate de Inginer proiectant construcții civile/structuri de rezistență. Detalii în Anexa la fișa de date privind factorii de evaluare.",
+        "weight": 10.0
+      },
+      {
+        "name": "F2.4 Experiența profesională specifică a Șefului de șantier",
+        "description": "Componentă tehnică – sub-factor al factorului F2 „Experiența profesională specifică a experților-cheie” (F2 total 40%). Se punctează experiența suplimentară față de cerința minimă (un contract/proiect similar) prevăzută la pct. 6.2.1 din Caietul de sarcini, respectiv contractele similare de execuție sau de proiectare și execuție lucrări în care expertul propus a deținut poziția de Șef de șantier. Detalii în Anexa la fișa de date privind factorii de evaluare.",
+        "weight": 10.0
+      },
+      {
+        "name": "F3 Metodologia de realizare a contractului și planificarea resurselor în corelare cu specificul și complexitatea activităților",
+        "description": "Componentă tehnică. Se evaluează metodologia de implementare a contractului: descrierea sub-activităților de proiectare și execuție și corelarea lor cu etapele, termenele și resursele tehnice și umane; reprezentarea grafică (grafic Gantt); rolul echipei de proiectare și interacțiunea cu echipa de execuție; managementul general al contractului. Condițiile complete pentru fiecare interval de punctare sunt prevăzute în Anexa la fișa de date privind factorii de evaluare.",
+        "weight": 10.0
+      },
+      {
+        "name": "F4 Perioada de garanție a lucrărilor",
+        "description": "Componentă tehnică. Se punctează perioada de garanție acordată lucrărilor executate, exprimată în luni întregi de la data recepției la terminarea lucrărilor. Termenul minim acceptat este de 36 de luni; ofertele cu o perioadă mai mică vor fi declarate neconforme. Termenul maxim peste care nu se acordă punctaj suplimentar este de 60 de luni; perioadele mai mari ofertate rămân obligatorii pentru ofertant.",
+        "weight": 10.0
+      }
+    ],
+    "documents": [],
+    "key": "SICAP (anunt de participare)::SCN1183632"
+  },
+  {
+    "source": "TED",
+    "id": "911083-2026",
+    "title": "România – Echipamente medicale – Furnizare echipamente și aparatură medicală în cadrul proiectului „Șansă pentru inimile pacienților cardiaci critici” în cadrul Spitalului Clinic Județean de Urgență Brașov” cod SMIS 350862",
+    "authority": "Judetul Brasov",
+    "cpv": [
+      "33100000",
+      "33186000",
+      "33112340",
+      "33186100",
+      "33186200",
+      "51410000",
+      "71356300",
+      "80510000",
+      "51410000",
+      "71356300",
+      "80510000"
+    ],
+    "published": "2026-12-31+01:00",
+    "deadline": "2027-01-14+02:00",
+    "value": "2928000",
+    "url": "https://ted.europa.eu/en/notice/-/detail/911083-2026",
+    "match_reason": {
+      "cpv": [],
+      "keywords": []
+    },
+    "key": "TED::911083-2026"
+  },
+  {
+    "source": "TED",
+    "id": "911500-2026",
+    "title": "România – Lucrări de construcţii, de fundaţie şi de îmbrăcare a autostrăzilor şi a drumurilor – Lucrări aferente obiectivului de investiție „Reabilitare DJ 125, km 0+000-18+943”",
+    "authority": "JUDETUL HARGHITA",
+    "cpv": [
+      "45233000",
+      "45233000",
+      "71322500",
+      "71356200"
+    ],
+    "published": "2026-12-31+01:00",
+    "deadline": "2027-01-29+02:00",
+    "value": "130759500",
+    "url": "https://ted.europa.eu/en/notice/-/detail/911500-2026",
+    "match_reason": {
+      "cpv": [
+        "71322500"
+      ],
+      "keywords": []
+    },
+    "key": "TED::911500-2026"
+  },
+  {
+    "source": "TED",
+    "id": "911677-2026",
+    "title": "România – Servicii de urbanism – Servicii de elaborare Plan Urbanistic Zonal (PUZ) și Regulament Local de Urbanism (RLU) aferent pentru „Înființare de capacități de producere a energiei electrice din surse solare pentru autoconsumul Municipiului Arad”, pe parcela identificată prin C.F. nr. 364237 - Arad",
+    "authority": "MUNICIPIUL ARAD",
+    "cpv": [
+      "71410000",
+      "71410000"
+    ],
+    "published": "2026-12-31+01:00",
+    "deadline": "2027-02-04+02:00",
+    "value": "206611.57",
+    "url": "https://ted.europa.eu/en/notice/-/detail/911677-2026",
+    "match_reason": {
+      "cpv": [
+        "71410000",
+        "71410000"
+      ],
+      "keywords": []
+    },
+    "key": "TED::911677-2026"
+  },
+  {
+    "source": "TED",
+    "id": "911778-2026",
+    "title": "România – Lucrări de construcţii de drumuri – Servicii de proiectare, asistență tehnica din partea proiectantului şi executie de lucrari la obiectivul de investitii: \"Modernizare infrastructura de transport regional pe traseul Cataloi – Frecatei – Posta – Telita – INT. DN22 (DJ229A)”",
+    "authority": "JUDETUL TULCEA",
+    "cpv": [
+      "45233120",
+      "45233120",
+      "45221111",
+      "71322500",
+      "71356200"
+    ],
+    "published": "2026-12-31+01:00",
+    "deadline": "2026-09-15+03:00",
+    "value": "62936778.27",
+    "url": "https://ted.europa.eu/en/notice/-/detail/911778-2026",
+    "match_reason": {
+      "cpv": [
+        "71322500"
+      ],
+      "keywords": []
+    },
+    "key": "TED::911778-2026"
+  },
+  {
+    "source": "TED",
+    "id": "912052-2026",
+    "title": "România – Servicii de elaborare de studii – Elaborarea Planurilor de management pentru ariile naturale protejate ROSCI0075 (incluzand rezervatiile naturale 2.721. Padurea Crujana si 2.726. Fagetul Dragomirna), ROSCI0184 (incluzand rezervatia naturala 2.727. Padurea Zamostea-Lunca), ROSCI0328 (incluzand rez. naturale B8. Padurea Rososa si B9. Codrul Secular Loben), ROSCI0371, ROSCI0379, ROSCI0380, ROSCI0392, ROSPA0157” - Cod SMIS 2021+321179",
+    "authority": "AGENȚIA NAȚIONALĂ PENTRU MEDIU ȘI ARII PROTEJATE",
+    "cpv": [
+      "79311100",
+      "79311100",
+      "22114300",
+      "30221000",
+      "39294100",
+      "55520000",
+      "71222200",
+      "71354100",
+      "71354300",
+      "72320000",
+      "72413000",
+      "72500000",
+      "79800000",
+      "79810000",
+      "79823000",
+      "79951000",
+      "79960000",
+      "90711400",
+      "90712400",
+      "92111250"
+    ],
+    "published": "2026-12-31+01:00",
+    "deadline": "2027-01-15+02:00",
+    "value": "18071520",
+    "url": "https://ted.europa.eu/en/notice/-/detail/912052-2026",
+    "match_reason": {
+      "cpv": [],
+      "keywords": []
+    },
+    "key": "TED::912052-2026"
+  },
+  {
+    "source": "TED",
+    "id": "912063-2026",
+    "title": "România – Lucrări de construcţii de unităţi spitaliceşti – Proiectare, asistență tehnică și execuție lucrări pentru realizarea obiectivului de investiție „Extinderea infrastructurii care diagnostichează și tratează cancere cu localizare specifică în cadrul Institutului Național de Neurologie și Boli Neurovasculare București”",
+    "authority": "Institutul National de Neurologie si Boli Neurovasculare",
+    "cpv": [
+      "45215140",
+      "45215140",
+      "33100000",
+      "33111610",
+      "33162000",
+      "42416100",
+      "71322000",
+      "71356200"
+    ],
+    "published": "2026-12-31+01:00",
+    "deadline": "2027-02-10+02:00",
+    "value": "80367704.08",
+    "url": "https://ted.europa.eu/en/notice/-/detail/912063-2026",
+    "match_reason": {
+      "cpv": [
+        "71322000"
+      ],
+      "keywords": []
+    },
+    "key": "TED::912063-2026"
+  },
+  {
+    "source": "TED",
+    "id": "912975-2026",
+    "title": "România – Construcţie de instituţii universitare – Execuție lucrări de construire si amenajare Imobil cu RH=S+Ds+P+3E, construcții anexe, branșamente si rețele interioare, amenajare incinta și accesorii",
+    "authority": "Universitatea de Medicina si Farmacie \"Carol Davila\"",
+    "cpv": [
+      "45214400",
+      "45214400",
+      "45210000",
+      "45300000",
+      "45310000",
+      "45331100",
+      "71356200",
+      "79415200"
+    ],
+    "published": "2026-12-31+01:00",
+    "deadline": "2027-02-02+02:00",
+    "value": "35331316.43",
+    "url": "https://ted.europa.eu/en/notice/-/detail/912975-2026",
+    "match_reason": {
+      "cpv": [],
+      "keywords": []
+    },
+    "key": "TED::912975-2026"
+  },
+  {
     "source": "SICAP (achizitie directa)",
     "id": "ADV1562435",
     "title": "SERVICIUL DE EVALUARE TEHNICA PENTRU STATII DE SPALARE AUTOBUZE, TROLEIBUZE SI TRAMVAIE",
