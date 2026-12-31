@@ -1,6 +1,42 @@
 [
   {
     "source": "SICAP (anunt de participare)",
+    "id": "SCN1183657",
+    "title": "DALI – Lucrari de reparatii pentru exploatarea in conditii de siguranta a acumularii Ostrovul Mic la NNR 465 mdM",
+    "authority": "RO 13267213 - SPEEH HIDROELECTRICA SA",
+    "cpv": [
+      "71242000-6"
+    ],
+    "published": "2026-12-31T18:53:17+02:00",
+    "deadline": "2027-01-28T15:00:00+02:00",
+    "value": "120000 RON",
+    "url": "https://e-licitatie.ro/pub/procedure/view/100339386/",
+    "match_reason": {
+      "cpv": [
+        "71242000"
+      ],
+      "keywords": [
+        "dali",
+        "proiectare"
+      ]
+    },
+    "requirements": [
+      {
+        "name": "Pretul ofertei",
+        "description": "Componenta financiara",
+        "weight": 40.0
+      },
+      {
+        "name": "Experienta expertilor cheie",
+        "description": "Componenta tehnica",
+        "weight": 60.0
+      }
+    ],
+    "documents": [],
+    "key": "SICAP (anunt de participare)::SCN1183657"
+  },
+  {
+    "source": "SICAP (anunt de participare)",
     "id": "SCN1183644",
     "title": "Proiectare și execuție de lucrări în cadrul Proiectului: Înființare centru de creativitate și inovare Robotics Hub prin consolidarea, reabilitarea și punerea în valoare a obiectivelor: C4 – Stația Ventilatoare Centru, C12 – Casa Mașinii la skip nou și C18 – Puțul nou cu skip, aflate în perimetrul Ansamblului Exploatarea Minieră Petrila",
     "authority": "4374474 - JUDETUL HUNEDOARA",
